@@ -23,6 +23,22 @@ Abbaukonzession für Mangan, 1936 als Minenmanifest eingetragen, noch vor dem br
 - Besichtigung im Juni 2026: Strossengruben, Platz mit Halde und Aufschlüsse; Proben entnommen.
 - Rund 75 km von den Ferrolegierungswerken in Barbacena, natürlichen Abnehmern von Manganerz.
 
+## Technisches Datenblatt
+
+- Titel: Minenmanifest, eingetragen 1936; aktive Abbaukonzession
+- Rohstoff: Manganerz
+- Fläche: 307,53 ha
+- Geschichte: 5 Inhaber seit 1935; Vale-Gruppe von 2005 bis 2025
+- Jährlicher Abbaubericht: Im März 2026 eingereicht
+- Abbauspuren: Strossengruben, Böschungen, Halden und Plätze
+- Aufschlüsse: Massive Blöcke dunklen Gesteins am Südkamm
+- Besichtigung: Juni 2026: fünf Punkte, 28 Fotos und 3 Proben
+- Relief: 1.020 bis 1.040 m Höhe an den besuchten Punkten
+- Markt und Entfernungen: Ferrolegierungswerke in Barbacena und Ouro Preto; ≈ 20 km von São João del-Rei und 75 km von Barbacena, Luftlinie
+- Reserven: Kein Reservenbericht in dieser Präsentation
+
+_Zusammenfassung des vollständigen Dossiers. Fotos, Karten, Laborberichte und Studien finden Sie im Dossier, das sich nach Angabe Ihrer E-Mail-Adresse öffnet._
+
 ## Lage
 
 Ritápolis, Minas Gerais · Campo das Vertentes. Ungefähre Lage. Grenzen und Koordinaten werden nach der Vertraulichkeitsvereinbarung übermittelt.

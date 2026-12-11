@@ -16,6 +16,14 @@ BASE = D.BASE_URL.rstrip("/")
 if os.environ.get("LANGS"):
     D.LANGS = os.environ["LANGS"].split(",")
 L = {lg: importlib.import_module(f"i18n.{lg}") for lg in D.LANGS}
+import tech_pt_en_es as _T1, tech_de_ar_zh_ja as _T2
+TECH = {**_T1.TECH, **_T2.TECH}
+for _lg, _ui in {**_T1.UI, **_T2.UI}.items():
+    if _lg in L:
+        L[_lg].UI.update(_ui)
+for _slug, _rows in TECH["pt"].items():   # mesma quantidade de linhas em todos os idiomas
+    for _lg in L:
+        assert len(TECH[_lg][_slug]) == len(_rows), (_lg, _slug)
 AS = {a["slug"]: a for a in D.ASSETS}
 esc = lambda s: html.escape(str(s), quote=True)
 
@@ -519,7 +527,8 @@ def page_asset(lg, a):
         facts_html.append(f'<div><dt>{esc(t["facts"][i])}</dt><dd>{esc(v)}{f"<small>{esc(u)}</small>" if u else ""}{f"<em>{esc(ex)}</em>" if ex else ""}</dd></div>')
     product = {"@type": "Product", "@id": absu(path) + "#asset", "name": t["name"], "description": t["lead"],
                "category": t["cat"], "url": absu(path), "image": f"{BASE}/assets/og.png",
-               "additionalProperty": props + [{"@type": "PropertyValue", "name": ui["status"], "value": t["status"]}],
+               "additionalProperty": props + [{"@type": "PropertyValue", "name": ui["status"], "value": t["status"]}]
+                                     + [{"@type": "PropertyValue", "name": k, "value": v} for k, v in TECH[lg].get(a["slug"], [])],
                "brand": {"@id": f"{BASE}/#org"}}
     if a["price"] and "usd_range" in a["price"]:
         lo, hi = a["price"]["usd_range"]
@@ -550,6 +559,7 @@ def page_asset(lg, a):
     dossie_href = rel(dossie_path(a["slug"]), depth) + f"?l={lg}"
     alt = f'<p class="alt" lang="pt-BR">{esc(L["pt"].A[a["slug"]]["name"])}</p>' if lg not in ("pt",) and L["pt"].A[a["slug"]]["name"] != t["name"] else ""
     hl = "".join(f"<li>{esc(h)}</li>" for h in t["hl"])
+    tech_rows = "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in TECH[lg].get(a["slug"], []))
     others = "".join(
         f'<li><a class="{o["k"]}" href="{rel(asset_path(lg, o["slug"]), depth)}"><small>{o["num"]:02d} · {esc(L[lg].A[o["slug"]]["cat"])}</small><b>{esc(L[lg].A[o["slug"]]["name"])}</b></a></li>'
         for o in D.ASSETS if o["slug"] != a["slug"])
@@ -576,6 +586,11 @@ def page_asset(lg, a):
 <section class="sec {a['k']}"><div class="wrap two">
 <div><h2>{esc(ui['hl_h2'])}</h2><ul class="hl">{hl}</ul></div>
 <div class="locbox"><h2>{esc(ui['loc_h2'])}</h2><div style="margin-top:18px">{map_svg(lg, depth, current=a['slug'])}</div><p>{esc(t['loc'])}. {esc(ui['loc_note'])}</p></div>
+</div></section>
+<section class="sec {a['k']}" id="ficha" aria-labelledby="tech-h" style="padding-top:0"><div class="wrap">
+<h2 id="tech-h">{esc(ui['tech_h2'])}</h2>
+<dl class="tech">{tech_rows}</dl>
+<p class="tech-note">{ICON['doc']}<span>{esc(ui['tech_note'])}</span> <a href="{dossie_href}" data-dossier="{dossie_href}">{esc(ui['dossier_btn'])}</a></p>
 </div></section>
 <section class="sec" id="como-funciona" aria-labelledby="next-h"><div class="wrap">
 <h2 id="next-h" style="margin-bottom:18px">{esc(ui['next_h2'])}</h2>{steps_html(lg)}
@@ -699,6 +714,7 @@ def md_asset(lg, a):
         v, u, ex = fact_value(spec, lg)
         lines.append(f"- {t['facts'][i]}: {v} {u}".rstrip() + (f" ({ex})" if ex else ""))
     lines += ["", f"## {ui['hl_h2']}", ""] + [f"- {h}" for h in t["hl"]]
+    lines += ["", f"## {ui['tech_h2']}", ""] + [f"- {k}: {v}" for k, v in TECH[lg].get(a["slug"], [])] + ["", f"_{ui['tech_note']}_"]
     lines += ["", f"## {ui['loc_h2']}", "", f"{t['loc']}. {ui['loc_note']}"]
     lines += ["", f"## {ui['contact_h2']}", "", contact_md(lg), "", f"URL: {absu(asset_path(lg, a['slug']))}", "", f"_{ui['disclaimer']}_", ""]
     return "\n".join(lines)
@@ -765,7 +781,8 @@ def portfolio_json():
                 "location": {x: L[x].A[a["slug"]]["loc"] for x in D.LANGS},
                 "status": {x: L[x].A[a["slug"]]["status"] for x in D.LANGS},
                 "summary": {"en": en["lead"], "pt": L["pt"].A[a["slug"]]["lead"]},
-                "facts_en": [], "urls": {x: absu(asset_path(x, a["slug"])) for x in D.LANGS}}
+                "facts_en": [], "urls": {x: absu(asset_path(x, a["slug"])) for x in D.LANGS},
+                "technical": {x: [{"label": k, "value": v} for k, v in TECH[x].get(a["slug"], [])] for x in ("en", "pt")}}
         for i, spec in enumerate(a["facts"]):
             v, u, ex = fact_value(spec, "en")
             item["facts_en"].append({"label": en["facts"][i], "value": f"{v} {u}".strip(), **({"note": ex} if ex else {})})

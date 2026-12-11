@@ -23,6 +23,20 @@ A 702.69-hectare farm in the Cerrado, entirely within the municipality of Três 
 - 44% of the area faces north.
 - About 27 km from the Três Marias reservoir and 243 km from Belo Horizonte, in a straight line.
 
+## Technical sheet
+
+- Municipality: Três Marias, Minas Gerais
+- River basin: São Francisco River (Upper São Francisco)
+- Biome: Cerrado
+- Area: 702.69 ha (145.2 alqueires mineiros)
+- Perimeter: 15.2 km
+- Elevation: 564 to 767 m (average 678 m)
+- Average slope: 12.9%
+- Relief: Flat-topped ridge to the northeast and a valley crossing the centre of the area
+- Distances: 26.7 km from Três Marias town, ≈ 8 km from the São Francisco River and 243 km from Belo Horizonte, in a straight line
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
+
 ## Location
 
 Três Marias, Minas Gerais · São Francisco basin. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.

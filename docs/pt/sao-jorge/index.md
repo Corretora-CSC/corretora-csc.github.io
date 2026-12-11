@@ -23,6 +23,21 @@ Duas áreas contíguas com cerca de 684 hectares e a fazenda do mesmo dono, entr
 - Fazenda de 301 ha do mesmo proprietário cobre o centro das duas áreas.
 - Entre minas de ferro em operação, com estradas até a ferrovia para o Porto de Itaguaí.
 
+## Ficha técnica
+
+- Substância: Minério de ferro: hematita; magnetita e martita na área sul
+- Áreas: Norte ≈ 265 ha e sul 418,32 ha, total ≈ 684 ha, mais a fazenda de 301 ha do mesmo titular sobre o alvo norte
+- Trincheiras: 6 trincheiras na área norte; camada com 4,5 m de espessura média
+- Teor nas trincheiras: 60,1% a 66,9% Fe; SiO₂ de 0,9% a 11,8% e P de 0,018% a 0,078%
+- Recurso estimado, área norte: Medido 0,99 Mt, indicado 0,51 Mt e inferido 8,86 Mt; total 10,36 Mt
+- Área sul: Potencial de 3,56 Mt em 23,8 ha; rocha com ≈ 61,5% Fe
+- Densidade: 2,8 t/m³ na área norte; 3,0 t/m³ na área sul
+- Sondagem: Não realizada; recomendada pelo estudo
+- Relevo: 1.010 a 1.090 m de altitude
+- Acesso e escoamento: ≈ 150 km de Belo Horizonte por estrada; estradas até a ferrovia para o porto de Itaguaí (RJ)
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Passa Tempo e Desterro de Entre Rios, MG · sudoeste do Quadrilátero. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.

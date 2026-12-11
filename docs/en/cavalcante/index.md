@@ -23,6 +23,21 @@ High-grade gold a few metres below surface in northern Cavalcante. Reserves, res
 - 2023 technical and economic feasibility study: 25 t/day plant and 80% recovery.
 - Airborne geophysics reprocessed in 2023 shows an anomaly over both ore blocks.
 
+## Technical sheet
+
+- ANM stage: Final exploration report, ANM request answered in 2023
+- Measured reserve (Block B, gravel): 32,551 t at 11.58 g/t, with 376.8 kg of gold
+- Indicated reserve (Block A, quartz veins): 47,996 t at 13.2 g/t, with 634 kg of gold
+- Inferred reserve: 37,174 t at 5.1 g/t, with 191 kg of gold
+- Total gold: 1.2 t, about 38,600 ounces
+- Exploration: Auger, soil, rock, trenches, electrical and airborne geophysics
+- Feasibility study (2023): 25 t/day plant, 80% recovery, 6-month build
+- Capex and NPV: Capex of R$ 7.37 million (≈ US$ 1.3M); NPV of R$ 26.4 million (≈ US$ 4.7M) at 12% a year, with gold at R$ 308/g (≈ US$ 54.3/g)
+- Distances: ≈ 55 km from Cavalcante and 280 km from Brasília, in a straight line
+- Permitting: Mining environmental licence still to be obtained
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
+
 ## Location
 
 Cavalcante, Goiás · Chapada dos Veadeiros region. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.

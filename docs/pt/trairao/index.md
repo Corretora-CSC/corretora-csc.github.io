@@ -24,6 +24,21 @@ _Dólar estimado com câmbio de R$ 5,68 (07/12/2026), arredondado para cima._
 - Cerca de 18 km de estradas dentro da área; acesso a partir de Boa Vista em cerca de 4 horas.
 - Região com dezenas de processos de ouro no entorno.
 
+## Ficha técnica
+
+- Fase na ANM: Autorização de pesquisa, em faixa de fronteira, com assentimento do Conselho de Defesa Nacional
+- Substâncias: Ouro; indícios de cobalto, bário, manganês, cobre e terras raras
+- Bateias com ouro: 26 de 58 (45%), nas sub-bacias Onça, Anta e Seriema
+- Maior contagem: 48 pintas, com 26,1 mg de ouro numa bateia
+- Cobalto e bário: 3.623 ppm de cobalto e 4,4% de bário em zona manganesífera
+- Terras raras: 0,78% em sedimento; até 37% de óxidos em concentrado
+- Trabalhos feitos: Aerogeofísica, mapeamento, bateia, petrografia, cintilometria e 7 cavas
+- Relevo: 122 a 262 m de altitude (média 176 m)
+- Acesso: ≈ 235 km de Boa Vista, cerca de 4 horas, pela BR-174 e rodovias estaduais; trecho final em vicinal, com 4×4 na chuva
+- Entorno: 40 processos na ANM, 33 deles de ouro
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Amajari, RR · Escudo das Guianas. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.

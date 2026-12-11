@@ -23,6 +23,21 @@ Dos áreas contiguas de unas 684 hectáreas y la hacienda del mismo dueño, entr
 - Una hacienda de 301 ha del mismo propietario cubre el centro de las dos áreas.
 - Entre minas de hierro en operación, con caminos hasta el ferrocarril al Puerto de Itaguaí.
 
+## Ficha técnica
+
+- Sustancia: Mineral de hierro: hematita; magnetita y martita en el área sur
+- Áreas: Norte ≈ 265 ha y sur 418,32 ha, total ≈ 684 ha, más la finca de 301 ha del mismo titular sobre el objetivo norte
+- Trincheras: 6 trincheras en el área norte; capa de 4,5 m de espesor medio
+- Ley en las trincheras: 60,1% a 66,9% Fe; SiO₂ de 0,9% a 11,8% y P de 0,018% a 0,078%
+- Recurso estimado, área norte: Medido 0,99 Mt, indicado 0,51 Mt e inferido 8,86 Mt; total 10,36 Mt
+- Área sur: Potencial de 3,56 Mt en 23,8 ha; roca con ≈ 61,5% Fe
+- Densidad: 2,8 t/m³ en el área norte; 3,0 t/m³ en el área sur
+- Sondeos: No realizados; recomendados por el estudio
+- Relieve: 1.010 a 1.090 m de altitud
+- Acceso y salida: ≈ 150 km de Belo Horizonte por carretera; caminos hasta el ferrocarril al puerto de Itaguaí (RJ)
+
+_Resumen del dossier completo. Las fotos, mapas, análisis y estudios están en el dossier, que se abre con su correo._
+
 ## Ubicación
 
 Passa Tempo y Desterro de Entre Rios, Minas Gerais · suroeste del Cuadrilátero. Ubicación aproximada. La poligonal y las coordenadas se envían tras el acuerdo de confidencialidad.

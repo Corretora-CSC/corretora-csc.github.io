@@ -24,6 +24,21 @@ _Dólar estimado a R$ 5,68 por US$ (07/12/2026), redondeado hacia arriba._
 - Unos 18 km de caminos dentro del área; acceso desde Boa Vista en unas 4 horas.
 - Región con decenas de expedientes de oro en los alrededores.
 
+## Ficha técnica
+
+- Fase en la ANM: Autorización de exploración, en zona de frontera, con asentimiento del Consejo de Defensa Nacional
+- Sustancias: Oro; indicios de cobalto, bario, manganeso, cobre y tierras raras
+- Bateas con oro: 26 de 58 (45%), en las subcuencas Onça, Anta y Seriema
+- Mayor conteo: 48 pepitas, con 26,1 mg de oro en una batea
+- Cobalto y bario: 3.623 ppm de cobalto y 4,4% de bario en zona manganesífera
+- Tierras raras: 0,78% en sedimento; hasta 37% de óxidos en concentrado
+- Trabajos realizados: Aerogeofísica, mapeo, bateo, petrografía, cintilometría y 7 calicatas
+- Relieve: 122 a 262 m de altitud (media 176 m)
+- Acceso: ≈ 235 km de Boa Vista, unas 4 horas, por la BR-174 y rutas estatales; tramo final en camino vecinal, con 4×4 en época de lluvias
+- Entorno: 40 expedientes en la ANM, 33 de ellos de oro
+
+_Resumen del dossier completo. Las fotos, mapas, análisis y estudios están en el dossier, que se abre con su correo._
+
 ## Ubicación
 
 Amajari, Roraima · Escudo Guayanés. Ubicación aproximada. La poligonal y las coordenadas se envían tras el acuerdo de confidencialidad.

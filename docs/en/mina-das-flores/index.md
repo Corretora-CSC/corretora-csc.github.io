@@ -23,6 +23,22 @@ Manganese mining concession registered in 1936 as a mine manifest, before Brazil
 - Site visit in June 2026: benched pits, yard with stockpile and outcrops; samples collected.
 - About 75 km from the Barbacena ferroalloy plants, natural buyers of manganese ore.
 
+## Technical sheet
+
+- Title: Mine manifest registered in 1936; active mining concession
+- Substance: Manganese ore
+- Area: 307.53 ha
+- History: 5 holders since 1935; Vale group from 2005 to 2025
+- Annual mining report: Filed in March 2026
+- Signs of mining: Benched pits, slopes, stockpiles and yards
+- Outcrops: Massive blocks of dark rock on the southern ridge
+- Site visit: June 2026: five points, 28 photos and 3 samples
+- Relief: 1,020 to 1,040 m elevation at the points visited
+- Market and distances: Ferroalloy plants in Barbacena and Ouro Preto; ≈ 20 km from São João del-Rei and 75 km from Barbacena, in a straight line
+- Reserves: No reserve report in this presentation
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
+
 ## Location
 
 Ritápolis, Minas Gerais · Campo das Vertentes. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.

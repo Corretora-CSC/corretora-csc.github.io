@@ -24,6 +24,21 @@ Exploration approved by ANM in 2024, with 1.56 million tonnes of measured mangan
 - Trial mining permit and environmental licence for 50,000 t/yr.
 - In the Conselheiro Lafaiete manganese district, near ore buyers and ferroalloy plants.
 
+## Technical sheet
+
+- ANM stage: Mining concession application, with a development plan filed in 2025; exploration approved in 2024
+- Manganese resources: 1.56 Mt measured, 0.54 Mt indicated and 5.09 Mt inferred, average grade ≈ 20% Mn
+- Graphitic phyllite: 8.6 Mt measured and 9.4 Mt indicated
+- Exploration: 29 drill holes (1,244 m), 12 trenches and a 1:20,000 geological map
+- Mining before the concession: Trial mining permit (guia de utilização) for 50,000 t/yr, extended in 2025 for 3 years
+- Environmental licence: Simplified licence for 50,000 t/yr, valid until 2028
+- Mn in assays: 20.46% to 46.74% Mn in 6 samples (2020 and 2023)
+- Other elements: Fe 3.73% to 15.60%; SiO₂ 7.60% to 24.98%; P 0.069% to 0.208%
+- Area: 1,757.7 ha, in Queluzito, Entre Rios de Minas and São Brás do Suaçuí
+- Distances: ≈ 15 km from Conselheiro Lafaiete, 30 km from Ouro Branco and 60 km from Barbacena, in a straight line
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
+
 ## Location
 
 Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.

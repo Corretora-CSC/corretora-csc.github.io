@@ -23,6 +23,21 @@ Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Proví
 - 17,1 milhões de toneladas de quartzito com 99,14% de sílica, matéria-prima para silício metálico.
 - Na Província Mineral de Carajás, região de garimpo histórico de ouro.
 
+## Ficha técnica
+
+- Fase na ANM: Direito de requerer a lavra; relatório final de 2018, aprovado para ouro em 2020
+- Substâncias: Ouro (aprovada); paládio, platina e silício (quartzito)
+- Ouro primário: 13,75 Mt a 2,4 g/t, em 5 corpos (C1 a C5)
+- Ouro contido: 33,0 t (medido 31,1 t; indicado 1,9 t)
+- Sondagem: 85 furos de 50 m no minério primário e 39 furos nos rejeitos
+- Rejeitos de garimpo: 1,25 Mt a 0,4 g/t, com 502 kg de ouro, 186 kg de paládio e 112 kg de platina
+- Quartzito: 17,1 Mt (medida 10,0 Mt; indicada 7,1 Mt) com 99,14% de SiO₂
+- Geoquímica: Malha de solo em toda a área (Au, As, Cu, Ni)
+- Distâncias: ≈ 20 km de Curionópolis e 30 km de Parauapebas, em linha reta; estrada atravessa a área
+- Licenciamento: Licença ambiental de lavra a obter
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Curionópolis e Marabá, PA · Província Mineral de Carajás. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.

@@ -24,6 +24,21 @@ Operating company with two licensed mining rights and a measured reserve of 5 mi
 - Fleet of 2 loaders, 2 excavators and 8 trucks; plant with primary and secondary crushing and screening.
 - Lab with spectrometer, fuel station, offices, canteen, lodging, workshop and a permit for a new dry plant.
 
+## Technical sheet
+
+- Status: 2 mining rights in operation, licensed
+- Measured reserve: 5 Mt of magnetite
+- Stockpiles already mined: 4 Mt of fines and 1 Mt of richer fines for dry concentration
+- Lump ore in stock: 35,000 t
+- Plant: Feeder, primary and secondary crushers and screening
+- Fleet: 2 loaders, 2 excavators and 8 trucks
+- Quality control: Laboratory with spectrometer
+- Support: Fuel station, workshop, offices, canteen and lodging
+- Properties: 6, within the company
+- Expansion: Permit to install another dry plant
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
+
 ## Location
 
 Iron Quadrangle, Minas Gerais. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.

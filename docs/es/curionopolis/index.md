@@ -23,6 +23,21 @@ Oro · Paladio · Platino · Sílice · Curionópolis y Marabá, Pará · Provin
 - 17,1 millones de toneladas de cuarcita con 99,14% de sílice, materia prima para silicio metálico.
 - En la Provincia Mineral de Carajás, región de minería histórica de oro.
 
+## Ficha técnica
+
+- Fase en la ANM: Derecho a solicitar la concesión de explotación; informe final de 2018, aprobado para oro en 2020
+- Sustancias: Oro (aprobada); paladio, platino y silicio (cuarcita)
+- Oro primario: 13,75 Mt a 2,4 g/t, en 5 cuerpos (C1 a C5)
+- Oro contenido: 33,0 t (medido 31,1 t; indicado 1,9 t)
+- Sondeos: 85 perforaciones de 50 m en el mineral primario y 39 en los relaves
+- Relaves de garimpo: 1,25 Mt a 0,4 g/t, con 502 kg de oro, 186 kg de paladio y 112 kg de platino
+- Cuarcita: 17,1 Mt (medida 10,0 Mt; indicada 7,1 Mt) con 99,14% de SiO₂
+- Geoquímica: Malla de suelo en toda el área (Au, As, Cu, Ni)
+- Distancias: ≈ 20 km de Curionópolis y 30 km de Parauapebas, en línea recta; un camino atraviesa el área
+- Licencias: Licencia ambiental de explotación por obtener
+
+_Resumen del dossier completo. Las fotos, mapas, análisis y estudios están en el dossier, que se abre con su correo._
+
 ## Ubicación
 
 Curionópolis y Marabá, Pará · Provincia Mineral de Carajás. Ubicación aproximada. La poligonal y las coordenadas se envían tras el acuerdo de confidencialidad.

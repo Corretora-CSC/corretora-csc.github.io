@@ -23,6 +23,22 @@ Concessão de lavra de manganês registrada em 1936 como manifesto de mina, ante
 - Visita técnica em junho de 2026: cavas em bancadas, pátio com pilha e afloramentos, com amostras coletadas.
 - A cerca de 75 km das ferroligas de Barbacena, compradoras naturais de minério de manganês.
 
+## Ficha técnica
+
+- Título: Manifesto de mina registrado em 1936; concessão de lavra ativa
+- Substância: Minério de manganês
+- Área: 307,53 ha
+- Histórico: 5 titulares desde 1935; grupo Vale de 2005 a 2025
+- Relatório anual de lavra: Entregue em março de 2026
+- Sinais de lavra: Cavas em bancadas, taludes, pilhas e pátios
+- Afloramentos: Blocos maciços de rocha escura na crista sul
+- Visita técnica: Junho de 2026: cinco pontos, 28 fotos e 3 amostras
+- Relevo: 1.020 a 1.040 m de altitude nos pontos visitados
+- Mercado e distâncias: Ferroligas de Barbacena e Ouro Preto; ≈ 20 km de São João del-Rei e 75 km de Barbacena, em linha reta
+- Reservas: Sem relatório de reservas nesta apresentação
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Ritápolis, MG · Campo das Vertentes. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.

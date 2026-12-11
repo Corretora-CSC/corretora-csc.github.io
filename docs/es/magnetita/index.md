@@ -24,6 +24,21 @@ Empresa en operación, con dos derechos mineros licenciados y una reserva medida
 - Flota de 2 cargadoras, 2 excavadoras y 8 camiones; planta con trituración primaria y secundaria y cribado.
 - Laboratorio con espectrómetro, surtidor de combustible, oficinas, comedor, alojamientos, taller y autorización para una nueva planta en seco.
 
+## Ficha técnica
+
+- Situación: 2 derechos mineros en operación, con licencia
+- Reserva medida: 5 Mt de magnetita
+- Pilas ya extraídas: 4 Mt de finos y 1 Mt de finos ricos para concentración en seco
+- Granulado en stock: 35.000 t
+- Planta: Alimentador, trituración primaria y secundaria y cribado
+- Flota: 2 cargadoras, 2 excavadoras y 8 camiones
+- Control de calidad: Laboratorio con espectrómetro
+- Apoyo: Surtidor de combustible, taller, oficinas, comedor y dormitorios
+- Inmuebles: 6, dentro de la empresa
+- Ampliación: Autorización para instalar otra planta en seco
+
+_Resumen del dossier completo. Las fotos, mapas, análisis y estudios están en el dossier, que se abre con su correo._
+
 ## Ubicación
 
 Cuadrilátero Ferrífero, Minas Gerais. Ubicación aproximada. La poligonal y las coordenadas se envían tras el acuerdo de confidencialidad.

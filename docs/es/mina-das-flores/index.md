@@ -23,6 +23,22 @@ Concesión de explotación de manganeso registrada en 1936 como manifiesto de mi
 - Visita técnica en junio de 2026: tajos en bancos, patio con pila y afloramientos; se tomaron muestras.
 - A unos 75 km de las ferroaleaciones de Barbacena, compradoras naturales de mineral de manganeso.
 
+## Ficha técnica
+
+- Título: Manifiesto de mina registrado en 1936; concesión de explotación activa
+- Sustancia: Mineral de manganeso
+- Área: 307,53 ha
+- Historial: 5 titulares desde 1935; grupo Vale de 2005 a 2025
+- Informe anual de explotación: Entregado en marzo de 2026
+- Señales de explotación: Tajos en bancos, taludes, pilas y patios
+- Afloramientos: Bloques masivos de roca oscura en la cresta sur
+- Visita técnica: Junio de 2026: cinco puntos, 28 fotos y 3 muestras
+- Relieve: 1.020 a 1.040 m de altitud en los puntos visitados
+- Mercado y distancias: Plantas de ferroaleaciones de Barbacena y Ouro Preto; ≈ 20 km de São João del-Rei y 75 km de Barbacena, en línea recta
+- Reservas: Sin informe de reservas en esta presentación
+
+_Resumen del dossier completo. Las fotos, mapas, análisis y estudios están en el dossier, que se abre con su correo._
+
 ## Ubicación
 
 Ritápolis, Minas Gerais · Campo das Vertentes. Ubicación aproximada. La poligonal y las coordenadas se envían tras el acuerdo de confidencialidad.

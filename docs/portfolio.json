@@ -112,6 +112,92 @@
     "zh": "https://corretora-csc.github.io/zh/curionopolis/",
     "ja": "https://corretora-csc.github.io/ja/curionopolis/"
    },
+   "technical": {
+    "en": [
+     {
+      "label": "ANM stage",
+      "value": "Right to apply for a mining concession; final report from 2018, approved for gold in 2020"
+     },
+     {
+      "label": "Substances",
+      "value": "Gold (approved); palladium, platinum and silicon (quartzite)"
+     },
+     {
+      "label": "Primary gold",
+      "value": "13.75 Mt at 2.4 g/t, in 5 orebodies (C1 to C5)"
+     },
+     {
+      "label": "Contained gold",
+      "value": "33.0 t (measured 31.1 t; indicated 1.9 t)"
+     },
+     {
+      "label": "Drilling",
+      "value": "85 holes of 50 m in primary ore and 39 holes in the tailings"
+     },
+     {
+      "label": "Old-workings tailings",
+      "value": "1.25 Mt at 0.4 g/t, with 502 kg of gold, 186 kg of palladium and 112 kg of platinum"
+     },
+     {
+      "label": "Quartzite",
+      "value": "17.1 Mt (measured 10.0 Mt; indicated 7.1 Mt) at 99.14% SiO₂"
+     },
+     {
+      "label": "Geochemistry",
+      "value": "Soil grid over the whole area (Au, As, Cu, Ni)"
+     },
+     {
+      "label": "Distances",
+      "value": "≈ 20 km from Curionópolis and 30 km from Parauapebas, in a straight line; a road crosses the area"
+     },
+     {
+      "label": "Permitting",
+      "value": "Mining environmental licence still to be obtained"
+     }
+    ],
+    "pt": [
+     {
+      "label": "Fase na ANM",
+      "value": "Direito de requerer a lavra; relatório final de 2018, aprovado para ouro em 2020"
+     },
+     {
+      "label": "Substâncias",
+      "value": "Ouro (aprovada); paládio, platina e silício (quartzito)"
+     },
+     {
+      "label": "Ouro primário",
+      "value": "13,75 Mt a 2,4 g/t, em 5 corpos (C1 a C5)"
+     },
+     {
+      "label": "Ouro contido",
+      "value": "33,0 t (medido 31,1 t; indicado 1,9 t)"
+     },
+     {
+      "label": "Sondagem",
+      "value": "85 furos de 50 m no minério primário e 39 furos nos rejeitos"
+     },
+     {
+      "label": "Rejeitos de garimpo",
+      "value": "1,25 Mt a 0,4 g/t, com 502 kg de ouro, 186 kg de paládio e 112 kg de platina"
+     },
+     {
+      "label": "Quartzito",
+      "value": "17,1 Mt (medida 10,0 Mt; indicada 7,1 Mt) com 99,14% de SiO₂"
+     },
+     {
+      "label": "Geoquímica",
+      "value": "Malha de solo em toda a área (Au, As, Cu, Ni)"
+     },
+     {
+      "label": "Distâncias",
+      "value": "≈ 20 km de Curionópolis e 30 km de Parauapebas, em linha reta; estrada atravessa a área"
+     },
+     {
+      "label": "Licenciamento",
+      "value": "Licença ambiental de lavra a obter"
+     }
+    ]
+   },
    "price": {
     "min_amount": 1000000000,
     "max_amount": 3000000000,
@@ -203,6 +289,92 @@
     "zh": "https://corretora-csc.github.io/zh/cavalcante/",
     "ja": "https://corretora-csc.github.io/ja/cavalcante/"
    },
+   "technical": {
+    "en": [
+     {
+      "label": "ANM stage",
+      "value": "Final exploration report, ANM request answered in 2023"
+     },
+     {
+      "label": "Measured reserve (Block B, gravel)",
+      "value": "32,551 t at 11.58 g/t, with 376.8 kg of gold"
+     },
+     {
+      "label": "Indicated reserve (Block A, quartz veins)",
+      "value": "47,996 t at 13.2 g/t, with 634 kg of gold"
+     },
+     {
+      "label": "Inferred reserve",
+      "value": "37,174 t at 5.1 g/t, with 191 kg of gold"
+     },
+     {
+      "label": "Total gold",
+      "value": "1.2 t, about 38,600 ounces"
+     },
+     {
+      "label": "Exploration",
+      "value": "Auger, soil, rock, trenches, electrical and airborne geophysics"
+     },
+     {
+      "label": "Feasibility study (2023)",
+      "value": "25 t/day plant, 80% recovery, 6-month build"
+     },
+     {
+      "label": "Capex and NPV",
+      "value": "Capex of R$ 7.37 million (≈ US$ 1.3M); NPV of R$ 26.4 million (≈ US$ 4.7M) at 12% a year, with gold at R$ 308/g (≈ US$ 54.3/g)"
+     },
+     {
+      "label": "Distances",
+      "value": "≈ 55 km from Cavalcante and 280 km from Brasília, in a straight line"
+     },
+     {
+      "label": "Permitting",
+      "value": "Mining environmental licence still to be obtained"
+     }
+    ],
+    "pt": [
+     {
+      "label": "Fase na ANM",
+      "value": "Relatório final de pesquisa, exigência respondida em 2023"
+     },
+     {
+      "label": "Reserva medida (Bloco B, cascalho)",
+      "value": "32.551 t a 11,58 g/t, com 376,8 kg de ouro"
+     },
+     {
+      "label": "Reserva indicada (Bloco A, veios de quartzo)",
+      "value": "47.996 t a 13,2 g/t, com 634 kg de ouro"
+     },
+     {
+      "label": "Reserva inferida",
+      "value": "37.174 t a 5,1 g/t, com 191 kg de ouro"
+     },
+     {
+      "label": "Ouro total",
+      "value": "1,2 t, cerca de 38,6 mil onças"
+     },
+     {
+      "label": "Pesquisa",
+      "value": "Trado, solo, rocha, trincheiras, geofísica elétrica e aérea"
+     },
+     {
+      "label": "Estudo de viabilidade (2023)",
+      "value": "Usina de 25 t/dia, recuperação de 80%, implantação em 6 meses"
+     },
+     {
+      "label": "Investimento e VPL",
+      "value": "Investimento de R$ 7,37 milhões (≈ US$ 1,3 mi); VPL de R$ 26,4 milhões (≈ US$ 4,7 mi) a 12% ao ano, com ouro a R$ 308/g (≈ US$ 54,3/g)"
+     },
+     {
+      "label": "Distâncias",
+      "value": "≈ 55 km de Cavalcante e 280 km de Brasília, em linha reta"
+     },
+     {
+      "label": "Licenciamento",
+      "value": "Licença ambiental de lavra a obter"
+     }
+    ]
+   },
    "price": {
     "amount": 3000000,
     "currency": "USD"
@@ -293,6 +465,92 @@
     "zh": "https://corretora-csc.github.io/zh/trairao/",
     "ja": "https://corretora-csc.github.io/ja/trairao/"
    },
+   "technical": {
+    "en": [
+     {
+      "label": "ANM stage",
+      "value": "Exploration permit, in the border zone, with consent from the National Defence Council"
+     },
+     {
+      "label": "Substances",
+      "value": "Gold; signs of cobalt, barium, manganese, copper and rare earths"
+     },
+     {
+      "label": "Pans with gold",
+      "value": "26 of 58 (45%), in the Onça, Anta and Seriema sub-basins"
+     },
+     {
+      "label": "Highest count",
+      "value": "48 specks, with 26.1 mg of gold in one pan"
+     },
+     {
+      "label": "Cobalt and barium",
+      "value": "3,623 ppm cobalt and 4.4% barium in a manganese-rich zone"
+     },
+     {
+      "label": "Rare earths",
+      "value": "0.78% in sediment; up to 37% oxides in concentrate"
+     },
+     {
+      "label": "Work done",
+      "value": "Airborne geophysics, mapping, panning, petrography, scintillometry and 7 pits"
+     },
+     {
+      "label": "Relief",
+      "value": "122 to 262 m elevation (average 176 m)"
+     },
+     {
+      "label": "Access",
+      "value": "≈ 235 km from Boa Vista, about 4 hours, via BR-174 and state roads; last stretch on a dirt road, 4×4 in the rainy season"
+     },
+     {
+      "label": "Surroundings",
+      "value": "40 ANM processes, 33 of them for gold"
+     }
+    ],
+    "pt": [
+     {
+      "label": "Fase na ANM",
+      "value": "Autorização de pesquisa, em faixa de fronteira, com assentimento do Conselho de Defesa Nacional"
+     },
+     {
+      "label": "Substâncias",
+      "value": "Ouro; indícios de cobalto, bário, manganês, cobre e terras raras"
+     },
+     {
+      "label": "Bateias com ouro",
+      "value": "26 de 58 (45%), nas sub-bacias Onça, Anta e Seriema"
+     },
+     {
+      "label": "Maior contagem",
+      "value": "48 pintas, com 26,1 mg de ouro numa bateia"
+     },
+     {
+      "label": "Cobalto e bário",
+      "value": "3.623 ppm de cobalto e 4,4% de bário em zona manganesífera"
+     },
+     {
+      "label": "Terras raras",
+      "value": "0,78% em sedimento; até 37% de óxidos em concentrado"
+     },
+     {
+      "label": "Trabalhos feitos",
+      "value": "Aerogeofísica, mapeamento, bateia, petrografia, cintilometria e 7 cavas"
+     },
+     {
+      "label": "Relevo",
+      "value": "122 a 262 m de altitude (média 176 m)"
+     },
+     {
+      "label": "Acesso",
+      "value": "≈ 235 km de Boa Vista, cerca de 4 horas, pela BR-174 e rodovias estaduais; trecho final em vicinal, com 4×4 na chuva"
+     },
+     {
+      "label": "Entorno",
+      "value": "40 processos na ANM, 33 deles de ouro"
+     }
+    ]
+   },
    "price": {
     "amount": 8000000,
     "currency": "BRL",
@@ -382,6 +640,92 @@
     "zh": "https://corretora-csc.github.io/zh/sofia/",
     "ja": "https://corretora-csc.github.io/ja/sofia/"
    },
+   "technical": {
+    "en": [
+     {
+      "label": "ANM stage",
+      "value": "Mining concession"
+     },
+     {
+      "label": "Substance",
+      "value": "Iron ore (itabirite, with Fe and Mn)"
+     },
+     {
+      "label": "Measured resource",
+      "value": "27.6 Mt at 46.4% Fe"
+     },
+     {
+      "label": "Indicated resource",
+      "value": "81.8 Mt at 46.4% Fe"
+     },
+     {
+      "label": "Inferred resource",
+      "value": "154.3 Mt; total declared 263.7 Mt"
+     },
+     {
+      "label": "Colluvium",
+      "value": "321,000 t"
+     },
+     {
+      "label": "Test products",
+      "value": "Lump ore 63% Fe, sinter feed 65% Fe and pellet feed 67% Fe"
+     },
+     {
+      "label": "Fe recovery",
+      "value": "84.6% and 90.8%, depending on the sample group"
+     },
+     {
+      "label": "Relief",
+      "value": "1,187 to 1,458 m elevation (average 1,328 m), 271 m of relief"
+     },
+     {
+      "label": "Distance",
+      "value": "59 km from Belo Horizonte, in a straight line"
+     }
+    ],
+    "pt": [
+     {
+      "label": "Fase na ANM",
+      "value": "Concessão de lavra"
+     },
+     {
+      "label": "Substância",
+      "value": "Minério de ferro (itabirito, com Fe e Mn)"
+     },
+     {
+      "label": "Recurso medido",
+      "value": "27,6 Mt a 46,4% Fe"
+     },
+     {
+      "label": "Recurso indicado",
+      "value": "81,8 Mt a 46,4% Fe"
+     },
+     {
+      "label": "Recurso inferido",
+      "value": "154,3 Mt; total declarado de 263,7 Mt"
+     },
+     {
+      "label": "Colúvio",
+      "value": "321 mil t"
+     },
+     {
+      "label": "Produtos dos ensaios",
+      "value": "Granulado 63% Fe, sinter feed 65% Fe e pellet feed 67% Fe"
+     },
+     {
+      "label": "Recuperação de Fe",
+      "value": "84,6% e 90,8%, conforme o grupo de amostras"
+     },
+     {
+      "label": "Relevo",
+      "value": "1.187 a 1.458 m de altitude (média 1.328 m), 271 m de desnível"
+     },
+     {
+      "label": "Distância",
+      "value": "59 km de Belo Horizonte, em linha reta"
+     }
+    ]
+   },
    "price": {
     "amount": 80000000,
     "currency": "USD"
@@ -469,6 +813,92 @@
     "ar": "https://corretora-csc.github.io/ar/magnetita/",
     "zh": "https://corretora-csc.github.io/zh/magnetita/",
     "ja": "https://corretora-csc.github.io/ja/magnetita/"
+   },
+   "technical": {
+    "en": [
+     {
+      "label": "Status",
+      "value": "2 mining rights in operation, licensed"
+     },
+     {
+      "label": "Measured reserve",
+      "value": "5 Mt of magnetite"
+     },
+     {
+      "label": "Stockpiles already mined",
+      "value": "4 Mt of fines and 1 Mt of richer fines for dry concentration"
+     },
+     {
+      "label": "Lump ore in stock",
+      "value": "35,000 t"
+     },
+     {
+      "label": "Plant",
+      "value": "Feeder, primary and secondary crushers and screening"
+     },
+     {
+      "label": "Fleet",
+      "value": "2 loaders, 2 excavators and 8 trucks"
+     },
+     {
+      "label": "Quality control",
+      "value": "Laboratory with spectrometer"
+     },
+     {
+      "label": "Support",
+      "value": "Fuel station, workshop, offices, canteen and lodging"
+     },
+     {
+      "label": "Properties",
+      "value": "6, within the company"
+     },
+     {
+      "label": "Expansion",
+      "value": "Permit to install another dry plant"
+     }
+    ],
+    "pt": [
+     {
+      "label": "Situação",
+      "value": "2 ativos minerários em operação, licenciados"
+     },
+     {
+      "label": "Reserva aferida",
+      "value": "5 Mt de magnetita"
+     },
+     {
+      "label": "Pilhas já lavradas",
+      "value": "4 Mt de finos e 1 Mt de finos ricos para concentração a seco"
+     },
+     {
+      "label": "Granulado em estoque",
+      "value": "35 mil t"
+     },
+     {
+      "label": "Planta",
+      "value": "Alimentador, britador primário e secundário e peneiramento"
+     },
+     {
+      "label": "Frota",
+      "value": "2 carregadeiras, 2 escavadeiras e 8 caminhões"
+     },
+     {
+      "label": "Controle de qualidade",
+      "value": "Laboratório com espectrômetro"
+     },
+     {
+      "label": "Apoio",
+      "value": "Posto de combustível, oficina, escritórios, refeitório e dormitórios"
+     },
+     {
+      "label": "Imóveis",
+      "value": "6, dentro da empresa"
+     },
+     {
+      "label": "Expansão",
+      "value": "Autorização para instalar outra planta a seco"
+     }
+    ]
    },
    "price": {
     "amount": 60000000,
@@ -559,6 +989,92 @@
     "zh": "https://corretora-csc.github.io/zh/sao-jorge/",
     "ja": "https://corretora-csc.github.io/ja/sao-jorge/"
    },
+   "technical": {
+    "en": [
+     {
+      "label": "Substance",
+      "value": "Iron ore: hematite; magnetite and martite in the southern area"
+     },
+     {
+      "label": "Areas",
+      "value": "North ≈ 265 ha and south 418.32 ha, total ≈ 684 ha, plus the same owner's 301 ha farm over the northern target"
+     },
+     {
+      "label": "Trenches",
+      "value": "6 trenches in the northern area; layer 4.5 m thick on average"
+     },
+     {
+      "label": "Trench grades",
+      "value": "60.1% to 66.9% Fe; SiO₂ 0.9% to 11.8% and P 0.018% to 0.078%"
+     },
+     {
+      "label": "Estimated resource, northern area",
+      "value": "Measured 0.99 Mt, indicated 0.51 Mt and inferred 8.86 Mt; total 10.36 Mt"
+     },
+     {
+      "label": "Southern area",
+      "value": "Potential of 3.56 Mt over 23.8 ha; rock at ≈ 61.5% Fe"
+     },
+     {
+      "label": "Density",
+      "value": "2.8 t/m³ in the northern area; 3.0 t/m³ in the southern area"
+     },
+     {
+      "label": "Drilling",
+      "value": "Not done yet; recommended by the study"
+     },
+     {
+      "label": "Relief",
+      "value": "1,010 to 1,090 m elevation"
+     },
+     {
+      "label": "Access and logistics",
+      "value": "≈ 150 km from Belo Horizonte by road; roads to the railway to the Port of Itaguaí (RJ)"
+     }
+    ],
+    "pt": [
+     {
+      "label": "Substância",
+      "value": "Minério de ferro: hematita; magnetita e martita na área sul"
+     },
+     {
+      "label": "Áreas",
+      "value": "Norte ≈ 265 ha e sul 418,32 ha, total ≈ 684 ha, mais a fazenda de 301 ha do mesmo titular sobre o alvo norte"
+     },
+     {
+      "label": "Trincheiras",
+      "value": "6 trincheiras na área norte; camada com 4,5 m de espessura média"
+     },
+     {
+      "label": "Teor nas trincheiras",
+      "value": "60,1% a 66,9% Fe; SiO₂ de 0,9% a 11,8% e P de 0,018% a 0,078%"
+     },
+     {
+      "label": "Recurso estimado, área norte",
+      "value": "Medido 0,99 Mt, indicado 0,51 Mt e inferido 8,86 Mt; total 10,36 Mt"
+     },
+     {
+      "label": "Área sul",
+      "value": "Potencial de 3,56 Mt em 23,8 ha; rocha com ≈ 61,5% Fe"
+     },
+     {
+      "label": "Densidade",
+      "value": "2,8 t/m³ na área norte; 3,0 t/m³ na área sul"
+     },
+     {
+      "label": "Sondagem",
+      "value": "Não realizada; recomendada pelo estudo"
+     },
+     {
+      "label": "Relevo",
+      "value": "1.010 a 1.090 m de altitude"
+     },
+     {
+      "label": "Acesso e escoamento",
+      "value": "≈ 150 km de Belo Horizonte por estrada; estradas até a ferrovia para o porto de Itaguaí (RJ)"
+     }
+    ]
+   },
    "price": null
   },
   {
@@ -643,6 +1159,100 @@
     "ar": "https://corretora-csc.github.io/ar/mina-das-flores/",
     "zh": "https://corretora-csc.github.io/zh/mina-das-flores/",
     "ja": "https://corretora-csc.github.io/ja/mina-das-flores/"
+   },
+   "technical": {
+    "en": [
+     {
+      "label": "Title",
+      "value": "Mine manifest registered in 1936; active mining concession"
+     },
+     {
+      "label": "Substance",
+      "value": "Manganese ore"
+     },
+     {
+      "label": "Area",
+      "value": "307.53 ha"
+     },
+     {
+      "label": "History",
+      "value": "5 holders since 1935; Vale group from 2005 to 2025"
+     },
+     {
+      "label": "Annual mining report",
+      "value": "Filed in March 2026"
+     },
+     {
+      "label": "Signs of mining",
+      "value": "Benched pits, slopes, stockpiles and yards"
+     },
+     {
+      "label": "Outcrops",
+      "value": "Massive blocks of dark rock on the southern ridge"
+     },
+     {
+      "label": "Site visit",
+      "value": "June 2026: five points, 28 photos and 3 samples"
+     },
+     {
+      "label": "Relief",
+      "value": "1,020 to 1,040 m elevation at the points visited"
+     },
+     {
+      "label": "Market and distances",
+      "value": "Ferroalloy plants in Barbacena and Ouro Preto; ≈ 20 km from São João del-Rei and 75 km from Barbacena, in a straight line"
+     },
+     {
+      "label": "Reserves",
+      "value": "No reserve report in this presentation"
+     }
+    ],
+    "pt": [
+     {
+      "label": "Título",
+      "value": "Manifesto de mina registrado em 1936; concessão de lavra ativa"
+     },
+     {
+      "label": "Substância",
+      "value": "Minério de manganês"
+     },
+     {
+      "label": "Área",
+      "value": "307,53 ha"
+     },
+     {
+      "label": "Histórico",
+      "value": "5 titulares desde 1935; grupo Vale de 2005 a 2025"
+     },
+     {
+      "label": "Relatório anual de lavra",
+      "value": "Entregue em março de 2026"
+     },
+     {
+      "label": "Sinais de lavra",
+      "value": "Cavas em bancadas, taludes, pilhas e pátios"
+     },
+     {
+      "label": "Afloramentos",
+      "value": "Blocos maciços de rocha escura na crista sul"
+     },
+     {
+      "label": "Visita técnica",
+      "value": "Junho de 2026: cinco pontos, 28 fotos e 3 amostras"
+     },
+     {
+      "label": "Relevo",
+      "value": "1.020 a 1.040 m de altitude nos pontos visitados"
+     },
+     {
+      "label": "Mercado e distâncias",
+      "value": "Ferroligas de Barbacena e Ouro Preto; ≈ 20 km de São João del-Rei e 75 km de Barbacena, em linha reta"
+     },
+     {
+      "label": "Reservas",
+      "value": "Sem relatório de reservas nesta apresentação"
+     }
+    ]
    },
    "price": {
     "amount": 15000000,
@@ -732,6 +1342,92 @@
     "zh": "https://corretora-csc.github.io/zh/queluzito/",
     "ja": "https://corretora-csc.github.io/ja/queluzito/"
    },
+   "technical": {
+    "en": [
+     {
+      "label": "ANM stage",
+      "value": "Mining concession application, with a development plan filed in 2025; exploration approved in 2024"
+     },
+     {
+      "label": "Manganese resources",
+      "value": "1.56 Mt measured, 0.54 Mt indicated and 5.09 Mt inferred, average grade ≈ 20% Mn"
+     },
+     {
+      "label": "Graphitic phyllite",
+      "value": "8.6 Mt measured and 9.4 Mt indicated"
+     },
+     {
+      "label": "Exploration",
+      "value": "29 drill holes (1,244 m), 12 trenches and a 1:20,000 geological map"
+     },
+     {
+      "label": "Mining before the concession",
+      "value": "Trial mining permit (guia de utilização) for 50,000 t/yr, extended in 2025 for 3 years"
+     },
+     {
+      "label": "Environmental licence",
+      "value": "Simplified licence for 50,000 t/yr, valid until 2028"
+     },
+     {
+      "label": "Mn in assays",
+      "value": "20.46% to 46.74% Mn in 6 samples (2020 and 2023)"
+     },
+     {
+      "label": "Other elements",
+      "value": "Fe 3.73% to 15.60%; SiO₂ 7.60% to 24.98%; P 0.069% to 0.208%"
+     },
+     {
+      "label": "Area",
+      "value": "1,757.7 ha, in Queluzito, Entre Rios de Minas and São Brás do Suaçuí"
+     },
+     {
+      "label": "Distances",
+      "value": "≈ 15 km from Conselheiro Lafaiete, 30 km from Ouro Branco and 60 km from Barbacena, in a straight line"
+     }
+    ],
+    "pt": [
+     {
+      "label": "Fase na ANM",
+      "value": "Requerimento de lavra, com plano de aproveitamento entregue em 2025; pesquisa aprovada em 2024"
+     },
+     {
+      "label": "Recursos de manganês",
+      "value": "1,56 Mt medido, 0,54 Mt indicado e 5,09 Mt inferido, teor médio ≈ 20% Mn"
+     },
+     {
+      "label": "Filito grafitoso",
+      "value": "8,6 Mt medido e 9,4 Mt indicado"
+     },
+     {
+      "label": "Pesquisa",
+      "value": "29 furos de sondagem (1.244 m), 12 trincheiras e mapa geológico 1:20.000"
+     },
+     {
+      "label": "Lavra antes da concessão",
+      "value": "Guia de utilização de 50.000 t/ano, prorrogada em 2025 por 3 anos"
+     },
+     {
+      "label": "Licença ambiental",
+      "value": "Licença simplificada para 50.000 t/ano, válida até 2028"
+     },
+     {
+      "label": "Teor de Mn nas análises",
+      "value": "20,46% a 46,74% Mn em 6 amostras (2020 e 2023)"
+     },
+     {
+      "label": "Outros elementos",
+      "value": "Fe de 3,73% a 15,60%; SiO₂ de 7,60% a 24,98%; P de 0,069% a 0,208%"
+     },
+     {
+      "label": "Área",
+      "value": "1.757,7 ha, em Queluzito, Entre Rios de Minas e São Brás do Suaçuí"
+     },
+     {
+      "label": "Distâncias",
+      "value": "≈ 15 km de Conselheiro Lafaiete, 30 km de Ouro Branco e 60 km de Barbacena, em linha reta"
+     }
+    ]
+   },
    "price": {
     "amount": 3500000,
     "currency": "BRL",
@@ -818,6 +1514,84 @@
     "ar": "https://corretora-csc.github.io/ar/fazenda-tres-marias/",
     "zh": "https://corretora-csc.github.io/zh/fazenda-tres-marias/",
     "ja": "https://corretora-csc.github.io/ja/fazenda-tres-marias/"
+   },
+   "technical": {
+    "en": [
+     {
+      "label": "Municipality",
+      "value": "Três Marias, Minas Gerais"
+     },
+     {
+      "label": "River basin",
+      "value": "São Francisco River (Upper São Francisco)"
+     },
+     {
+      "label": "Biome",
+      "value": "Cerrado"
+     },
+     {
+      "label": "Area",
+      "value": "702.69 ha (145.2 alqueires mineiros)"
+     },
+     {
+      "label": "Perimeter",
+      "value": "15.2 km"
+     },
+     {
+      "label": "Elevation",
+      "value": "564 to 767 m (average 678 m)"
+     },
+     {
+      "label": "Average slope",
+      "value": "12.9%"
+     },
+     {
+      "label": "Relief",
+      "value": "Flat-topped ridge to the northeast and a valley crossing the centre of the area"
+     },
+     {
+      "label": "Distances",
+      "value": "26.7 km from Três Marias town, ≈ 8 km from the São Francisco River and 243 km from Belo Horizonte, in a straight line"
+     }
+    ],
+    "pt": [
+     {
+      "label": "Município",
+      "value": "Três Marias, MG"
+     },
+     {
+      "label": "Bacia hidrográfica",
+      "value": "Rio São Francisco (Alto São Francisco)"
+     },
+     {
+      "label": "Bioma",
+      "value": "Cerrado"
+     },
+     {
+      "label": "Área",
+      "value": "702,69 ha (145,2 alqueires mineiros)"
+     },
+     {
+      "label": "Perímetro",
+      "value": "15,2 km"
+     },
+     {
+      "label": "Altitude",
+      "value": "564 a 767 m (média 678 m)"
+     },
+     {
+      "label": "Declividade média",
+      "value": "12,9%"
+     },
+     {
+      "label": "Relevo",
+      "value": "Topo aplainado a nordeste e um vale que atravessa o centro da área"
+     },
+     {
+      "label": "Distâncias",
+      "value": "26,7 km da sede de Três Marias, ≈ 8 km do Rio São Francisco e 243 km de Belo Horizonte, em linha reta"
+     }
+    ]
    },
    "price": null
   }

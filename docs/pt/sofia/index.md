@@ -23,6 +23,21 @@ Jazida de minério de ferro com 263,7 milhões de toneladas de recurso em itabir
 - Vizinha da mina Casa de Pedra, da CSN, no coração do Quadrilátero Ferrífero.
 - Venda por US$ 80 milhões, pagamento à vista, sem parceria.
 
+## Ficha técnica
+
+- Fase na ANM: Concessão de lavra
+- Substância: Minério de ferro (itabirito, com Fe e Mn)
+- Recurso medido: 27,6 Mt a 46,4% Fe
+- Recurso indicado: 81,8 Mt a 46,4% Fe
+- Recurso inferido: 154,3 Mt; total declarado de 263,7 Mt
+- Colúvio: 321 mil t
+- Produtos dos ensaios: Granulado 63% Fe, sinter feed 65% Fe e pellet feed 67% Fe
+- Recuperação de Fe: 84,6% e 90,8%, conforme o grupo de amostras
+- Relevo: 1.187 a 1.458 m de altitude (média 1.328 m), 271 m de desnível
+- Distância: 59 km de Belo Horizonte, em linha reta
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Belo Vale, MG · Quadrilátero Ferrífero. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.

@@ -23,6 +23,21 @@ Fläche in Curionópolis, in der Mineralprovinz Carajás, mit einem von der bras
 - 17,1 Millionen Tonnen Quarzit mit 99,14 % Siliziumdioxid, Rohstoff für metallisches Silizium.
 - In der Mineralprovinz Carajás, einer Region mit historischem Goldbergbau.
 
+## Technisches Datenblatt
+
+- Stand bei der ANM: Recht auf Beantragung der Abbaukonzession; Abschlussbericht von 2018, 2020 für Gold genehmigt
+- Rohstoffe: Gold (genehmigt); Palladium, Platin und Silizium (Quarzit)
+- Primärgold: 13,75 Mt mit 2,4 g/t, in 5 Erzkörpern (C1 bis C5)
+- Enthaltenes Gold: 33,0 t (gemessen 31,1 t; angezeigt 1,9 t)
+- Bohrungen: 85 Bohrungen à 50 m im Primärerz und 39 Bohrungen in den Rückständen
+- Rückstände alter Goldwäschereien: 1,25 Mt mit 0,4 g/t, mit 502 kg Gold, 186 kg Palladium und 112 kg Platin
+- Quarzit: 17,1 Mt (gemessen 10,0 Mt; angezeigt 7,1 Mt) mit 99,14 % SiO₂
+- Geochemie: Bodenraster über die gesamte Fläche (Au, As, Cu, Ni)
+- Entfernungen: ≈ 20 km von Curionópolis und 30 km von Parauapebas, Luftlinie; eine Straße durchquert die Fläche
+- Genehmigungen: Umweltlizenz für den Abbau noch einzuholen
+
+_Zusammenfassung des vollständigen Dossiers. Fotos, Karten, Laborberichte und Studien finden Sie im Dossier, das sich nach Angabe Ihrer E-Mail-Adresse öffnet._
+
 ## Lage
 
 Curionópolis und Marabá, Pará · Mineralprovinz Carajás. Ungefähre Lage. Grenzen und Koordinaten werden nach der Vertraulichkeitsvereinbarung übermittelt.

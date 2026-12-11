@@ -23,6 +23,21 @@ Ouro de alto teor a poucos metros da superfície, no norte de Cavalcante. As res
 - Estudo de exequibilidade técnico-econômica de 2023: usina de 25 t/dia e recuperação de 80%.
 - Geofísica aérea reprocessada em 2023 mostra anomalia sobre os dois blocos de minério.
 
+## Ficha técnica
+
+- Fase na ANM: Relatório final de pesquisa, exigência respondida em 2023
+- Reserva medida (Bloco B, cascalho): 32.551 t a 11,58 g/t, com 376,8 kg de ouro
+- Reserva indicada (Bloco A, veios de quartzo): 47.996 t a 13,2 g/t, com 634 kg de ouro
+- Reserva inferida: 37.174 t a 5,1 g/t, com 191 kg de ouro
+- Ouro total: 1,2 t, cerca de 38,6 mil onças
+- Pesquisa: Trado, solo, rocha, trincheiras, geofísica elétrica e aérea
+- Estudo de viabilidade (2023): Usina de 25 t/dia, recuperação de 80%, implantação em 6 meses
+- Investimento e VPL: Investimento de R$ 7,37 milhões (≈ US$ 1,3 mi); VPL de R$ 26,4 milhões (≈ US$ 4,7 mi) a 12% ao ano, com ouro a R$ 308/g (≈ US$ 54,3/g)
+- Distâncias: ≈ 55 km de Cavalcante e 280 km de Brasília, em linha reta
+- Licenciamento: Licença ambiental de lavra a obter
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.

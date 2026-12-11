@@ -24,6 +24,21 @@ Laufendes Unternehmen mit zwei genehmigten Bergbaurechten und einer gemessenen R
 - Fuhrpark mit 2 Radladern, 2 Baggern und 8 Lkw; Anlage mit Vor- und Nachbrechen und Siebung.
 - Labor mit Spektrometer, Tankstelle, Büros, Kantine, Unterkunft, Werkstatt und Genehmigung für eine neue Trockenanlage.
 
+## Technisches Datenblatt
+
+- Status: 2 Bergbaurechte in Betrieb, genehmigt
+- Gemessene Reserve: 5 Mt Magnetit
+- Bereits abgebaute Halden: 4 Mt Feinerz und 1 Mt reicheres Feinerz für die Trockenanreicherung
+- Stückerz auf Lager: 35.000 t
+- Anlage: Aufgeber, Vor- und Nachbrecher und Siebung
+- Fuhrpark: 2 Radlader, 2 Bagger und 8 Lkw
+- Qualitätskontrolle: Labor mit Spektrometer
+- Infrastruktur: Tankstelle, Werkstatt, Büros, Kantine und Unterkünfte
+- Grundstücke: 6, innerhalb des Unternehmens
+- Erweiterung: Genehmigung für eine weitere Trockenanlage
+
+_Zusammenfassung des vollständigen Dossiers. Fotos, Karten, Laborberichte und Studien finden Sie im Dossier, das sich nach Angabe Ihrer E-Mail-Adresse öffnet._
+
 ## Lage
 
 Eisernes Viereck, Minas Gerais. Ungefähre Lage. Grenzen und Koordinaten werden nach der Vertraulichkeitsvereinbarung übermittelt.

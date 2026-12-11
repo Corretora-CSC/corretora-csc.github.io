@@ -23,6 +23,20 @@ Hacienda de 702,69 hectáreas en el Cerrado, totalmente dentro del municipio de 
 - El 44% del área está orientado al norte.
 - A unos 27 km del embalse de Três Marias y 243 km de Belo Horizonte, en línea recta.
 
+## Ficha técnica
+
+- Municipio: Três Marias, Minas Gerais
+- Cuenca hidrográfica: Río São Francisco (Alto São Francisco)
+- Bioma: Cerrado
+- Área: 702,69 ha (145,2 alqueires mineiros)
+- Perímetro: 15,2 km
+- Altitud: 564 a 767 m (media 678 m)
+- Pendiente media: 12,9%
+- Relieve: Cima aplanada al noreste y un valle que cruza el centro del área
+- Distancias: 26,7 km de la ciudad de Três Marias, ≈ 8 km del río São Francisco y 243 km de Belo Horizonte, en línea recta
+
+_Resumen del dossier completo. Las fotos, mapas, análisis y estudios están en el dossier, que se abre con su correo._
+
 ## Ubicación
 
 Três Marias, Minas Gerais · cuenca del São Francisco. Ubicación aproximada. La poligonal y las coordenadas se envían tras el acuerdo de confidencialidad.

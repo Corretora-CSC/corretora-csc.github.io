@@ -24,6 +24,21 @@ Empresa em operação, com dois ativos minerários licenciados e reserva aferida
 - Frota de 2 carregadeiras, 2 escavadeiras e 8 caminhões; planta com britagem primária e secundária e peneiramento.
 - Laboratório com espectrômetro, posto de combustível, escritórios, refeitório, alojamentos, oficina e autorização para nova planta a seco.
 
+## Ficha técnica
+
+- Situação: 2 ativos minerários em operação, licenciados
+- Reserva aferida: 5 Mt de magnetita
+- Pilhas já lavradas: 4 Mt de finos e 1 Mt de finos ricos para concentração a seco
+- Granulado em estoque: 35 mil t
+- Planta: Alimentador, britador primário e secundário e peneiramento
+- Frota: 2 carregadeiras, 2 escavadeiras e 8 caminhões
+- Controle de qualidade: Laboratório com espectrômetro
+- Apoio: Posto de combustível, oficina, escritórios, refeitório e dormitórios
+- Imóveis: 6, dentro da empresa
+- Expansão: Autorização para instalar outra planta a seco
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Quadrilátero Ferrífero, MG. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.

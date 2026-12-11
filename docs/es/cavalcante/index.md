@@ -23,6 +23,21 @@ Oro de alta ley a pocos metros de la superficie, en el norte de Cavalcante. Las 
 - Estudio de factibilidad técnica y económica de 2023: planta de 25 t/día y recuperación del 80%.
 - Geofísica aérea reprocesada en 2023 muestra una anomalía sobre los dos bloques de mineral.
 
+## Ficha técnica
+
+- Fase en la ANM: Informe final de exploración, requerimiento respondido en 2023
+- Reserva medida (Bloque B, grava): 32.551 t a 11,58 g/t, con 376,8 kg de oro
+- Reserva indicada (Bloque A, vetas de cuarzo): 47.996 t a 13,2 g/t, con 634 kg de oro
+- Reserva inferida: 37.174 t a 5,1 g/t, con 191 kg de oro
+- Oro total: 1,2 t, unas 38.600 onzas
+- Exploración: Barreno, suelo, roca, trincheras, geofísica eléctrica y aérea
+- Estudio de factibilidad (2023): Planta de 25 t/día, recuperación del 80%, implantación en 6 meses
+- Inversión y VAN: Inversión de R$ 7,37 millones (≈ US$ 1,3 M); VAN de R$ 26,4 millones (≈ US$ 4,7 M) al 12% anual, con oro a R$ 308/g (≈ US$ 54,3/g)
+- Distancias: ≈ 55 km de Cavalcante y 280 km de Brasilia, en línea recta
+- Licencias: Licencia ambiental de explotación por obtener
+
+_Resumen del dossier completo. Las fotos, mapas, análisis y estudios están en el dossier, que se abre con su correo._
+
 ## Ubicación
 
 Cavalcante, Goiás · región de la Chapada dos Veadeiros. Ubicación aproximada. La poligonal y las coordenadas se envían tras el acuerdo de confidencialidad.

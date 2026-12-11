@@ -24,6 +24,21 @@ Explorationsgebiet für Gold im Norden von Roraima. In der ersten Kampagne zeigt
 - Rund 18 km Wege innerhalb der Fläche; etwa 4 Stunden auf der Straße von Boa Vista.
 - Region mit Dutzenden Goldbergbauverfahren in der Umgebung.
 
+## Technisches Datenblatt
+
+- Stand bei der ANM: Explorationserlaubnis im Grenzstreifen, mit Zustimmung des Nationalen Verteidigungsrats
+- Rohstoffe: Gold; Hinweise auf Kobalt, Barium, Mangan, Kupfer und Seltene Erden
+- Pfannen mit Gold: 26 von 58 (45 %), in den Teileinzugsgebieten Onça, Anta und Seriema
+- Höchste Anzahl: 48 Goldflitter, mit 26,1 mg Gold in einer Pfanne
+- Kobalt und Barium: 3.623 ppm Kobalt und 4,4 % Barium in einer manganreichen Zone
+- Seltene Erden: 0,78 % im Sediment; bis 37 % Oxide im Konzentrat
+- Durchgeführte Arbeiten: Aerogeophysik, Kartierung, Goldwaschen, Petrographie, Szintillometrie und 7 Schürfgruben
+- Relief: 122 bis 262 m Höhe (Mittel 176 m)
+- Zugang: ≈ 235 km von Boa Vista, rund 4 Stunden, über die BR-174 und Landesstraßen; letzter Abschnitt auf einem Feldweg, in der Regenzeit mit 4×4
+- Umgebung: 40 ANM-Verfahren, davon 33 für Gold
+
+_Zusammenfassung des vollständigen Dossiers. Fotos, Karten, Laborberichte und Studien finden Sie im Dossier, das sich nach Angabe Ihrer E-Mail-Adresse öffnet._
+
 ## Lage
 
 Amajari, Roraima · Guayana-Schild. Ungefähre Lage. Grenzen und Koordinaten werden nach der Vertraulichkeitsvereinbarung übermittelt.

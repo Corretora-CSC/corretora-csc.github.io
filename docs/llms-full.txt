@@ -75,6 +75,21 @@ Area in Curionópolis, in the Carajás Mineral Province, with a final exploratio
 - 17.1 million tonnes of quartzite with 99.14% silica, a feedstock for silicon metal.
 - In the Carajás Mineral Province, a region of historic gold mining.
 
+## Technical sheet
+
+- ANM stage: Right to apply for a mining concession; final report from 2018, approved for gold in 2020
+- Substances: Gold (approved); palladium, platinum and silicon (quartzite)
+- Primary gold: 13.75 Mt at 2.4 g/t, in 5 orebodies (C1 to C5)
+- Contained gold: 33.0 t (measured 31.1 t; indicated 1.9 t)
+- Drilling: 85 holes of 50 m in primary ore and 39 holes in the tailings
+- Old-workings tailings: 1.25 Mt at 0.4 g/t, with 502 kg of gold, 186 kg of palladium and 112 kg of platinum
+- Quartzite: 17.1 Mt (measured 10.0 Mt; indicated 7.1 Mt) at 99.14% SiO₂
+- Geochemistry: Soil grid over the whole area (Au, As, Cu, Ni)
+- Distances: ≈ 20 km from Curionópolis and 30 km from Parauapebas, in a straight line; a road crosses the area
+- Permitting: Mining environmental licence still to be obtained
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
+
 ## Location
 
 Curionópolis and Marabá, Pará · Carajás Mineral Province. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.
@@ -120,6 +135,21 @@ High-grade gold a few metres below surface in northern Cavalcante. Reserves, res
 - Indicated reserve of 634 kg of gold in hematite-bearing quartz veins at 13.2 g/t.
 - 2023 technical and economic feasibility study: 25 t/day plant and 80% recovery.
 - Airborne geophysics reprocessed in 2023 shows an anomaly over both ore blocks.
+
+## Technical sheet
+
+- ANM stage: Final exploration report, ANM request answered in 2023
+- Measured reserve (Block B, gravel): 32,551 t at 11.58 g/t, with 376.8 kg of gold
+- Indicated reserve (Block A, quartz veins): 47,996 t at 13.2 g/t, with 634 kg of gold
+- Inferred reserve: 37,174 t at 5.1 g/t, with 191 kg of gold
+- Total gold: 1.2 t, about 38,600 ounces
+- Exploration: Auger, soil, rock, trenches, electrical and airborne geophysics
+- Feasibility study (2023): 25 t/day plant, 80% recovery, 6-month build
+- Capex and NPV: Capex of R$ 7.37 million (≈ US$ 1.3M); NPV of R$ 26.4 million (≈ US$ 4.7M) at 12% a year, with gold at R$ 308/g (≈ US$ 54.3/g)
+- Distances: ≈ 55 km from Cavalcante and 280 km from Brasília, in a straight line
+- Permitting: Mining environmental licence still to be obtained
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
 
 ## Location
 
@@ -168,6 +198,21 @@ Gold exploration area in northern Roraima. In the first campaign, 26 of 58 pan c
 - About 18 km of roads inside the area; about 4 hours by road from Boa Vista.
 - Region with dozens of gold mining processes nearby.
 
+## Technical sheet
+
+- ANM stage: Exploration permit, in the border zone, with consent from the National Defence Council
+- Substances: Gold; signs of cobalt, barium, manganese, copper and rare earths
+- Pans with gold: 26 of 58 (45%), in the Onça, Anta and Seriema sub-basins
+- Highest count: 48 specks, with 26.1 mg of gold in one pan
+- Cobalt and barium: 3,623 ppm cobalt and 4.4% barium in a manganese-rich zone
+- Rare earths: 0.78% in sediment; up to 37% oxides in concentrate
+- Work done: Airborne geophysics, mapping, panning, petrography, scintillometry and 7 pits
+- Relief: 122 to 262 m elevation (average 176 m)
+- Access: ≈ 235 km from Boa Vista, about 4 hours, via BR-174 and state roads; last stretch on a dirt road, 4×4 in the rainy season
+- Surroundings: 40 ANM processes, 33 of them for gold
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
+
 ## Location
 
 Amajari, Roraima · Guiana Shield. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.
@@ -213,6 +258,21 @@ Iron ore deposit with 263.7 million tonnes of itabirite resources, at the mining
 - Concentration tests indicate pellet feed at 67% Fe.
 - Next to CSN's Casa de Pedra mine, in the heart of the Iron Quadrangle.
 - For sale at US$ 80 million, cash payment, no partnership.
+
+## Technical sheet
+
+- ANM stage: Mining concession
+- Substance: Iron ore (itabirite, with Fe and Mn)
+- Measured resource: 27.6 Mt at 46.4% Fe
+- Indicated resource: 81.8 Mt at 46.4% Fe
+- Inferred resource: 154.3 Mt; total declared 263.7 Mt
+- Colluvium: 321,000 t
+- Test products: Lump ore 63% Fe, sinter feed 65% Fe and pellet feed 67% Fe
+- Fe recovery: 84.6% and 90.8%, depending on the sample group
+- Relief: 1,187 to 1,458 m elevation (average 1,328 m), 271 m of relief
+- Distance: 59 km from Belo Horizonte, in a straight line
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
 
 ## Location
 
@@ -261,6 +321,21 @@ Operating company with two licensed mining rights and a measured reserve of 5 mi
 - Fleet of 2 loaders, 2 excavators and 8 trucks; plant with primary and secondary crushing and screening.
 - Lab with spectrometer, fuel station, offices, canteen, lodging, workshop and a permit for a new dry plant.
 
+## Technical sheet
+
+- Status: 2 mining rights in operation, licensed
+- Measured reserve: 5 Mt of magnetite
+- Stockpiles already mined: 4 Mt of fines and 1 Mt of richer fines for dry concentration
+- Lump ore in stock: 35,000 t
+- Plant: Feeder, primary and secondary crushers and screening
+- Fleet: 2 loaders, 2 excavators and 8 trucks
+- Quality control: Laboratory with spectrometer
+- Support: Fuel station, workshop, offices, canteen and lodging
+- Properties: 6, within the company
+- Expansion: Permit to install another dry plant
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
+
 ## Location
 
 Iron Quadrangle, Minas Gerais. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.
@@ -307,6 +382,21 @@ Two adjoining areas totalling about 684 hectares, plus the same owner's farm, am
 - A 301 ha farm owned by the same owner covers the centre of both areas.
 - Among operating iron ore mines, with roads to the railway to the Port of Itaguaí.
 
+## Technical sheet
+
+- Substance: Iron ore: hematite; magnetite and martite in the southern area
+- Areas: North ≈ 265 ha and south 418.32 ha, total ≈ 684 ha, plus the same owner's 301 ha farm over the northern target
+- Trenches: 6 trenches in the northern area; layer 4.5 m thick on average
+- Trench grades: 60.1% to 66.9% Fe; SiO₂ 0.9% to 11.8% and P 0.018% to 0.078%
+- Estimated resource, northern area: Measured 0.99 Mt, indicated 0.51 Mt and inferred 8.86 Mt; total 10.36 Mt
+- Southern area: Potential of 3.56 Mt over 23.8 ha; rock at ≈ 61.5% Fe
+- Density: 2.8 t/m³ in the northern area; 3.0 t/m³ in the southern area
+- Drilling: Not done yet; recommended by the study
+- Relief: 1,010 to 1,090 m elevation
+- Access and logistics: ≈ 150 km from Belo Horizonte by road; roads to the railway to the Port of Itaguaí (RJ)
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
+
 ## Location
 
 Passa Tempo and Desterro de Entre Rios, Minas Gerais · SW of the Iron Quadrangle. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.
@@ -352,6 +442,22 @@ Manganese mining concession registered in 1936 as a mine manifest, before Brazil
 - Held by the Vale group from 2005 to 2025.
 - Site visit in June 2026: benched pits, yard with stockpile and outcrops; samples collected.
 - About 75 km from the Barbacena ferroalloy plants, natural buyers of manganese ore.
+
+## Technical sheet
+
+- Title: Mine manifest registered in 1936; active mining concession
+- Substance: Manganese ore
+- Area: 307.53 ha
+- History: 5 holders since 1935; Vale group from 2005 to 2025
+- Annual mining report: Filed in March 2026
+- Signs of mining: Benched pits, slopes, stockpiles and yards
+- Outcrops: Massive blocks of dark rock on the southern ridge
+- Site visit: June 2026: five points, 28 photos and 3 samples
+- Relief: 1,020 to 1,040 m elevation at the points visited
+- Market and distances: Ferroalloy plants in Barbacena and Ouro Preto; ≈ 20 km from São João del-Rei and 75 km from Barbacena, in a straight line
+- Reserves: No reserve report in this presentation
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
 
 ## Location
 
@@ -400,6 +506,21 @@ Exploration approved by ANM in 2024, with 1.56 million tonnes of measured mangan
 - Trial mining permit and environmental licence for 50,000 t/yr.
 - In the Conselheiro Lafaiete manganese district, near ore buyers and ferroalloy plants.
 
+## Technical sheet
+
+- ANM stage: Mining concession application, with a development plan filed in 2025; exploration approved in 2024
+- Manganese resources: 1.56 Mt measured, 0.54 Mt indicated and 5.09 Mt inferred, average grade ≈ 20% Mn
+- Graphitic phyllite: 8.6 Mt measured and 9.4 Mt indicated
+- Exploration: 29 drill holes (1,244 m), 12 trenches and a 1:20,000 geological map
+- Mining before the concession: Trial mining permit (guia de utilização) for 50,000 t/yr, extended in 2025 for 3 years
+- Environmental licence: Simplified licence for 50,000 t/yr, valid until 2028
+- Mn in assays: 20.46% to 46.74% Mn in 6 samples (2020 and 2023)
+- Other elements: Fe 3.73% to 15.60%; SiO₂ 7.60% to 24.98%; P 0.069% to 0.208%
+- Area: 1,757.7 ha, in Queluzito, Entre Rios de Minas and São Brás do Suaçuí
+- Distances: ≈ 15 km from Conselheiro Lafaiete, 30 km from Ouro Branco and 60 km from Barbacena, in a straight line
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
+
 ## Location
 
 Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.
@@ -445,6 +566,20 @@ A 702.69-hectare farm in the Cerrado, entirely within the municipality of Três 
 - Varied relief: flat top to the northeast and a central valley; average slope 12.9%.
 - 44% of the area faces north.
 - About 27 km from the Três Marias reservoir and 243 km from Belo Horizonte, in a straight line.
+
+## Technical sheet
+
+- Municipality: Três Marias, Minas Gerais
+- River basin: São Francisco River (Upper São Francisco)
+- Biome: Cerrado
+- Area: 702.69 ha (145.2 alqueires mineiros)
+- Perimeter: 15.2 km
+- Elevation: 564 to 767 m (average 678 m)
+- Average slope: 12.9%
+- Relief: Flat-topped ridge to the northeast and a valley crossing the centre of the area
+- Distances: 26.7 km from Três Marias town, ≈ 8 km from the São Francisco River and 243 km from Belo Horizonte, in a straight line
+
+_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
 
 ## Location
 
@@ -537,6 +672,21 @@ Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Proví
 - 17,1 milhões de toneladas de quartzito com 99,14% de sílica, matéria-prima para silício metálico.
 - Na Província Mineral de Carajás, região de garimpo histórico de ouro.
 
+## Ficha técnica
+
+- Fase na ANM: Direito de requerer a lavra; relatório final de 2018, aprovado para ouro em 2020
+- Substâncias: Ouro (aprovada); paládio, platina e silício (quartzito)
+- Ouro primário: 13,75 Mt a 2,4 g/t, em 5 corpos (C1 a C5)
+- Ouro contido: 33,0 t (medido 31,1 t; indicado 1,9 t)
+- Sondagem: 85 furos de 50 m no minério primário e 39 furos nos rejeitos
+- Rejeitos de garimpo: 1,25 Mt a 0,4 g/t, com 502 kg de ouro, 186 kg de paládio e 112 kg de platina
+- Quartzito: 17,1 Mt (medida 10,0 Mt; indicada 7,1 Mt) com 99,14% de SiO₂
+- Geoquímica: Malha de solo em toda a área (Au, As, Cu, Ni)
+- Distâncias: ≈ 20 km de Curionópolis e 30 km de Parauapebas, em linha reta; estrada atravessa a área
+- Licenciamento: Licença ambiental de lavra a obter
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Curionópolis e Marabá, PA · Província Mineral de Carajás. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.
@@ -582,6 +732,21 @@ Ouro de alto teor a poucos metros da superfície, no norte de Cavalcante. As res
 - Reserva indicada de 634 kg de ouro em veios de quartzo com hematita, a 13,2 g/t.
 - Estudo de exequibilidade técnico-econômica de 2023: usina de 25 t/dia e recuperação de 80%.
 - Geofísica aérea reprocessada em 2023 mostra anomalia sobre os dois blocos de minério.
+
+## Ficha técnica
+
+- Fase na ANM: Relatório final de pesquisa, exigência respondida em 2023
+- Reserva medida (Bloco B, cascalho): 32.551 t a 11,58 g/t, com 376,8 kg de ouro
+- Reserva indicada (Bloco A, veios de quartzo): 47.996 t a 13,2 g/t, com 634 kg de ouro
+- Reserva inferida: 37.174 t a 5,1 g/t, com 191 kg de ouro
+- Ouro total: 1,2 t, cerca de 38,6 mil onças
+- Pesquisa: Trado, solo, rocha, trincheiras, geofísica elétrica e aérea
+- Estudo de viabilidade (2023): Usina de 25 t/dia, recuperação de 80%, implantação em 6 meses
+- Investimento e VPL: Investimento de R$ 7,37 milhões (≈ US$ 1,3 mi); VPL de R$ 26,4 milhões (≈ US$ 4,7 mi) a 12% ao ano, com ouro a R$ 308/g (≈ US$ 54,3/g)
+- Distâncias: ≈ 55 km de Cavalcante e 280 km de Brasília, em linha reta
+- Licenciamento: Licença ambiental de lavra a obter
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
 
 ## Localização
 
@@ -630,6 +795,21 @@ _Dólar estimado com câmbio de R$ 5,68 (07/12/2026), arredondado para cima._
 - Cerca de 18 km de estradas dentro da área; acesso a partir de Boa Vista em cerca de 4 horas.
 - Região com dezenas de processos de ouro no entorno.
 
+## Ficha técnica
+
+- Fase na ANM: Autorização de pesquisa, em faixa de fronteira, com assentimento do Conselho de Defesa Nacional
+- Substâncias: Ouro; indícios de cobalto, bário, manganês, cobre e terras raras
+- Bateias com ouro: 26 de 58 (45%), nas sub-bacias Onça, Anta e Seriema
+- Maior contagem: 48 pintas, com 26,1 mg de ouro numa bateia
+- Cobalto e bário: 3.623 ppm de cobalto e 4,4% de bário em zona manganesífera
+- Terras raras: 0,78% em sedimento; até 37% de óxidos em concentrado
+- Trabalhos feitos: Aerogeofísica, mapeamento, bateia, petrografia, cintilometria e 7 cavas
+- Relevo: 122 a 262 m de altitude (média 176 m)
+- Acesso: ≈ 235 km de Boa Vista, cerca de 4 horas, pela BR-174 e rodovias estaduais; trecho final em vicinal, com 4×4 na chuva
+- Entorno: 40 processos na ANM, 33 deles de ouro
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Amajari, RR · Escudo das Guianas. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.
@@ -675,6 +855,21 @@ Jazida de minério de ferro com 263,7 milhões de toneladas de recurso em itabir
 - Testes de concentração indicam pellet feed com 67% de Fe.
 - Vizinha da mina Casa de Pedra, da CSN, no coração do Quadrilátero Ferrífero.
 - Venda por US$ 80 milhões, pagamento à vista, sem parceria.
+
+## Ficha técnica
+
+- Fase na ANM: Concessão de lavra
+- Substância: Minério de ferro (itabirito, com Fe e Mn)
+- Recurso medido: 27,6 Mt a 46,4% Fe
+- Recurso indicado: 81,8 Mt a 46,4% Fe
+- Recurso inferido: 154,3 Mt; total declarado de 263,7 Mt
+- Colúvio: 321 mil t
+- Produtos dos ensaios: Granulado 63% Fe, sinter feed 65% Fe e pellet feed 67% Fe
+- Recuperação de Fe: 84,6% e 90,8%, conforme o grupo de amostras
+- Relevo: 1.187 a 1.458 m de altitude (média 1.328 m), 271 m de desnível
+- Distância: 59 km de Belo Horizonte, em linha reta
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
 
 ## Localização
 
@@ -723,6 +918,21 @@ Empresa em operação, com dois ativos minerários licenciados e reserva aferida
 - Frota de 2 carregadeiras, 2 escavadeiras e 8 caminhões; planta com britagem primária e secundária e peneiramento.
 - Laboratório com espectrômetro, posto de combustível, escritórios, refeitório, alojamentos, oficina e autorização para nova planta a seco.
 
+## Ficha técnica
+
+- Situação: 2 ativos minerários em operação, licenciados
+- Reserva aferida: 5 Mt de magnetita
+- Pilhas já lavradas: 4 Mt de finos e 1 Mt de finos ricos para concentração a seco
+- Granulado em estoque: 35 mil t
+- Planta: Alimentador, britador primário e secundário e peneiramento
+- Frota: 2 carregadeiras, 2 escavadeiras e 8 caminhões
+- Controle de qualidade: Laboratório com espectrômetro
+- Apoio: Posto de combustível, oficina, escritórios, refeitório e dormitórios
+- Imóveis: 6, dentro da empresa
+- Expansão: Autorização para instalar outra planta a seco
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Quadrilátero Ferrífero, MG. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.
@@ -769,6 +979,21 @@ Duas áreas contíguas com cerca de 684 hectares e a fazenda do mesmo dono, entr
 - Fazenda de 301 ha do mesmo proprietário cobre o centro das duas áreas.
 - Entre minas de ferro em operação, com estradas até a ferrovia para o Porto de Itaguaí.
 
+## Ficha técnica
+
+- Substância: Minério de ferro: hematita; magnetita e martita na área sul
+- Áreas: Norte ≈ 265 ha e sul 418,32 ha, total ≈ 684 ha, mais a fazenda de 301 ha do mesmo titular sobre o alvo norte
+- Trincheiras: 6 trincheiras na área norte; camada com 4,5 m de espessura média
+- Teor nas trincheiras: 60,1% a 66,9% Fe; SiO₂ de 0,9% a 11,8% e P de 0,018% a 0,078%
+- Recurso estimado, área norte: Medido 0,99 Mt, indicado 0,51 Mt e inferido 8,86 Mt; total 10,36 Mt
+- Área sul: Potencial de 3,56 Mt em 23,8 ha; rocha com ≈ 61,5% Fe
+- Densidade: 2,8 t/m³ na área norte; 3,0 t/m³ na área sul
+- Sondagem: Não realizada; recomendada pelo estudo
+- Relevo: 1.010 a 1.090 m de altitude
+- Acesso e escoamento: ≈ 150 km de Belo Horizonte por estrada; estradas até a ferrovia para o porto de Itaguaí (RJ)
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Passa Tempo e Desterro de Entre Rios, MG · sudoeste do Quadrilátero. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.
@@ -814,6 +1039,22 @@ Concessão de lavra de manganês registrada em 1936 como manifesto de mina, ante
 - Pertenceu ao grupo Vale de 2005 a 2025.
 - Visita técnica em junho de 2026: cavas em bancadas, pátio com pilha e afloramentos, com amostras coletadas.
 - A cerca de 75 km das ferroligas de Barbacena, compradoras naturais de minério de manganês.
+
+## Ficha técnica
+
+- Título: Manifesto de mina registrado em 1936; concessão de lavra ativa
+- Substância: Minério de manganês
+- Área: 307,53 ha
+- Histórico: 5 titulares desde 1935; grupo Vale de 2005 a 2025
+- Relatório anual de lavra: Entregue em março de 2026
+- Sinais de lavra: Cavas em bancadas, taludes, pilhas e pátios
+- Afloramentos: Blocos maciços de rocha escura na crista sul
+- Visita técnica: Junho de 2026: cinco pontos, 28 fotos e 3 amostras
+- Relevo: 1.020 a 1.040 m de altitude nos pontos visitados
+- Mercado e distâncias: Ferroligas de Barbacena e Ouro Preto; ≈ 20 km de São João del-Rei e 75 km de Barbacena, em linha reta
+- Reservas: Sem relatório de reservas nesta apresentação
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
 
 ## Localização
 
@@ -862,6 +1103,21 @@ Pesquisa aprovada pela ANM em 2024, com 1,56 milhão de toneladas de recurso med
 - Guia de utilização e licença ambiental para 50 mil t/ano.
 - No distrito manganesífero de Conselheiro Lafaiete, perto de compradores de minério e de ferroligas.
 
+## Ficha técnica
+
+- Fase na ANM: Requerimento de lavra, com plano de aproveitamento entregue em 2025; pesquisa aprovada em 2024
+- Recursos de manganês: 1,56 Mt medido, 0,54 Mt indicado e 5,09 Mt inferido, teor médio ≈ 20% Mn
+- Filito grafitoso: 8,6 Mt medido e 9,4 Mt indicado
+- Pesquisa: 29 furos de sondagem (1.244 m), 12 trincheiras e mapa geológico 1:20.000
+- Lavra antes da concessão: Guia de utilização de 50.000 t/ano, prorrogada em 2025 por 3 anos
+- Licença ambiental: Licença simplificada para 50.000 t/ano, válida até 2028
+- Teor de Mn nas análises: 20,46% a 46,74% Mn em 6 amostras (2020 e 2023)
+- Outros elementos: Fe de 3,73% a 15,60%; SiO₂ de 7,60% a 24,98%; P de 0,069% a 0,208%
+- Área: 1.757,7 ha, em Queluzito, Entre Rios de Minas e São Brás do Suaçuí
+- Distâncias: ≈ 15 km de Conselheiro Lafaiete, 30 km de Ouro Branco e 60 km de Barbacena, em linha reta
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
+
 ## Localização
 
 Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.
@@ -907,6 +1163,20 @@ Fazenda de 702,69 hectares no Cerrado, inteira dentro do município de Três Mar
 - Relevo variado: topo aplainado a nordeste e vale no centro; declividade média de 12,9%.
 - 44% da área com face voltada para o norte.
 - Cerca de 27 km da Represa de Três Marias e 243 km de Belo Horizonte, em linha reta.
+
+## Ficha técnica
+
+- Município: Três Marias, MG
+- Bacia hidrográfica: Rio São Francisco (Alto São Francisco)
+- Bioma: Cerrado
+- Área: 702,69 ha (145,2 alqueires mineiros)
+- Perímetro: 15,2 km
+- Altitude: 564 a 767 m (média 678 m)
+- Declividade média: 12,9%
+- Relevo: Topo aplainado a nordeste e um vale que atravessa o centro da área
+- Distâncias: 26,7 km da sede de Três Marias, ≈ 8 km do Rio São Francisco e 243 km de Belo Horizonte, em linha reta
+
+_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
 
 ## Localização
 

@@ -23,6 +23,21 @@ Yacimiento de mineral de hierro con 263,7 millones de toneladas de recursos en i
 - Vecina de la mina Casa de Pedra, de CSN, en el corazón del Cuadrilátero Ferrífero.
 - Venta por US$ 80 millones, pago al contado, sin sociedad.
 
+## Ficha técnica
+
+- Fase en la ANM: Concesión de explotación
+- Sustancia: Mineral de hierro (itabirita, con Fe y Mn)
+- Recurso medido: 27,6 Mt a 46,4% Fe
+- Recurso indicado: 81,8 Mt a 46,4% Fe
+- Recurso inferido: 154,3 Mt; total declarado de 263,7 Mt
+- Coluvio: 321.000 t
+- Productos de los ensayos: Granulado 63% Fe, sinter feed 65% Fe y pellet feed 67% Fe
+- Recuperación de Fe: 84,6% y 90,8%, según el grupo de muestras
+- Relieve: 1.187 a 1.458 m de altitud (media 1.328 m), 271 m de desnivel
+- Distancia: 59 km de Belo Horizonte, en línea recta
+
+_Resumen del dossier completo. Las fotos, mapas, análisis y estudios están en el dossier, que se abre con su correo._
+
 ## Ubicación
 
 Belo Vale, Minas Gerais · Cuadrilátero Ferrífero. Ubicación aproximada. La poligonal y las coordenadas se envían tras el acuerdo de confidencialidad.
