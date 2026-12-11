@@ -3,7 +3,7 @@
 Mineral de manganeso · Ritápolis, Minas Gerais · Campo das Vertentes
 
 **Situación:** Concesión de explotación
-**Precio:** A consultar
+**Precio:** US$ 15 millones
 
 Concesión de explotación de manganeso registrada en 1936 como manifiesto de mina, anterior al Código de Minería de Brasil. Estuvo veinte años con el grupo Vale, que la cedió en 2025. En el terreno hay tajos en bancos, pilas y afloramientos de roca oscura.
 

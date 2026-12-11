@@ -3,7 +3,7 @@
 Hochgradiges Gold · Cavalcante, Goiás · Region Chapada dos Veadeiros
 
 **Status:** Explorationsabschlussbericht
-**Preis:** Auf Anfrage
+**Preis:** 3 Millionen US-Dollar
 
 Hochgradiges Gold wenige Meter unter der Oberfläche im Norden von Cavalcante. Die 2023 auf Verlangen der ANM neu berechneten Reserven umfassen 1,2 Tonnen Gold in Schottern und Quarzgängen, mit einer Machbarkeitsstudie für eine Anlage mit 25 t/Tag.
 

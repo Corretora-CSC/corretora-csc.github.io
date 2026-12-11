@@ -3,7 +3,7 @@
 High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region
 
 **Status:** Final exploration report
-**Price:** On request
+**Price:** US$ 3 million
 
 High-grade gold a few metres below surface in northern Cavalcante. Reserves, restated in 2023 at ANM's request, total 1.2 tonnes of gold in gravel and quartz veins, with a feasibility study for a 25 t/day plant.
 

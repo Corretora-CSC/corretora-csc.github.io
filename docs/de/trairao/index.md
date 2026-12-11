@@ -3,7 +3,8 @@
 Gold · Kobalt · Seltene Erden · Amajari, Roraima · Guayana-Schild
 
 **Status:** Explorationserlaubnis
-**Preis:** Auf Anfrage
+**Preis:** 8 Millionen Reais · ≈ 1,5 Millionen US-Dollar
+_US$ geschätzt zu R$ 5,68 je US$ (07.12.2026), aufgerundet._
 
 Explorationsgebiet für Gold im Norden von Roraima. In der ersten Kampagne zeigten 26 von 58 Waschpfannenkonzentraten sichtbares Gold, in drei Teileinzugsgebieten. Die Analysen deuten zudem auf Kobalt, Barium und Seltene Erden hin.
 

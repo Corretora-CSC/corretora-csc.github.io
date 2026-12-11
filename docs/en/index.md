@@ -4,14 +4,14 @@ Gold, iron ore and manganese deposits and a farm in the Minas Gerais Cerrado, wi
 
 ## The assets
 
-1. [Curionópolis Project](https://corretora-csc.github.io/en/curionopolis/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: On request
-2. [Cavalcante Project](https://corretora-csc.github.io/en/cavalcante/): High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region · Final exploration report · Price: On request
-3. [Trairão I Project](https://corretora-csc.github.io/en/trairao/): Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield · Exploration permit · Price: On request
+1. [Curionópolis Project](https://corretora-csc.github.io/en/curionopolis/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: US$ 1 to 3B
+2. [Cavalcante Project](https://corretora-csc.github.io/en/cavalcante/): High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region · Final exploration report · Price: US$ 3M
+3. [Trairão I Project](https://corretora-csc.github.io/en/trairao/): Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield · Exploration permit · Price: R$ 8M (≈ US$ 1.5M)
 4. [Sofia Project](https://corretora-csc.github.io/en/sofia/): Iron ore · Itabirite · Belo Vale, Minas Gerais · Iron Quadrangle · Mining concession · Price: US$ 80M
 5. [Iron Quadrangle Magnetite Mine](https://corretora-csc.github.io/en/magnetita/): Iron ore · Magnetite · Iron Quadrangle, Minas Gerais · Operating · Price: R$ 60M (≈ US$ 10.6M)
 6. [São Jorge Project](https://corretora-csc.github.io/en/sao-jorge/): Iron ore · Hematite · Passa Tempo and Desterro de Entre Rios, Minas Gerais · SW of the Iron Quadrangle · Estimated resource · Price: On request
-7. [Mina das Flores](https://corretora-csc.github.io/en/mina-das-flores/): Manganese ore · Ritápolis, Minas Gerais · Campo das Vertentes · Mining concession · Price: On request
-8. [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore · Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district · Exploration approved · Price: On request
+7. [Mina das Flores](https://corretora-csc.github.io/en/mina-das-flores/): Manganese ore · Ritápolis, Minas Gerais · Campo das Vertentes · Mining concession · Price: US$ 15M
+8. [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore · Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district · Exploration approved · Price: R$ 3.5M (≈ US$ 0.7M)
 9. [Três Marias Farm](https://corretora-csc.github.io/en/fazenda-tres-marias/): Rural property · Cerrado · Três Marias, Minas Gerais · São Francisco basin · Rural property · Price: On request
 
 ## How it works

@@ -3,7 +3,8 @@
 Minério de manganês · Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete
 
 **Situação:** Pesquisa aprovada
-**Preço:** Sob consulta
+**Preço:** R$ 3,5 milhões · ≈ US$ 0,7 milhão
+_Dólar estimado com câmbio de R$ 5,68 (07/12/2026), arredondado para cima._
 
 Pesquisa aprovada pela ANM em 2024, com 1,56 milhão de toneladas de recurso medido de minério de manganês, e processo em requerimento de lavra. Uma guia de utilização, prorrogada em 2025, e a licença ambiental permitem lavrar 50 mil toneladas por ano antes da concessão.
 

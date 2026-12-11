@@ -14,14 +14,14 @@ Gold, iron ore and manganese deposits and a farm in the Minas Gerais Cerrado, wi
 
 ## The assets
 
-1. [Curionópolis Project](https://corretora-csc.github.io/en/curionopolis/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: On request
-2. [Cavalcante Project](https://corretora-csc.github.io/en/cavalcante/): High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region · Final exploration report · Price: On request
-3. [Trairão I Project](https://corretora-csc.github.io/en/trairao/): Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield · Exploration permit · Price: On request
+1. [Curionópolis Project](https://corretora-csc.github.io/en/curionopolis/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: US$ 1 to 3B
+2. [Cavalcante Project](https://corretora-csc.github.io/en/cavalcante/): High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region · Final exploration report · Price: US$ 3M
+3. [Trairão I Project](https://corretora-csc.github.io/en/trairao/): Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield · Exploration permit · Price: R$ 8M (≈ US$ 1.5M)
 4. [Sofia Project](https://corretora-csc.github.io/en/sofia/): Iron ore · Itabirite · Belo Vale, Minas Gerais · Iron Quadrangle · Mining concession · Price: US$ 80M
 5. [Iron Quadrangle Magnetite Mine](https://corretora-csc.github.io/en/magnetita/): Iron ore · Magnetite · Iron Quadrangle, Minas Gerais · Operating · Price: R$ 60M (≈ US$ 10.6M)
 6. [São Jorge Project](https://corretora-csc.github.io/en/sao-jorge/): Iron ore · Hematite · Passa Tempo and Desterro de Entre Rios, Minas Gerais · SW of the Iron Quadrangle · Estimated resource · Price: On request
-7. [Mina das Flores](https://corretora-csc.github.io/en/mina-das-flores/): Manganese ore · Ritápolis, Minas Gerais · Campo das Vertentes · Mining concession · Price: On request
-8. [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore · Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district · Exploration approved · Price: On request
+7. [Mina das Flores](https://corretora-csc.github.io/en/mina-das-flores/): Manganese ore · Ritápolis, Minas Gerais · Campo das Vertentes · Mining concession · Price: US$ 15M
+8. [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore · Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district · Exploration approved · Price: R$ 3.5M (≈ US$ 0.7M)
 9. [Três Marias Farm](https://corretora-csc.github.io/en/fazenda-tres-marias/): Rural property · Cerrado · Três Marias, Minas Gerais · São Francisco basin · Rural property · Price: On request
 
 ## How it works
@@ -55,7 +55,7 @@ _Informational material, not a binding offer. Technical data come from the owner
 Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province
 
 **Status:** Final report approved
-**Price:** On request
+**Price:** US$ 1 to 3 billion · estimated range, price not yet set
 
 Area in Curionópolis, in the Carajás Mineral Province, with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Tailings from old placer workings also hold gold, palladium and platinum, and there is quartzite with 99% silica.
 
@@ -101,7 +101,7 @@ _Informational material, not a binding offer. Technical data come from the owner
 High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region
 
 **Status:** Final exploration report
-**Price:** On request
+**Price:** US$ 3 million
 
 High-grade gold a few metres below surface in northern Cavalcante. Reserves, restated in 2023 at ANM's request, total 1.2 tonnes of gold in gravel and quartz veins, with a feasibility study for a 25 t/day plant.
 
@@ -147,7 +147,8 @@ _Informational material, not a binding offer. Technical data come from the owner
 Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield
 
 **Status:** Exploration permit
-**Price:** On request
+**Price:** R$ 8 million · ≈ US$ 1.5 million
+_USD estimated at R$ 5.68 per US$ (2026-12-07), rounded up._
 
 Gold exploration area in northern Roraima. In the first campaign, 26 of 58 pan concentrates showed visible gold, in three sub-basins. Analyses also point to cobalt, barium and rare earths.
 
@@ -332,7 +333,7 @@ _Informational material, not a binding offer. Technical data come from the owner
 Manganese ore · Ritápolis, Minas Gerais · Campo das Vertentes
 
 **Status:** Mining concession
-**Price:** On request
+**Price:** US$ 15 million
 
 Manganese mining concession registered in 1936 as a mine manifest, before Brazil's Mining Code. It was held by the Vale group for twenty years, which transferred it in 2025. On site there are benched pits, stockpiles and dark rock outcrops.
 
@@ -378,7 +379,8 @@ _Informational material, not a binding offer. Technical data come from the owner
 Manganese ore · Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district
 
 **Status:** Exploration approved
-**Price:** On request
+**Price:** R$ 3.5 million · ≈ US$ 0.7 million
+_USD estimated at R$ 5.68 per US$ (2026-12-07), rounded up._
 
 Exploration approved by ANM in 2024, with 1.56 million tonnes of measured manganese ore resource, and a mining concession application filed. A trial mining permit (guia de utilização), extended in 2025, and the environmental licence allow mining 50,000 tonnes per year before the concession.
 
@@ -474,14 +476,14 @@ Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados t
 
 ## Os ativos
 
-1. [Projeto Curionópolis](https://corretora-csc.github.io/pt/curionopolis/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: Sob consulta
-2. [Projeto Cavalcante](https://corretora-csc.github.io/pt/cavalcante/): Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros · Relatório final de pesquisa · Preço: Sob consulta
-3. [Projeto Trairão I](https://corretora-csc.github.io/pt/trairao/): Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas · Autorização de pesquisa · Preço: Sob consulta
+1. [Projeto Curionópolis](https://corretora-csc.github.io/pt/curionopolis/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: US$ 1 a 3 bi
+2. [Projeto Cavalcante](https://corretora-csc.github.io/pt/cavalcante/): Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros · Relatório final de pesquisa · Preço: US$ 3 mi
+3. [Projeto Trairão I](https://corretora-csc.github.io/pt/trairao/): Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas · Autorização de pesquisa · Preço: R$ 8 mi (≈ US$ 1,5 mi)
 4. [Projeto Sofia](https://corretora-csc.github.io/pt/sofia/): Minério de ferro · Itabirito · Belo Vale, MG · Quadrilátero Ferrífero · Concessão de lavra · Preço: US$ 80 mi
 5. [Mineração de Magnetita no Quadrilátero](https://corretora-csc.github.io/pt/magnetita/): Minério de ferro · Magnetita · Quadrilátero Ferrífero, MG · Em operação · Preço: R$ 60 mi (≈ US$ 10,6 mi)
 6. [Projeto São Jorge](https://corretora-csc.github.io/pt/sao-jorge/): Minério de ferro · Hematita · Passa Tempo e Desterro de Entre Rios, MG · sudoeste do Quadrilátero · Recurso estimado · Preço: Sob consulta
-7. [Mina das Flores](https://corretora-csc.github.io/pt/mina-das-flores/): Minério de manganês · Ritápolis, MG · Campo das Vertentes · Concessão de lavra · Preço: Sob consulta
-8. [Projeto Manganês Queluzito](https://corretora-csc.github.io/pt/queluzito/): Minério de manganês · Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete · Pesquisa aprovada · Preço: Sob consulta
+7. [Mina das Flores](https://corretora-csc.github.io/pt/mina-das-flores/): Minério de manganês · Ritápolis, MG · Campo das Vertentes · Concessão de lavra · Preço: US$ 15 mi
+8. [Projeto Manganês Queluzito](https://corretora-csc.github.io/pt/queluzito/): Minério de manganês · Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete · Pesquisa aprovada · Preço: R$ 3,5 mi (≈ US$ 0,7 mi)
 9. [Fazenda Três Marias](https://corretora-csc.github.io/pt/fazenda-tres-marias/): Imóvel rural · Cerrado · Três Marias, MG · Bacia do São Francisco · Imóvel rural · Preço: Sob consulta
 
 ## Como funciona
@@ -515,7 +517,7 @@ _Material informativo, sem caráter de oferta vinculante. Os dados técnicos vê
 Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás
 
 **Situação:** Relatório final aprovado
-**Preço:** Sob consulta
+**Preço:** US$ 1 a 3 bilhões · faixa estimada, valor ainda não definido
 
 Área em Curionópolis, na Província Mineral de Carajás, com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos de antigos garimpos e quartzito com 99% de sílica.
 
@@ -561,7 +563,7 @@ _Material informativo, sem caráter de oferta vinculante. Os dados técnicos vê
 Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros
 
 **Situação:** Relatório final de pesquisa
-**Preço:** Sob consulta
+**Preço:** US$ 3 milhões
 
 Ouro de alto teor a poucos metros da superfície, no norte de Cavalcante. As reservas, readequadas em 2023 a pedido da ANM, somam 1,2 tonelada de ouro em cascalho e veios de quartzo, com estudo de viabilidade para uma usina de 25 t/dia.
 
@@ -607,7 +609,8 @@ _Material informativo, sem caráter de oferta vinculante. Os dados técnicos vê
 Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas
 
 **Situação:** Autorização de pesquisa
-**Preço:** Sob consulta
+**Preço:** R$ 8 milhões · ≈ US$ 1,5 milhão
+_Dólar estimado com câmbio de R$ 5,68 (07/12/2026), arredondado para cima._
 
 Área de pesquisa de ouro no norte de Roraima. Na primeira campanha, 26 de 58 concentrados de bateia tinham ouro visível, em três sub-bacias. As análises também apontam cobalto, bário e terras raras.
 
@@ -792,7 +795,7 @@ _Material informativo, sem caráter de oferta vinculante. Os dados técnicos vê
 Minério de manganês · Ritápolis, MG · Campo das Vertentes
 
 **Situação:** Concessão de lavra
-**Preço:** Sob consulta
+**Preço:** US$ 15 milhões
 
 Concessão de lavra de manganês registrada em 1936 como manifesto de mina, anterior ao Código de Minas. Ficou vinte anos com o grupo Vale, que a cedeu em 2025. No terreno há cavas em bancadas, pilhas e afloramentos de rocha escura.
 
@@ -838,7 +841,8 @@ _Material informativo, sem caráter de oferta vinculante. Os dados técnicos vê
 Minério de manganês · Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete
 
 **Situação:** Pesquisa aprovada
-**Preço:** Sob consulta
+**Preço:** R$ 3,5 milhões · ≈ US$ 0,7 milhão
+_Dólar estimado com câmbio de R$ 5,68 (07/12/2026), arredondado para cima._
 
 Pesquisa aprovada pela ANM em 2024, com 1,56 milhão de toneladas de recurso medido de minério de manganês, e processo em requerimento de lavra. Uma guia de utilização, prorrogada em 2025, e a licença ambiental permitem lavrar 50 mil toneladas por ano antes da concessão.
 

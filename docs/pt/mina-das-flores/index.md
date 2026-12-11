@@ -3,7 +3,7 @@
 Minério de manganês · Ritápolis, MG · Campo das Vertentes
 
 **Situação:** Concessão de lavra
-**Preço:** Sob consulta
+**Preço:** US$ 15 milhões
 
 Concessão de lavra de manganês registrada em 1936 como manifesto de mina, anterior ao Código de Minas. Ficou vinte anos com o grupo Vale, que a cedeu em 2025. No terreno há cavas em bancadas, pilhas e afloramentos de rocha escura.
 

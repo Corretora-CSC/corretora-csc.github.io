@@ -3,7 +3,7 @@
 Oro de alta ley · Cavalcante, Goiás · región de la Chapada dos Veadeiros
 
 **Situación:** Informe final de exploración
-**Precio:** A consultar
+**Precio:** US$ 3 millones
 
 Oro de alta ley a pocos metros de la superficie, en el norte de Cavalcante. Las reservas, reevaluadas en 2023 a pedido de la ANM, suman 1,2 toneladas de oro en gravas y vetas de cuarzo, con estudio de viabilidad para una planta de 25 t/día.
 

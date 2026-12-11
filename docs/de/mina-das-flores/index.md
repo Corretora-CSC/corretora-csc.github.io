@@ -3,7 +3,7 @@
 Manganerz · Ritápolis, Minas Gerais · Campo das Vertentes
 
 **Status:** Abbaukonzession
-**Preis:** Auf Anfrage
+**Preis:** 15 Millionen US-Dollar
 
 Abbaukonzession für Mangan, 1936 als Minenmanifest eingetragen, noch vor dem brasilianischen Bergbaugesetz. Sie gehörte zwanzig Jahre lang zur Vale-Gruppe, die sie 2025 abgab. Vor Ort gibt es Strossengruben, Halden und Aufschlüsse von dunklem Gestein.
 

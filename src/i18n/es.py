@@ -87,6 +87,7 @@ A = {
         ],
         "facts": ["área del expediente en la ANM", "oro en el mineral primario", "ley media del oro primario",
                   "oro primario en onzas", "cuarcita con 99,14% de SiO₂", "Au, Pd y Pt en los relaves"],
+        "price_note": "rango estimado, valor aún no definido",
     },
     "cavalcante": {
         "name": "Proyecto Cavalcante",
@@ -250,4 +251,14 @@ UI.update({
     "sending": "Enviando…",
     "neg_ok": "Mensaje enviado. CSC responderá al correo indicado.",
     "neg_err": "No fue posible enviarlo ahora. Escriba a sandovalcarvalho10@gmail.com.",
+})
+
+# Gráfico de faixa de preço
+UI.update({
+    "pr_h3": "Clasificación por rango de precio",
+    "pr_p": "Precio de cada activo en dólares. La escala crece de diez en diez veces, para que quepan desde US$ 1 millón hasta US$ 3.000 millones en el mismo gráfico.",
+    "pr_up": "Hasta {}",
+    "pr_over": "Más de {}",
+    "pr_req": "A consultar",
+    "pr_range": "rango estimado",
 })

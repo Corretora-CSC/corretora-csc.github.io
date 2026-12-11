@@ -109,6 +109,7 @@ A = {
         ],
         "facts": ["Fläche des ANM-Verfahrens", "Gold im Primärerz", "mittlerer Goldgehalt im Primärerz",
                   "Primärgold in Unzen", "Quarzit mit 99,14 % SiO₂", "Au, Pd und Pt in Rückständen"],
+        "price_note": "geschätzte Spanne, Preis noch nicht festgelegt",
     },
     "cavalcante": {
         "name": "Projekt Cavalcante",
@@ -240,3 +241,13 @@ A = {
                   "Umfang", "bis zur Stadt Três Marias", "bis zum Fluss São Francisco"],
     },
 }
+
+# Gráfico de faixa de preço
+UI.update({
+    "pr_h3": "Einordnung nach Preisspanne",
+    "pr_p": "Preis jedes Objekts in US-Dollar. Die Skala wächst in Zehnerschritten, damit 1 Million und 3 Milliarden US-Dollar in dasselbe Diagramm passen.",
+    "pr_up": "Bis {}",
+    "pr_over": "Über {}",
+    "pr_req": "Auf Anfrage",
+    "pr_range": "geschätzte Spanne",
+})

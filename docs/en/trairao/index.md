@@ -3,7 +3,8 @@
 Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield
 
 **Status:** Exploration permit
-**Price:** On request
+**Price:** R$ 8 million · ≈ US$ 1.5 million
+_USD estimated at R$ 5.68 per US$ (2026-12-07), rounded up._
 
 Gold exploration area in northern Roraima. In the first campaign, 26 of 58 pan concentrates showed visible gold, in three sub-basins. Analyses also point to cobalt, barium and rare earths.
 

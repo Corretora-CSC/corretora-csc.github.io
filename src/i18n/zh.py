@@ -88,6 +88,7 @@ A = {
         ],
         "facts": ["ANM 档案面积", "原生矿含金量", "原生金平均品位",
                   "原生金（盎司）", "SiO₂ 含量 99.14% 的石英岩", "尾矿中的金、钯、铂"],
+        "price_note": "估计区间，价格尚未确定",
     },
     "cavalcante": {
         "name": "卡瓦尔坎蒂项目",
@@ -251,4 +252,14 @@ UI.update({
     "sending": "发送中…",
     "neg_ok": "消息已发送。CSC 将回复您填写的电子邮件。",
     "neg_err": "暂时无法发送。请写信至 sandovalcarvalho10@gmail.com。",
+})
+
+# Gráfico de faixa de preço
+UI.update({
+    "pr_h3": "按价格区间分类",
+    "pr_p": "各资产的美元报价。刻度每格增长十倍，从 100 万美元到 30 亿美元都可在同一图中显示。",
+    "pr_up": "{}以下",
+    "pr_over": "{}以上",
+    "pr_req": "价格面议",
+    "pr_range": "估计区间",
 })

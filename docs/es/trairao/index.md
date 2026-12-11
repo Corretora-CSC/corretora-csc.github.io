@@ -3,7 +3,8 @@
 Oro · Cobalto · Tierras raras · Amajari, Roraima · Escudo Guayanés
 
 **Situación:** Autorización de exploración
-**Precio:** A consultar
+**Precio:** R$ 8 millones · ≈ US$ 1,5 millones
+_Dólar estimado a R$ 5,68 por US$ (07/12/2026), redondeado hacia arriba._
 
 Área de exploración de oro en el norte de Roraima. En la primera campaña, 26 de 58 concentrados de batea mostraron oro visible, en tres subcuencas. Los análisis también indican cobalto, bario y tierras raras.
 

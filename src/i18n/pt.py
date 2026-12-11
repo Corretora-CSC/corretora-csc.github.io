@@ -87,6 +87,7 @@ A = {
         ],
         "facts": ["área do processo na ANM", "ouro no minério primário", "teor médio do ouro primário",
                   "ouro primário em onças", "quartzito com 99,14% de SiO₂", "Au, Pd e Pt nos rejeitos"],
+        "price_note": "faixa estimada, valor ainda não definido",
     },
     "cavalcante": {
         "name": "Projeto Cavalcante",
@@ -250,4 +251,14 @@ UI.update({
     "sending": "Enviando…",
     "neg_ok": "Mensagem enviada. A CSC vai responder pelo e-mail informado.",
     "neg_err": "Não foi possível enviar agora. Escreva para sandovalcarvalho10@gmail.com.",
+})
+
+# Gráfico de faixa de preço
+UI.update({
+    "pr_h3": "Classificação por faixa de preço",
+    "pr_p": "Preço de cada ativo em dólar. A escala cresce de dez em dez vezes, para caber de US$ 1 milhão a US$ 3 bilhões no mesmo gráfico.",
+    "pr_up": "Até {}",
+    "pr_over": "Acima de {}",
+    "pr_req": "Sob consulta",
+    "pr_range": "faixa estimada",
 })

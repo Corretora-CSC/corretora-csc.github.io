@@ -38,19 +38,19 @@ ELEMENTS = {
 ASSETS = [
     {
         "slug": "curionopolis", "num": 1, "k": "au", "tiles": ["Au", "Pd", "Pt", "Si"],
-        "state": "PA", "lat": -5.95, "lon": -49.62, "price": None,
+        "state": "PA", "lat": -5.95, "lon": -49.62, "price": {"usd_range": [1000, 3000]},
         "facts": [("n", 628.5, 1, "ha"), ("n", 33.0, 1, "t Au"), ("n", 2.4, 1, "g/t"),
                   ("n", 1.06, 2, "Moz"), ("n", 17.1, 1, "Mt"), ("n", 799, 0, "kg")],
     },
     {
         "slug": "cavalcante", "num": 2, "k": "au", "tiles": ["Au"],
-        "state": "GO", "lat": -13.6, "lon": -47.45, "price": None,
+        "state": "GO", "lat": -13.6, "lon": -47.45, "price": {"usd": 3},
         "facts": [("n", 1000, 0, "ha"), ("n", 1.2, 1, "t Au"), ("n", 11.6, 1, "g/t"),
                   ("n", 13.2, 1, "g/t"), ("n", 25, 0, "t/day"), ("money_brl", 7.372)],
     },
     {
         "slug": "trairao", "num": 3, "k": "au", "tiles": ["Au", "Co", "REE"],
-        "state": "RR", "lat": 3.6, "lon": -61.45, "price": None,
+        "state": "RR", "lat": 3.6, "lon": -61.45, "price": {"brl": 8},
         "facts": [("approx", 9400, 0, "ha"), ("frac", 26, 58), ("n", 48, 0, "specks"),
                   ("n", 3, 0, ""), ("n", 3623, 0, "ppm"), ("le", 37, "%")],
     },
@@ -74,13 +74,13 @@ ASSETS = [
     },
     {
         "slug": "mina-das-flores", "num": 7, "k": "mn", "tiles": ["Mn"],
-        "state": "MG", "lat": -21.03, "lon": -44.32, "price": None,
+        "state": "MG", "lat": -21.03, "lon": -44.32, "price": {"usd": 15},
         "facts": [("n", 307.5, 1, "ha"), ("txt", "1936"), ("yrs", 2005, 2025),
                   ("n", 5, 0, ""), ("n", 5, 0, "points"), ("n", 75, 0, "km")],
     },
     {
         "slug": "queluzito", "num": 8, "k": "mn", "tiles": ["Mn"],
-        "state": "MG", "lat": -20.74, "lon": -43.88, "price": None,
+        "state": "MG", "lat": -20.74, "lon": -43.88, "price": {"brl": 3.5},
         "facts": [("n", 1.56, 2, "Mt"), ("n", 7.2, 1, "Mt"), ("approx", 20, 0, "% Mn"),
                   ("n", 50000, 0, "t/yr"), ("n", 46.74, 2, "% Mn"), ("n", 1757.7, 1, "ha")],
     },

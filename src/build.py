@@ -59,44 +59,80 @@ def fact_value(spec, lg):
     raise ValueError(spec)
 
 # ---------------------------------------------------------------- dinheiro
-def money_full(m, cur, lg):
-    n = mnum(m, lg)
-    if lg == "pt":
-        return f"{'R$' if cur == 'brl' else 'US$'} {n} {'milhão' if m < 2 else 'milhões'}"
+# valores sempre em milhões; acima de 1.000 mi vira bilhão (zh/ja: acima de 100 mi vira 亿/億)
+def _scale(m, lg):
+    """(valor na unidade, chave da unidade)"""
+    if lg in ("zh", "ja"):
+        return (m / 100, "yi") if m >= 100 else (m * 100, "wan")
     if lg == "es":
-        return f"{'R$' if cur == 'brl' else 'US$'} {n} {'millón' if m == 1 else 'millones'}"
-    if lg == "en":
-        return f"{'R$' if cur == 'brl' else 'US$'} {n} million"
+        return m, "mi"
+    return (m / 1000, "bi") if m >= 1000 else (m, "mi")
+
+WORDS = {  # (singular, plural, curto)
+    "pt": {"mi": ("milhão", "milhões", "mi"), "bi": ("bilhão", "bilhões", "bi")},
+    "es": {"mi": ("millón", "millones", "M")},
+    "en": {"mi": ("million", "million", "M"), "bi": ("billion", "billion", "B")},
+    "de": {"mi": ("Million", "Millionen", "Mio."), "bi": ("Milliarde", "Milliarden", "Mrd.")},
+    "ar": {"mi": ("مليون", "مليون", "مليون"), "bi": ("مليار", "مليار", "مليار")},
+    "zh": {"wan": ("万", "万", "万"), "yi": ("亿", "亿", "亿")},
+    "ja": {"wan": ("万", "万", "万"), "yi": ("億", "億", "億")},
+}
+CUR = {
+    "pt": {"brl": "R$", "usd": "US$"}, "es": {"brl": "R$", "usd": "US$"}, "en": {"brl": "R$", "usd": "US$"},
+    "de": {"brl": ("Reais", "R$"), "usd": ("US-Dollar", "US$")},
+    "ar": {"brl": ("ريال برازيلي", "ريال"), "usd": ("دولار أمريكي", "دولار")},
+    "zh": {"brl": ("巴西雷亚尔", "雷亚尔"), "usd": ("美元", "美元")},
+    "ja": {"brl": ("ブラジルレアル", "レアル"), "usd": ("米ドル", "ドル")},
+}
+RANGE_MONEY = {"pt": "{a} a {b}", "es": "{a} a {b}", "en": "{a} to {b}", "de": "{a} bis {b}", "ar": "{a} إلى {b}", "zh": "{a}至{b}", "ja": "{a}～{b}"}
+
+def _n(v, lg, unit):
+    if unit == "wan":
+        return num(round(v), 0, lg)
+    return mnum(v, lg)
+
+def money(lo, cur, lg, short=False, hi=None):
+    """Valor (ou faixa lo..hi) em milhões, por extenso ou curto, no idioma."""
+    top = hi if hi is not None else lo
+    v_top, unit = _scale(top, lg)
+    k = 1 / 1000 if unit == "bi" else (1 / 100 if unit == "yi" else (100 if unit == "wan" else 1))
+    nt = _n(top * k, lg, unit)
+    sing, plur, sh = WORDS[lg][unit]
+    if lg in ("zh", "ja"):
+        word = CUR[lg][cur][1 if short else 0]
+        a = _n(lo * k, lg, unit) + sing
+        b = nt + sing
+        return (RANGE_MONEY[lg].format(a=a, b=b) if hi is not None else b) + word
+    nums = RANGE_MONEY[lg].format(a=_n(lo * k, lg, unit), b=nt) if hi is not None else nt
+    if lg in ("pt", "es", "en"):
+        sym = CUR[lg][cur]
+        if short:
+            return f"{sym} {nums}{sh}" if lg == "en" else f"{sym} {nums} {sh}"
+        w = sing if (top * k) < 2 and lg == "pt" else (sing if lg == "es" and top * k == 1 else plur)
+        return f"{sym} {nums} {w}"
     if lg == "de":
-        return f"{n} {'Million' if m == 1 else 'Millionen'} {'Reais' if cur == 'brl' else 'US-Dollar'}"
+        if short:
+            return f"{nums} {sh} {CUR['de'][cur][1]}"
+        return f"{nums} {sing if top * k == 1 else plur} {CUR['de'][cur][0]}"
     if lg == "ar":
-        return f"{n} مليون {'ريال برازيلي' if cur == 'brl' else 'دولار أمريكي'}"
-    w = num(round(round(m, 1) * 100), 0, lg)
-    if lg == "zh":
-        return f"{w}万{'巴西雷亚尔' if cur == 'brl' else '美元'}"
-    if lg == "ja":
-        return f"{w}万{'ブラジルレアル' if cur == 'brl' else '米ドル'}"
+        return f"{nums} {sing} {CUR['ar'][cur][1 if short else 0]}"
+
+def money_full(m, cur, lg):
+    return money(m, cur, lg)
 
 def money_short(m, cur, lg):
-    n = mnum(m, lg)
-    sym = "R$" if cur == "brl" else "US$"
-    if lg == "pt":
-        return f"{sym} {n} mi"
-    if lg == "es":
-        return f"{sym} {n} M"
-    if lg == "en":
-        return f"{sym} {n}M"
-    if lg == "de":
-        return f"{n} Mio. {sym}"
-    if lg == "ar":
-        return f"{n} مليون {'ريال' if cur == 'brl' else 'دولار'}"
-    w = num(round(round(m, 1) * 100), 0, lg)
-    if lg == "zh":
-        return f"{w}万{'雷亚尔' if cur == 'brl' else '美元'}"
-    if lg == "ja":
-        return f"{w}万{'レアル' if cur == 'brl' else 'ドル'}"
+    return money(m, cur, lg, short=True)
 
 APPROX = {"pt": "≈ {}", "en": "≈ {}", "es": "≈ {}", "de": "≈ {}", "ar": "≈ {}", "zh": "约{}", "ja": "約{}"}
+
+def usd_value(a):
+    """Preço em milhões de US$: número, (mín, máx) ou None."""
+    p = a["price"]
+    if not p:
+        return None
+    if "usd_range" in p:
+        return tuple(p["usd_range"])
+    return p["usd"] if "usd" in p else D.usd_from_brl(p["brl"])
 
 def price_parts(a, lg):
     """(principal, linha em dólar ou '', nota) ou None"""
@@ -104,6 +140,9 @@ def price_parts(a, lg):
     if not p:
         return None
     note = L[lg].A[a["slug"]].get("price_note", "")
+    if "usd_range" in p:
+        lo, hi = p["usd_range"]
+        return money(lo, "usd", lg, hi=hi), "", note
     if "usd" in p:
         return money_full(p["usd"], "usd", lg), "", note
     usd = D.usd_from_brl(p["brl"])
@@ -113,6 +152,9 @@ def price_short(a, lg):
     p = a["price"]
     if not p:
         return L[lg].UI["on_request"], ""
+    if "usd_range" in p:
+        lo, hi = p["usd_range"]
+        return money(lo, "usd", lg, short=True, hi=hi), ""
     if "usd" in p:
         return money_short(p["usd"], "usd", lg), ""
     return money_short(p["brl"], "brl", lg), APPROX[lg].format(money_short(D.usd_from_brl(p["brl"]), "usd", lg))
@@ -353,6 +395,59 @@ def truncate(s, n):
 def desc_len(lg):
     return 80 if lg in ("zh", "ja") else 158
 
+# ---------------------------------------------------------------- gráfico de faixa de preço
+PR_MIN, PR_DEC = 0.5, 4            # escala log de US$ 0,5 mi a US$ 5 bi; cada faixa = uma década
+PR_BAND_LABELS = {
+    "pt": ["Até US$ 5 mi", "US$ 5 a 50 mi", "US$ 50 a 500 mi", "Acima de US$ 500 mi"],
+    "en": ["Up to US$ 5M", "US$ 5M to 50M", "US$ 50M to 500M", "Over US$ 500M"],
+    "es": ["Hasta US$ 5 M", "US$ 5 a 50 M", "US$ 50 a 500 M", "Más de US$ 500 M"],
+    "de": ["Bis 5 Mio. US$", "5 bis 50 Mio. US$", "50 bis 500 Mio. US$", "Über 500 Mio. US$"],
+    "ar": ["حتى 5 ملايين دولار", "5 إلى 50 مليون دولار", "50 إلى 500 مليون دولار", "أكثر من 500 مليون دولار"],
+    "zh": ["500万美元以下", "500万～5,000万美元", "5,000万～5亿美元", "5亿美元以上"],
+    "ja": ["500万ドル以下", "500万～5,000万ドル", "5,000万～5億ドル", "5億ドル超"],
+}
+
+def pr_x(v):
+    return max(0.0, min(100.0, (math.log10(v) - math.log10(PR_MIN)) / PR_DEC * 100))
+
+def price_chart(lg, depth):
+    ui = L[lg].UI
+    bands = PR_BAND_LABELS[lg]
+    priced = sorted([a for a in D.ASSETS if usd_value(a) is not None],
+                    key=lambda a: usd_value(a)[0] if isinstance(usd_value(a), tuple) else usd_value(a))
+    rows = []
+    for a in priced:
+        t = L[lg].A[a["slug"]]
+        v = usd_value(a)
+        p, pu = price_short(a, lg)
+        txt = p + (f" · {pu}" if pu else "")
+        if isinstance(v, tuple):
+            x0, x1 = pr_x(v[0]), pr_x(v[1])
+            mark = f'<i class="rg" style="left:{x0:.1f}%;width:{x1 - x0:.1f}%"></i>'
+            txt += f"（{ui['pr_range']}）" if lg in ("zh", "ja") else f" ({ui['pr_range']})"
+            pos, side = f'right:calc({100 - x0:.1f}% + 12px)', "l"
+        else:
+            x = pr_x(v)
+            mark = f'<i class="dt" style="left:{x:.1f}%"></i>'
+            pos, side = (f'left:calc({x:.1f}% + 12px)', "r") if x < 52 else (f'right:calc({100 - x:.1f}% + 12px)', "l")
+        cat = t["cat"].split(" · ")[0]
+        rows.append(f'<li class="{a["k"]}"><a href="{rel(asset_path(lg, a["slug"]), depth)}" title="{esc(t["name"])}: {esc(txt)}">'
+                    f'<span class="nm"><b>{esc(t["name"])}</b><small>{esc(cat)} · {esc(t["loc_short"])}</small></span>'
+                    f'<span class="trk" dir="ltr">{mark}<span class="v {side}" style="{pos}" dir="{'rtl' if lg in D.RTL else 'ltr'}">{esc(txt)}</span></span></a></li>')
+    req = [a for a in D.ASSETS if usd_value(a) is None]
+    req_html = ""
+    if req:
+        links = {"ar": "، ", "zh": "、", "ja": "、"}.get(lg, ", ").join(f'<a href="{rel(asset_path(lg, a["slug"]), depth)}">{esc(L[lg].A[a["slug"]]["name"])}</a>' for a in req)
+        req_html = f'<p class="prc-req"><b>{esc(ui["pr_req"])}:</b> {links}</p>'
+    tdir = "rtl" if lg in D.RTL else "ltr"
+    heads = "".join(f'<span dir="{tdir}">{esc(b)}</span>' for b in bands)
+    return f"""<div class="prc" id="faixas" aria-labelledby="prc-h">
+<h3 id="prc-h">{esc(ui['pr_h3'])}</h3><p class="prc-p">{esc(ui['pr_p'])}</p>
+<div class="prc-chart"><div class="prc-head"><span></span><span class="bands" dir="ltr">{heads}</span></div>
+<ol class="prc-rows">{"".join(rows)}</ol></div>
+{req_html}<p class="prc-fx">{esc(ui['fx_note'])}</p>
+</div>"""
+
 # ---------------------------------------------------------------- páginas
 def page_home(lg):
     ui = L[lg].UI
@@ -394,6 +489,7 @@ def page_home(lg):
 <div class="sec-head"><div><h2 id="ativos-h">{esc(ui['assets_h2'])}</h2><p>{esc(ui['assets_p'])} <span id="count" data-one="{esc(ui['count_one'])}" data-many="{esc(ui['count_many'])}">{esc(ui['count_many'].format(n=len(D.ASSETS)))}</span>.</p></div>
 <div class="chips" role="group" aria-label="{esc(ui['nav_assets'])}">{chips}</div></div>
 <div class="grid">{cards}</div>
+{price_chart(lg, depth)}
 </div></section>
 <section class="sec" id="como-funciona" aria-labelledby="how-h"><div class="wrap">
 <div class="sec-head"><div><h2 id="how-h">{esc(ui['how_h2'])}</h2><p>{esc(ui['how_p'])}</p></div></div>
@@ -425,9 +521,13 @@ def page_asset(lg, a):
                "category": t["cat"], "url": absu(path), "image": f"{BASE}/assets/og.png",
                "additionalProperty": props + [{"@type": "PropertyValue", "name": ui["status"], "value": t["status"]}],
                "brand": {"@id": f"{BASE}/#org"}}
-    if a["price"]:
+    if a["price"] and "usd_range" in a["price"]:
+        lo, hi = a["price"]["usd_range"]
+        product["offers"] = {"@type": "AggregateOffer", "lowPrice": str(int(lo * 1_000_000)), "highPrice": str(int(hi * 1_000_000)),
+                             "priceCurrency": "USD", "availability": "https://schema.org/InStock", "seller": {"@id": f"{BASE}/#org"}, "url": absu(path)}
+    elif a["price"]:
         cur, amt = ("USD", a["price"]["usd"]) if "usd" in a["price"] else ("BRL", a["price"]["brl"])
-        product["offers"] = {"@type": "Offer", "price": str(int(amt * 1_000_000)), "priceCurrency": cur,
+        product["offers"] = {"@type": "Offer", "price": str(int(round(amt * 1_000_000))), "priceCurrency": cur,
                              "availability": "https://schema.org/InStock", "seller": {"@id": f"{BASE}/#org"}, "url": absu(path)}
     crumbs = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": ui["home"], "item": absu(home_path(lg))},
@@ -635,12 +735,16 @@ def portfolio_json():
         for i, spec in enumerate(a["facts"]):
             v, u, ex = fact_value(spec, "en")
             item["facts_en"].append({"label": en["facts"][i], "value": f"{v} {u}".strip(), **({"note": ex} if ex else {})})
-        if a["price"]:
+        if a["price"] and "usd_range" in a["price"]:
+            lo, hi = a["price"]["usd_range"]
+            item["price"] = {"min_amount": lo * 1_000_000, "max_amount": hi * 1_000_000, "currency": "USD",
+                             "note": L["en"].A[a["slug"]].get("price_note", "")}
+        elif a["price"]:
             if "usd" in a["price"]:
                 item["price"] = {"amount": a["price"]["usd"] * 1_000_000, "currency": "USD"}
             else:
-                item["price"] = {"amount": a["price"]["brl"] * 1_000_000, "currency": "BRL",
-                                 "usd_estimate": D.usd_from_brl(a["price"]["brl"]) * 1_000_000}
+                item["price"] = {"amount": round(a["price"]["brl"] * 1_000_000), "currency": "BRL",
+                                 "usd_estimate": round(D.usd_from_brl(a["price"]["brl"]) * 1_000_000)}
         else:
             item["price"] = None
         assets.append(item)

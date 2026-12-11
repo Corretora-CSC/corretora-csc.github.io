@@ -87,6 +87,7 @@ A = {
         ],
         "facts": ["ANM process area", "gold in primary ore", "average primary gold grade",
                   "primary gold in ounces", "quartzite at 99.14% SiO₂", "Au, Pd and Pt in tailings"],
+        "price_note": "estimated range, price not yet set",
     },
     "cavalcante": {
         "name": "Cavalcante Project",
@@ -250,4 +251,14 @@ UI.update({
     "sending": "Sending…",
     "neg_ok": "Message sent. CSC will reply to the email you provided.",
     "neg_err": "We could not send it right now. Please write to sandovalcarvalho10@gmail.com.",
+})
+
+# Gráfico de faixa de preço
+UI.update({
+    "pr_h3": "Ranking by price range",
+    "pr_p": "Asking price of each asset in US dollars. The scale grows tenfold at each step, so US$ 1 million and US$ 3 billion fit on the same chart.",
+    "pr_up": "Up to {}",
+    "pr_over": "Over {}",
+    "pr_req": "On request",
+    "pr_range": "estimated range",
 })

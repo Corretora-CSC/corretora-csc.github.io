@@ -3,7 +3,8 @@
 Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas
 
 **Situação:** Autorização de pesquisa
-**Preço:** Sob consulta
+**Preço:** R$ 8 milhões · ≈ US$ 1,5 milhão
+_Dólar estimado com câmbio de R$ 5,68 (07/12/2026), arredondado para cima._
 
 Área de pesquisa de ouro no norte de Roraima. Na primeira campanha, 26 de 58 concentrados de bateia tinham ouro visível, em três sub-bacias. As análises também apontam cobalto, bário e terras raras.
 

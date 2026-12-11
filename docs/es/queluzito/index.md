@@ -3,7 +3,8 @@
 Mineral de manganeso · Queluzito, Minas Gerais · distrito manganesífero de Conselheiro Lafaiete
 
 **Situación:** Exploración aprobada
-**Precio:** A consultar
+**Precio:** R$ 3,5 millones · ≈ US$ 0,7 millones
+_Dólar estimado a R$ 5,68 por US$ (07/12/2026), redondeado hacia arriba._
 
 Exploración aprobada por la ANM en 2024, con 1,56 millones de toneladas de recurso medido de mineral de manganeso, y expediente en fase de solicitud de concesión. Una guía de utilización, prorrogada en 2025, y la licencia ambiental permiten extraer 50.000 toneladas por año antes de la concesión.
 

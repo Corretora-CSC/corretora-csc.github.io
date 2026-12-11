@@ -112,7 +112,12 @@
     "zh": "https://corretora-csc.github.io/zh/curionopolis/",
     "ja": "https://corretora-csc.github.io/ja/curionopolis/"
    },
-   "price": null
+   "price": {
+    "min_amount": 1000000000,
+    "max_amount": 3000000000,
+    "currency": "USD",
+    "note": "estimated range, price not yet set"
+   }
   },
   {
    "id": "cavalcante",
@@ -198,7 +203,10 @@
     "zh": "https://corretora-csc.github.io/zh/cavalcante/",
     "ja": "https://corretora-csc.github.io/ja/cavalcante/"
    },
-   "price": null
+   "price": {
+    "amount": 3000000,
+    "currency": "USD"
+   }
   },
   {
    "id": "trairao",
@@ -285,7 +293,11 @@
     "zh": "https://corretora-csc.github.io/zh/trairao/",
     "ja": "https://corretora-csc.github.io/ja/trairao/"
    },
-   "price": null
+   "price": {
+    "amount": 8000000,
+    "currency": "BRL",
+    "usd_estimate": 1500000
+   }
   },
   {
    "id": "sofia",
@@ -461,7 +473,7 @@
    "price": {
     "amount": 60000000,
     "currency": "BRL",
-    "usd_estimate": 10600000.0
+    "usd_estimate": 10600000
    }
   },
   {
@@ -632,7 +644,10 @@
     "zh": "https://corretora-csc.github.io/zh/mina-das-flores/",
     "ja": "https://corretora-csc.github.io/ja/mina-das-flores/"
    },
-   "price": null
+   "price": {
+    "amount": 15000000,
+    "currency": "USD"
+   }
   },
   {
    "id": "queluzito",
@@ -717,7 +732,11 @@
     "zh": "https://corretora-csc.github.io/zh/queluzito/",
     "ja": "https://corretora-csc.github.io/ja/queluzito/"
    },
-   "price": null
+   "price": {
+    "amount": 3500000,
+    "currency": "BRL",
+    "usd_estimate": 700000
+   }
   },
   {
    "id": "fazenda-tres-marias",

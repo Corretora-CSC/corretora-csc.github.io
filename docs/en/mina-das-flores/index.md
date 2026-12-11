@@ -3,7 +3,7 @@
 Manganese ore · Ritápolis, Minas Gerais · Campo das Vertentes
 
 **Status:** Mining concession
-**Price:** On request
+**Price:** US$ 15 million
 
 Manganese mining concession registered in 1936 as a mine manifest, before Brazil's Mining Code. It was held by the Vale group for twenty years, which transferred it in 2025. On site there are benched pits, stockpiles and dark rock outcrops.
 

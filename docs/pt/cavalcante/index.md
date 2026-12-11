@@ -3,7 +3,7 @@
 Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros
 
 **Situação:** Relatório final de pesquisa
-**Preço:** Sob consulta
+**Preço:** US$ 3 milhões
 
 Ouro de alto teor a poucos metros da superfície, no norte de Cavalcante. As reservas, readequadas em 2023 a pedido da ANM, somam 1,2 tonelada de ouro em cascalho e veios de quartzo, com estudo de viabilidade para uma usina de 25 t/dia.
 

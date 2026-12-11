@@ -4,14 +4,14 @@
 
 ## 资产一览
 
-1. [库里奥诺波利斯项目](https://corretora-csc.github.io/zh/curionopolis/): 金 · 钯 · 铂 · 硅石 · 帕拉州库里奥诺波利斯和马拉巴 · 卡拉加斯矿业省 · 最终勘探报告已获批 · 价格: 面议
-2. [卡瓦尔坎蒂项目](https://corretora-csc.github.io/zh/cavalcante/): 高品位金矿 · 戈亚斯州卡瓦尔坎蒂 · 维阿代鲁斯高原地区 · 最终勘探报告 · 价格: 面议
-3. [特赖朗一号项目](https://corretora-csc.github.io/zh/trairao/): 金 · 钴 · 稀土 · 罗赖马州阿马雅里 · 圭亚那地盾 · 勘探许可 · 价格: 面议
+1. [库里奥诺波利斯项目](https://corretora-csc.github.io/zh/curionopolis/): 金 · 钯 · 铂 · 硅石 · 帕拉州库里奥诺波利斯和马拉巴 · 卡拉加斯矿业省 · 最终勘探报告已获批 · 价格: 10亿至30亿美元
+2. [卡瓦尔坎蒂项目](https://corretora-csc.github.io/zh/cavalcante/): 高品位金矿 · 戈亚斯州卡瓦尔坎蒂 · 维阿代鲁斯高原地区 · 最终勘探报告 · 价格: 300万美元
+3. [特赖朗一号项目](https://corretora-csc.github.io/zh/trairao/): 金 · 钴 · 稀土 · 罗赖马州阿马雅里 · 圭亚那地盾 · 勘探许可 · 价格: 800万雷亚尔 (约150万美元)
 4. [索菲亚项目](https://corretora-csc.github.io/zh/sofia/): 铁矿 · 铁英岩 · 米纳斯吉拉斯州贝洛瓦莱 · 铁四角 · 采矿特许权 · 价格: 8,000万美元
 5. [铁四角磁铁矿山](https://corretora-csc.github.io/zh/magnetita/): 铁矿 · 磁铁矿 · 米纳斯吉拉斯州铁四角 · 在产 · 价格: 6,000万雷亚尔 (约1,060万美元)
 6. [圣若热项目](https://corretora-csc.github.io/zh/sao-jorge/): 铁矿 · 赤铁矿 · 米纳斯吉拉斯州帕萨滕普和德斯特罗-迪恩特里里奥斯 · 铁四角西南 · 估算资源量 · 价格: 面议
-7. [弗洛雷斯锰矿](https://corretora-csc.github.io/zh/mina-das-flores/): 锰矿 · 米纳斯吉拉斯州里塔波利斯 · 坎波达斯韦尔滕蒂斯 · 采矿特许权 · 价格: 面议
-8. [克卢济托锰矿项目](https://corretora-csc.github.io/zh/queluzito/): 锰矿 · 米纳斯吉拉斯州克卢济托 · 孔塞列鲁拉斐特锰矿区 · 勘探已获批 · 价格: 面议
+7. [弗洛雷斯锰矿](https://corretora-csc.github.io/zh/mina-das-flores/): 锰矿 · 米纳斯吉拉斯州里塔波利斯 · 坎波达斯韦尔滕蒂斯 · 采矿特许权 · 价格: 1,500万美元
+8. [克卢济托锰矿项目](https://corretora-csc.github.io/zh/queluzito/): 锰矿 · 米纳斯吉拉斯州克卢济托 · 孔塞列鲁拉斐特锰矿区 · 勘探已获批 · 价格: 350万雷亚尔 (约70万美元)
 9. [特雷斯马里亚斯农场](https://corretora-csc.github.io/zh/fazenda-tres-marias/): 农村地产 · 塞拉多 · 米纳斯吉拉斯州特雷斯马里亚斯 · 圣弗朗西斯科河流域 · 农村地产 · 价格: 面议
 
 ## 交易流程
