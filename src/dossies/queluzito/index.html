@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projeto Manganês Queluzito</title>
+<meta name="claude:search" content="Página de venda de um direito minerário de manganês em Queluzito, Minas Gerais, apresentado pela CSC. Mostra a situação na ANM, os recursos aprovados, a guia de utilização, a licença ambiental, os teores dos laudos de laboratório, a geologia do distrito de Conselheiro Lafaiete e o mercado de manganês. Estilo de prancha geológica, com mapa regional interativo, tabelas e contato da corretora.">
+<meta name="description" content="Projeto Manganês Queluzito: pesquisa aprovada pela ANM com 1,56 milhão de t de recurso medido de minério de manganês, requerimento de lavra, guia de utilização e licença ambiental para 50 mil t/ano, no distrito de Conselheiro Lafaiete (MG).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Young+Serif&display=swap">
+<style>
+/* Layout: prancha geológica, o mesmo sistema do Projeto Sofia, do Trairão I, do Curionópolis, do Cavalcante, do São Jorge e da Mina das Flores.
+   Ideia: a folha de situação do distrito manganesífero de Conselheiro Lafaiete, com os títulos de manganês da ANM em volta da área.
+   Cor: cinza claro com o vermelho escuro da espessartita (a granada de manganês do queluzito) como acento; azul aço para a siderurgia, âmbar para a licença.
+   Tipo: Young Serif nos títulos, Public Sans no texto, IBM Plex Mono em rótulos e números de referência.
+   Layout: colunas assimétricas, fichas com fios finos, laudos digitalizados, contato em faixa escura no fim. */
+:root{
+  --paper:#eae8e1; --panel:#dedcd3; --raise:#f6f5f0;
+  --ink:#1c1c1a; --ink-2:#4b4b47; --ink-3:#696964; --rule:#c8c8c1; --rule-2:#d7d7d0;
+  --mark:#8f3a2b; --mark-2:#c98b7d; --steel:#2c6383; --ore:#2f2d36; --seal:#b98a00;
+  --shadow:0 1px 2px rgba(27,28,30,.08),0 8px 24px rgba(27,28,30,.08);
+  --f-display:"Young Serif","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --f-body:"Public Sans","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --step-0:1rem; --step-1:1.125rem; --step-2:1.375rem; --step-3:clamp(1.75rem,3.4vw,2.6rem); --step-4:clamp(2.6rem,6.4vw,5.1rem);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#131311; --panel:#1c1c19; --raise:#23231f;
+  --ink:#e8e8e4; --ink-2:#b0b0a8; --ink-3:#8a8a83; --rule:#33332e; --rule-2:#282824;
+  --mark:#e38a74; --mark-2:#8a4a3d; --steel:#6fb0d6; --ore:#b3b0c2; --seal:#f0c234;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#131311; --panel:#1c1c19; --raise:#23231f;
+  --ink:#e8e8e4; --ink-2:#b0b0a8; --ink-3:#8a8a83; --rule:#33332e; --rule-2:#282824;
+  --mark:#e38a74; --mark-2:#8a4a3d; --steel:#6fb0d6; --ore:#b3b0c2; --seal:#f0c234;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); color-scheme:dark;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:var(--step-0);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--mark);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1220px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px}
+.brand{font-family:var(--f-display);font-size:1.05rem;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand i{width:10px;height:10px;background:var(--mark);transform:rotate(45deg);display:inline-block}
+.bar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{font-size:.8125rem;text-decoration:none;color:var(--ink-2);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.bar nav a:hover{color:var(--ink);background:var(--panel)}
+@media (max-width:900px){.bar nav{display:none}}
+
+.sec{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--rule)}
+.eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);margin:0 0 14px}
+.eyebrow::before{content:"";width:8px;height:8px;background:var(--mark);transform:rotate(45deg);flex:none}
+h1,h2,h3{text-wrap:balance;margin:0}
+h2{font-family:var(--f-display);font-weight:400;font-size:var(--step-3);line-height:1.08;letter-spacing:-.01em}
+h3{font-size:var(--step-0);font-weight:600}
+.lede{max-width:66ch;color:var(--ink-2);font-size:var(--step-1);margin:16px 0 0}
+.sec-head{margin-bottom:clamp(28px,4vw,44px)}
+.note{font-size:.8125rem;color:var(--ink-3);margin:12px 0 0;max-width:72ch}
+.sub{margin-top:clamp(40px,6vw,64px)}
+.sub>h3{font-family:var(--f-display);font-weight:400;font-size:var(--step-2);margin-bottom:6px}
+.sub>p.intro{color:var(--ink-2);margin:0 0 20px;max-width:66ch}
+
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 .9375rem/1 var(--f-body);padding:13px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--ink);cursor:pointer;transition:background .15s,color .15s;min-height:44px}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{background:var(--mark);border-color:var(--mark);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--panel)}
+.chip{font:500 .8125rem/1 var(--f-body);color:var(--ink-2);border:1px solid var(--rule);background:var(--raise);display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;min-height:36px}
+.chip i{width:12px;height:12px;border-radius:3px;flex:none;opacity:.35}
+.chip[aria-pressed="true"]{color:var(--ink);border-color:var(--ink-3)}
+.chip[aria-pressed="true"] i{opacity:1}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><i aria-hidden="true"></i>Projeto Manganês Queluzito</a>
+    <nav aria-label="Seções">
+      <a href="#localizacao">Localização</a>
+      <a href="#direito">Direito minerário</a>
+      <a href="#licenca">Licença</a>
+      <a href="#teores">Teores</a>
+      <a href="#geologia">Geologia</a>
+      <a href="#mercado">Mercado</a>
+      <a href="#negocio">Negócio</a>
+      <a href="#ficha">Ficha técnica</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<style>
+.hero{padding-block:clamp(28px,5vw,56px) clamp(48px,7vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-family:var(--f-display);font-weight:400;font-size:var(--step-4);line-height:.96;letter-spacing:-.02em;margin:6px 0 0}
+.hero h1 span{display:block;color:var(--mark)}
+.hero .lead{font-size:var(--step-1);color:var(--ink-2);max-width:50ch;margin:22px 0 0}
+.coords{font-family:var(--f-mono);font-size:.78rem;color:var(--ink-3);letter-spacing:.03em;margin:0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:28px 0 0;border-top:1px solid var(--rule)}
+.facts div{padding:14px 0 12px;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.facts div:nth-child(odd){padding-right:16px;border-right:1px solid var(--rule)}
+.facts div:nth-child(even){padding-left:16px}
+.facts dt{font-size:.8125rem;color:var(--ink-3)}
+.facts dd{margin:0;font-weight:600;font-size:clamp(1.4rem,2.4vw,1.9rem);letter-spacing:-.01em;line-height:1.15;font-variant-numeric:tabular-nums}
+.facts dd small{font-size:.55em;font-weight:500;color:var(--ink-2);margin-left:2px}
+.facts dd.word{font-size:clamp(1.05rem,1.7vw,1.3rem)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.plan{position:relative;border:1px solid var(--rule);background:linear-gradient(180deg,var(--raise),var(--panel));border-radius:4px;margin:0;display:flex;flex-direction:column}
+.plan .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:14px 16px 0}
+.plan .head span{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.plan .svgbox{position:relative;aspect-ratio:3400/2380}
+.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.plan .layers{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 14px}
+.plan .tick{position:absolute;width:14px;height:14px;border-color:var(--ink-3);border-style:solid;opacity:.6;pointer-events:none}
+.plan .t1{top:10px;left:10px;border-width:1px 0 0 1px}.plan .t2{top:10px;right:10px;border-width:1px 1px 0 0}
+.plan .t3{bottom:10px;left:10px;border-width:0 0 1px 1px}.plan .t4{bottom:10px;right:10px;border-width:0 1px 1px 0}
+.plan text{font-family:var(--f-body)}
+.lay{transition:opacity .25s}
+.lay.off{opacity:0;pointer-events:none}
+@media (max-width:980px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:680px){.facts dd{font-size:1.35rem}}
+</style>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="coords">Queluzito, Entre Rios de Minas e São Brás do Suaçuí, MG · manganês</p>
+      <h1>Projeto Manganês <span>Queluzito</span></h1>
+      <p class="lead">Direito minerário de manganês com 1.757,7 hectares no distrito manganesífero de Conselheiro Lafaiete. A ANM aprovou o relatório final de pesquisa em 2024, com 1,56 milhão de toneladas de recurso medido, e o processo está em requerimento de lavra. Uma guia de utilização, prorrogada em 2025, e a licença ambiental permitem lavrar até 50 mil toneladas por ano antes da concessão.</p>
+      <dl class="facts">
+        <div><dt>recurso medido aprovado pela ANM</dt><dd>1,56 <small>Mt</small></dd></div>
+        <div><dt>medido, indicado e inferido</dt><dd>7,2 <small>Mt</small></dd></div>
+        <div><dt>guia de utilização e licença</dt><dd>50 mil <small>t/ano</small></dd></div>
+        <div><dt>fase do processo na ANM</dt><dd class="word">Requerimento de lavra</dd></div>
+        <div><dt>maior teor de Mn nas análises</dt><dd>46,74 <small>%</small></dd></div>
+        <div><dt>área do direito minerário</dt><dd>1.757,7 <small>ha</small></dd></div>
+      </dl>
+      <div class="ctas">
+        <a class="btn primary" href="#direito">Ver os recursos</a>
+        <a class="btn ghost" href="#contato">Falar com a corretora</a>
+      </div>
+    </div>
+    <figure class="plan" id="plan" aria-label="Mapa de situação do Projeto Queluzito com os títulos de manganês da ANM em volta">
+      <div class="head"><span>Títulos de manganês na ANM · dez 2026</span><span id="plan-hint">Passe o cursor nos pontos</span></div>
+      <div class="svgbox">
+        <svg id="plan-svg" viewBox="-1100 -40 3400 2380" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa de cerca de 55 por 55 km. O Projeto Queluzito fica no centro, entre Queluzito, Entre Rios de Minas e Conselheiro Lafaiete, cercado por dezenas de títulos de manganês da ANM, com seis concessões de lavra a até 10 km. A nordeste ficam Morro da Mina, Congonhas e a usina de Ouro Branco; ao norte, a usina de Jeceaba. Um quadro mostra a área entre Belo Horizonte, Ouro Preto, Barbacena e São João del-Rei."></svg>
+        <span class="tick t1"></span><span class="tick t2"></span><span class="tick t3"></span><span class="tick t4"></span>
+      </div>
+      <div class="layers" role="group" aria-label="Camadas do mapa">
+        <button type="button" class="chip" data-l="anm" aria-pressed="true"><i style="background:var(--ore)"></i>Manganês na ANM</button>
+        <button type="button" class="chip" data-l="ind" aria-pressed="true"><i style="background:var(--steel)"></i>Siderurgia e Morro da Mina</button>
+        <button type="button" class="chip" data-l="cid" aria-pressed="true"><i style="background:var(--ink-2)"></i>Cidades</button>
+        <button type="button" class="chip" data-l="raio" aria-pressed="true"><i style="background:var(--mark)"></i>Raios de 10 e 25 km</button>
+        <button type="button" class="chip" data-l="situ" aria-pressed="true"><i style="background:var(--ink-3)"></i>Situação regional</button>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<style>
+.loc-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,48px)}
+.dist{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.dist li{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr) 76px;align-items:center;gap:12px;padding:7px 0;border-bottom:1px solid var(--rule-2);font-size:.9375rem}
+.dist .n small{display:block;font-size:.78rem;color:var(--ink-3)}
+.dist .b{height:10px;background:var(--rule-2);border-radius:0 4px 4px 0;position:relative}
+.dist .b i{position:absolute;inset:0 auto 0 0;background:var(--ink-3);border-radius:0 4px 4px 0}
+.dist .b i.s{background:var(--steel)}
+.dist .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.coordbox{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:18px 18px 16px;display:grid;gap:14px;align-content:start}
+.coordbox dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0}
+.coordbox dt{font-size:.8125rem;color:var(--ink-3)}
+.coordbox dd{margin:0;font-family:var(--f-mono);font-size:.875rem;word-break:break-word}
+.near{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.near div{border-top:2px solid var(--mark);padding-top:8px}
+.near b{display:block;font-size:1.4rem;font-weight:600;line-height:1.2;white-space:nowrap}
+.near span{font-size:.8125rem;color:var(--ink-2)}
+@media (max-width:980px){.loc-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:680px){
+  .dist li{grid-template-columns:minmax(0,1fr) 70px;grid-template-areas:"n v" "b b";gap:6px 12px}
+  .dist .n{grid-area:n}.dist .v{grid-area:v}.dist .b{grid-area:b}
+}
+</style>
+<section class="sec" id="localizacao">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Localização</p>
+      <h2>Entre Queluzito, Entre Rios de Minas e Conselheiro Lafaiete</h2>
+      <p class="lede">A área fica na zona rural de Queluzito, Entre Rios de Minas e São Brás do Suaçuí, no Campo das Vertentes, a cerca de 15 km de Conselheiro Lafaiete. Num raio de 30 km estão a mina de Morro da Mina, a usina de tubos de Jeceaba e a usina siderúrgica de Ouro Branco. As ferroligas de Barbacena ficam a cerca de 60 km.</p>
+    </div>
+    <div class="loc-grid">
+      <div>
+        <h3 style="margin-bottom:12px">Distância em linha reta até a sede de cada município</h3>
+        <ul class="dist" id="dist"></ul>
+        <p class="note">Distâncias do centro da área até a sede municipal, arredondadas a 5 km. Por estrada são maiores. A área tem cerca de 8 km de leste a oeste, então as pontas ficam até 4 km mais perto ou mais longe.</p>
+      </div>
+      <div class="coordbox">
+        <h3>Onde fica</h3>
+        <dl>
+          <dt>Municípios</dt><dd>Queluzito, Entre Rios de Minas e São Brás do Suaçuí, MG</dd>
+          <dt>Região</dt><dd>Campo das Vertentes, microrregião de Conselheiro Lafaiete</dd>
+          <dt>Área</dt><dd>1.757,7 ha, cerca de 8 km por 4 km</dd>
+          <dt>Zona</dt><dd>Rural</dd>
+          <dt>Coordenadas</dt><dd>enviadas após acordo de confidencialidade</dd>
+        </dl>
+        <div class="near">
+          <div><b>≈ 15 km</b><span>de Conselheiro Lafaiete e de Morro da Mina</span></div>
+          <div><b>≈ 30 km</b><span>da usina siderúrgica de Ouro Branco</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.res{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,48px);align-items:start}
+.bigfig{display:grid;gap:4px;border-top:1px solid var(--rule);padding-top:16px}
+.bigfig b{font-family:var(--f-display);font-weight:400;font-size:clamp(3rem,7vw,5rem);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--mark)}
+.bigfig b small{font-family:var(--f-body);font-size:.3em;font-weight:600;letter-spacing:0;margin-left:8px;color:var(--ink-2)}
+.bigfig span{color:var(--ink-2)}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 0;border-top:1px solid var(--rule)}
+.minis div{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.minis div+div{padding-left:12px;border-left:1px solid var(--rule)}
+.minis dt{font-size:.78rem;color:var(--ink-3)}
+.minis dd{margin:0;font-weight:600;font-size:1.25rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.facts-list{margin:20px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.facts-list li{padding:10px 0;border-bottom:1px solid var(--rule-2);color:var(--ink-2);font-size:.9375rem}
+.facts-list b{color:var(--ink);font-weight:600}
+.panelbox{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:clamp(16px,2.4vw,24px)}
+.panelbox h3{margin-bottom:14px}
+.bars{display:grid;gap:12px}
+.brow{display:grid;grid-template-columns:minmax(110px,190px) minmax(0,1fr) 92px;gap:12px;align-items:center}
+.brow .n{font-size:.9375rem}
+.brow .n small{display:block;font-size:.78rem;color:var(--ink-3)}
+.brow .t{height:24px;background:var(--rule-2);border-radius:0 4px 4px 0;display:flex;overflow:hidden}
+.brow .t i{height:100%;display:block}
+.brow .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.brow.me .n{font-weight:600}
+#bars-trade .brow{grid-template-columns:minmax(110px,190px) minmax(0,1fr) 120px}
+@media (max-width:680px){#bars-trade .brow{grid-template-columns:minmax(0,1fr) 120px}}
+.steps{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;counter-reset:s}
+.steps li{position:relative;padding:12px 10px 10px;border-top:4px solid var(--rule);font-size:.8125rem;color:var(--ink-3);line-height:1.3}
+.steps li b{display:block;font-family:var(--f-mono);font-weight:500;font-size:.72rem;margin-bottom:4px}
+.steps li.done{border-top-color:var(--ink-3);color:var(--ink-2)}
+.steps li.now{border-top-color:var(--mark);color:var(--ink);font-weight:600;background:color-mix(in srgb,var(--mark) 10%,transparent)}
+.steps li.now b{color:var(--mark)}
+@media (max-width:980px){.res{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:680px){
+  .brow{grid-template-columns:minmax(0,1fr) 84px;grid-template-areas:"n v" "t t";gap:6px 12px}
+  .brow .n{grid-area:n}.brow .v{grid-area:v}.brow .t{grid-area:t}
+  .minis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .minis div:nth-child(3){grid-column:1/-1;border-left:0;padding-left:0}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .steps li{border-top:0;border-left:4px solid var(--rule);padding:6px 10px}
+  .steps li.done{border-left-color:var(--ink-3)}.steps li.now{border-left-color:var(--mark)}
+}
+</style>
+<section class="sec" id="direito">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Direito minerário e recursos</p>
+      <h2>Pesquisa aprovada: 1,56 milhão de toneladas de recurso medido</h2>
+      <p class="lede">O alvará de pesquisa de manganês saiu em 2015. O relatório final de pesquisa foi entregue em julho de 2023 e aprovado pela ANM em janeiro de 2024. Em janeiro de 2025 o titular entregou o plano de aproveitamento econômico, que abre a fase de requerimento de lavra. O próximo passo é a concessão de lavra.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b>1,56<small>Mt</small></b><span>recurso medido de minério de manganês, aprovado pela ANM em janeiro de 2024</span></div>
+        <dl class="minis">
+          <div><dt>indicado</dt><dd>0,54 Mt</dd></div>
+          <div><dt>inferido</dt><dd>5,09 Mt</dd></div>
+          <div><dt>teor médio declarado</dt><dd>≈ 20% Mn</dd></div>
+        </dl>
+        <ul class="facts-list">
+          <li><b>31 anos de recurso medido</b> na escala da guia de utilização e da licença, de 50 mil toneladas por ano.</li>
+          <li><b>Pesquisa:</b> 29 furos de sondagem com 1.244 m no total, 12 trincheiras, 294 pontos de mapeamento geológico e modelo em 34 seções, espaçadas de 100 m.</li>
+          <li><b>Filito grafitoso:</b> a pesquisa também aprovou 8,6 Mt de recurso medido e 9,4 Mt de indicado.</li>
+          <li><b>A maior área entre os 13 requerimentos de lavra de manganês</b> num quadro de cerca de 50 km em volta, e a única acima de 600 ha.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Etapas do direito minerário na ANM</h3>
+        <ol class="steps">
+          <li class="done"><b>2015</b>Alvará de pesquisa</li>
+          <li class="done"><b>jul 2023</b>Relatório final entregue</li>
+          <li class="done"><b>jan 2024</b>Pesquisa aprovada</li>
+          <li class="now"><b>jan 2025 · atual</b>Requerimento de lavra</li>
+          <li><b>próximo</b>Concessão de lavra</li>
+        </ol>
+        <h3>Recursos de minério de manganês aprovados, em milhões de toneladas</h3>
+        <div class="bars" id="bars-rec"></div>
+        <p class="note">Valores do relatório final de pesquisa, aprovados pela ANM. A ANM não certifica recursos nem reservas.</p>
+        <h3 style="margin-top:26px">Títulos de manganês na região, por fase</h3>
+        <div class="bars" id="bars-fase"></div>
+        <p class="note">Processos de manganês da ANM num quadro de cerca de 50 por 50 km em volta da área, os mesmos do mapa. Consulta ao SIGMINE em 07/12/2026.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.lic{display:grid;gap:10px;margin-top:6px}
+.ltrack{position:relative;height:30px;background:var(--rule-2);border-radius:4px;overflow:hidden}
+.ltrack i{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--seal) 70%,transparent)}
+.ltrack em{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--ink);font-style:normal}
+.laxis{display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:.75rem;color:var(--ink-3)}
+.lnow{font-size:.9375rem;color:var(--ink-2)}
+.lnow b{color:var(--ink)}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px);margin-top:clamp(28px,4vw,40px)}
+.terms article{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:6px;align-content:start}
+.terms p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.terms .n{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;color:var(--ink-3)}
+.callout-note{margin-top:clamp(24px,3vw,32px);border-left:3px solid var(--seal);padding:10px 0 10px 16px;color:var(--ink-2);font-size:.9375rem;max-width:80ch}
+@media (max-width:680px){.terms{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="licenca">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Guia de utilização e licença ambiental</p>
+      <h2>50 mil toneladas por ano antes da concessão de lavra</h2>
+      <p class="lede">A guia de utilização é a autorização da ANM para extrair e vender minério antes da concessão de lavra. A da área, para 50 mil toneladas por ano de minério de manganês, foi emitida em 2019 e prorrogada por mais três anos pela Diretoria Colegiada da ANM em março de 2025. A área também tem licença ambiental simplificada para lavra a céu aberto na mesma escala, válida até outubro de 2028.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b>50.000<small>t/ano</small></b><span>de minério de manganês, na guia de utilização e na licença ambiental</span></div>
+        <dl class="minis">
+          <div><dt>guia emitida</dt><dd>2019</dd></div>
+          <div><dt>guia prorrogada</dt><dd>abr 2025</dd></div>
+          <div><dt>licença vence</dt><dd>out 2028</dd></div>
+        </dl>
+        <ul class="facts-list">
+          <li><b>Guia de utilização:</b> prorrogada por três anos, com publicação no Diário Oficial em abril de 2025. Pela regra do Decreto 9.406/2018, é a última prorrogação possível antes da portaria de lavra.</li>
+          <li><b>Licença ambiental simplificada (LAS-RAS),</b> da SEMAD, emitida em outubro de 2018: lavra a céu aberto de minerais metálicos, exceto minério de ferro (código A-02-01-1), com condicionantes.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Prazos das autorizações</h3>
+        <div class="lic">
+          <p class="lnow" style="margin:0"><b>Guia de utilização</b>, abr 2025 a abr 2028</p>
+          <div class="ltrack"><i id="gfill" style="background:color-mix(in srgb,var(--mark) 60%,transparent)"></i><em id="gnow"></em></div>
+          <p class="lnow" style="margin:10px 0 0"><b>Licença ambiental</b>, out 2018 a out 2028</p>
+          <div class="ltrack" id="ltrack"><i id="lfill"></i><em id="lnow"></em></div>
+          <div class="laxis"><span>out 2018</span><span>2023</span><span>out 2028</span></div>
+          <p class="lnow" id="lnowtxt"></p>
+        </div>
+        <p class="callout-note">A guia vale acompanhada de licença ambiental vigente. A extração sob a guia tem de seguir as normas de mineração e pagar a CFEM, como numa lavra concedida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.scroll{overflow-x:auto}
+table.rt{width:100%;border-collapse:collapse;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.rt th,.rt td{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+.rt th:first-child,.rt td:first-child{text-align:left}
+.rt thead th{font-size:.78rem;color:var(--ink-3);font-weight:500;border-bottom-color:var(--ink-3);vertical-align:bottom}
+.rt td.hi{font-weight:700;color:var(--mark)}
+.rt td small{display:block;font-size:.75rem;color:var(--ink-3);font-weight:400}
+.legend-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.8125rem;color:var(--ink-2);margin:0 0 12px}
+.legend-row span{display:inline-flex;align-items:center;gap:6px}
+.legend-row i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,28px);margin-top:clamp(28px,4vw,40px)}
+.why article{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:6px;align-content:start}
+.why p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.why .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.repfig{margin:0;display:grid;gap:8px;min-width:0;align-content:start}
+.repfig .pic{background:#fff;border:1px solid var(--rule);border-radius:4px;padding:10px;display:flex;align-items:center;justify-content:center;appearance:none;font:inherit;color:inherit;cursor:zoom-in;width:100%}
+.repfig .pic:hover{border-color:var(--ink-3)}
+.repfig img{max-width:100%;height:auto;display:block}
+.repfig figcaption{font-size:.8125rem;color:var(--ink-2)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(24px,3vw,32px)}
+.pair .pic{height:clamp(220px,28vw,360px)}
+.pair img{max-height:100%;width:auto;object-fit:contain}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(94vw,1200px);max-height:92vh;color:#e8e8e4}
+dialog.lb::backdrop{background:rgba(10,10,9,.84)}
+dialog.lb img{display:block;max-width:100%;max-height:80vh;margin:auto;border-radius:4px;background:#fff}
+dialog.lb p{margin:10px 0 0;font-size:.9375rem;text-align:center}
+dialog.lb button{position:absolute;top:8px;right:8px;font:600 .875rem/1 var(--f-body);background:rgba(20,20,18,.7);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:12px 14px;cursor:pointer}
+@media (max-width:980px){.why{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:680px){.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="teores">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Teores · análises de 2020 e 2023</p>
+      <h2>Seis amostras, de 20% a 47% de manganês</h2>
+      <p class="lede">Em julho de 2020 duas amostras da jazida foram analisadas pela Granha Ligas, de Conselheiro Lafaiete, no seu boletim de matéria-prima: 46,74% e 42,64% de manganês, com menos de 4% de ferro. Em março de 2023 outras quatro foram analisadas no laboratório Geo Analabs, da Fundação Gorceix, certificado na norma ISO 9001, por fluorescência de raios X em base seca. A melhor delas deu 38,35% de manganês com 0,069% de fósforo. Para o conjunto dos recursos aprovados, o relatório final de pesquisa declara teor médio de cerca de 20%.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b>46,74<small>% Mn</small></b><span>amostra 1997, minério granulado, boletim da Granha Ligas de julho de 2020</span></div>
+        <dl class="minis">
+          <div><dt>amostras analisadas</dt><dd>6</dd></div>
+          <div><dt>Mn/Fe nas de 2020</dt><dd>acima de 11</dd></div>
+          <div><dt>amostra 57 calcinada</dt><dd>45,7%</dd></div>
+        </dl>
+        <ul class="facts-list">
+          <li><b>Perda por calcinação de 15% a 17%.</b> No forno, a água e os voláteis saem e o teor de manganês sobe na mesma proporção. Na base calcinada, a amostra 57 passa de 45% de Mn e a amostra 1 chega a 36%.</li>
+          <li><b>Relação Mn/Fe de 11,8 e 11,4</b> nas duas amostras de 2020 e de 7,8 na amostra 57.</li>
+          <li><b>Os boletins de 2020 foram preenchidos à mão</b> e não trazem fósforo nem perda por calcinação.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Manganês por amostra, em %</h3>
+        <div class="legend-row"><span><i style="background:var(--mark)"></i>Teor como no laudo ou boletim</span><span><i style="background:var(--mark-2)"></i>Ganho na base calcinada, calculado para 2023</span></div>
+        <div class="bars" id="bars-mn"></div>
+        <p class="note">Base calcinada = Mn em base seca ÷ (1 − PPC). Conta feita a partir dos laudos de 2023, não informada pelo laboratório. Os boletins de 2020 não trazem a PPC.</p>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Resultados das análises</h3>
+      <p class="intro">Os principais elementos das seis amostras, em %. As amostras 1997 e 1995 são dos boletins da Granha Ligas, de julho de 2020. A amostra 1 é do relatório NL2311348 e as amostras 56, 57 e 58, do relatório NL2311854, ambos do Geo Analabs, de março de 2023, em base seca. n.d. quer dizer não determinado.</p>
+      <div class="scroll">
+        <table class="rt" id="tab"></table>
+      </div>
+      <div class="why">
+        <article><span class="k">Manganês</span><h3>O que define o uso</h3><p>Minério com mais manganês vai direto para as ferroligas. O de teor mais baixo entra em misturas ou passa por beneficiamento.</p></article>
+        <article><span class="k">Relação Mn/Fe</span><h3>Quanto maior, melhor</h3><p>O ferro do minério vai para a liga. Para ferromanganês e silicomanganês, as usinas querem bastante manganês em relação ao ferro.</p></article>
+        <article><span class="k">Fósforo</span><h3>Quanto menor, melhor</h3><p>O fósforo também passa para a liga e para o aço. A amostra 57, com 0,069%, tem o menor teor entre as que mediram fósforo.</p></article>
+      </div>
+      <div class="docs">
+      <div class="pair">
+        <figure class="repfig"><button type="button" class="pic" aria-label="Ampliar boletim da amostra 1997"><img src="img/boletim-1997.jpg" alt="Boletim de análise de matéria-prima da Granha Ligas, Conselheiro Lafaiete, de 17/07/2020: amostra 1997, minério granulado, com 46,74% de Mn e 3,96% de Fe" width="1100" height="1216"></button><figcaption><b>Granha Ligas, amostra 1997</b>, 17/07/2020. Minério granulado: 46,74% Mn. O nome do fornecedor foi ocultado.</figcaption></figure>
+        <figure class="repfig"><button type="button" class="pic" aria-label="Ampliar boletim da amostra 1995"><img src="img/boletim-1995.jpg" alt="Boletim de análise de matéria-prima da Granha Ligas, de 17/07/2020: amostra 1995, rocha, com 42,64% de Mn e 3,73% de Fe" width="1100" height="1385"></button><figcaption><b>Granha Ligas, amostra 1995</b>, 17/07/2020. Rocha: 42,64% Mn. O nome do fornecedor foi ocultado.</figcaption></figure>
+      </div>
+      <div class="pair">
+        <figure class="repfig"><button type="button" class="pic" aria-label="Ampliar laudo NL2311348"><img src="img/laudo-nl2311348.jpg" alt="Relatório analítico NL2311348 do Geo Analabs, de março de 2023: uma amostra com 30,18% de Mn e 7,89% de Fe" width="1400" height="846"></button><figcaption><b>NL2311348</b>, emitido em 29/03/2023. Amostra 1: 30,18% Mn. A identificação da amostra foi ocultada.</figcaption></figure>
+        <figure class="repfig"><button type="button" class="pic" aria-label="Ampliar laudo NL2311854"><img src="img/laudo-nl2311854.jpg" alt="Relatório analítico NL2311854 do Geo Analabs, de março de 2023: amostras 56, 57 e 58, com 20,90%, 38,35% e 20,46% de Mn" width="1400" height="960"></button><figcaption><b>NL2311854</b>, emitido em 28/03/2023. Amostras 56, 57 e 58.</figcaption></figure>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.finds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px);border-top:1px solid var(--rule)}
+.finds div{padding:14px 0;border-bottom:1px solid var(--rule);display:grid;gap:4px;align-content:start}
+.finds b{font-size:1.02rem}
+.finds span{color:var(--ink-2);font-size:.9375rem}
+.prof{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:14px;margin:0}
+.prof svg{display:block;width:100%;height:auto}
+.prof figcaption{font-size:.8125rem;color:var(--ink-2);margin-top:8px}
+@media (max-width:680px){.finds{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="geologia">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Geologia regional</p>
+      <h2>No distrito manganesífero de Conselheiro Lafaiete</h2>
+      <p class="lede">Conselheiro Lafaiete se chamava Queluz. O distrito de manganês em volta da cidade tem centenas de depósitos. Em 1979, um estudo da USP o apontava, com a Serra do Navio, no Amapá, como uma das duas principais áreas produtoras de manganês do país. A rocha que carrega o manganês na região recebeu de Orville Derby o nome de queluzito.</p>
+    </div>
+    <div class="res">
+      <figure class="prof">
+        <svg viewBox="0 0 520 400" role="img" aria-label="Perfil esquemático: solo no topo, manto de óxidos de manganês, que é o minério, depois o protominério de silicatos e carbonatos de manganês e a rocha sã na base">
+          <defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="var(--ore)" opacity=".55"/><circle cx="11" cy="10" r="1.4" fill="var(--ore)" opacity=".4"/></pattern>
+          <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="12" stroke="var(--mark)" stroke-width="2" opacity=".45"/></pattern></defs>
+          <path d="M0 48 Q120 30 240 44 T520 40 L520 92 Q380 100 260 90 T0 96 Z" fill="#b98d5a" opacity=".55"/>
+          <path d="M0 96 Q130 86 260 90 T520 92 L520 196 Q390 214 250 200 T0 206 Z" fill="var(--ore)"/>
+          <path d="M0 96 Q130 86 260 90 T520 92 L520 196 Q390 214 250 200 T0 206 Z" fill="url(#dots)"/>
+          <path d="M0 206 Q120 196 250 200 T520 196 L520 300 Q380 312 250 304 T0 310 Z" fill="var(--mark-2)" opacity=".55"/>
+          <path d="M0 206 Q120 196 250 200 T520 196 L520 300 Q380 312 250 304 T0 310 Z" fill="url(#hatch)"/>
+          <path d="M0 310 Q120 300 250 304 T520 300 L520 400 L0 400 Z" fill="var(--rule)"/>
+          <g font-size="17" font-weight="600" fill="var(--ink)" paint-order="stroke" stroke="var(--raise)" stroke-width="5" stroke-linejoin="round">
+            <text x="16" y="76">Solo</text>
+            <text x="16" y="146" fill="#fff" stroke="none">Manto de óxidos de manganês</text>
+            <text x="16" y="168" font-size="14" font-weight="500" fill="#e8e6ee" stroke="none">o minério lavrado a céu aberto</text>
+            <text x="16" y="250">Protominério: queluzito e gondito</text>
+            <text x="16" y="272" font-size="14" font-weight="500" fill="var(--ink-2)">silicatos e carbonatos de manganês</text>
+            <text x="16" y="358">Rocha sã</text>
+          </g>
+          <g font-family="var(--f-mono)" font-size="12" fill="var(--ink-3)"><text x="504" y="386" text-anchor="end">esquema, sem escala</text></g>
+        </svg>
+        <figcaption>Perfil típico dos depósitos do distrito: o intemperismo tira a sílica e o carbonato do protominério e deixa um manto de óxidos de manganês perto da superfície.</figcaption>
+      </figure>
+      <div class="finds">
+        <div><b>Minério de alteração, raso</b><span>Em Morro da Mina, o depósito mais conhecido do distrito, o minério é um manto de óxidos de manganês formado pela alteração do protominério. Depósitos assim são lavrados a céu aberto, como prevê a licença da área.</span></div>
+        <div><b>Queluzito</b><span>Derby deu o nome a uma rocha de quartzo e espessartita, a granada de manganês. Mais tarde, rochas assim passaram a ser chamadas também de gondito.</span></div>
+        <div><b>Morro da Mina, a 15 km</b><span>Uma das jazidas de manganês mais produtivas do hemisfério ocidental, em Conselheiro Lafaiete, lavrada desde o começo do século XX.</span></div>
+        <div><b>Vizinhança com títulos antigos</b><span>As duas concessões de lavra de manganês mais perto da área foram registradas em 1935, logo depois do Código de Minas de 1934. A mais próxima fica a cerca de 2 km do centro da área.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.mk{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+</style>
+<section class="sec" id="mercado">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Mercado</p>
+      <h2>O Brasil importa mais manganês do que exporta</h2>
+      <p class="lede">O Brasil tem a quarta maior reserva de manganês do mundo, mas a produção caiu de 2023 a 2025 e o setor fechou 2025 com déficit comercial de US$ 445 milhões. Cerca de 90% do manganês consumido no mundo vai para a siderurgia, como minério ou na forma de ferroligas, e a área fica no meio de um polo siderúrgico.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b>445<small>US$ mi</small></b><span>déficit comercial do manganês em 2025, em valores FOB</span></div>
+        <dl class="minis">
+          <div><dt>reserva brasileira</dt><dd>227,6 Mt Mn</dd></div>
+          <div><dt>produção 2025</dt><dd>519 mil t Mn</dd></div>
+          <div><dt>investimento em MG</dt><dd>25,1%</dd></div>
+        </dl>
+        <ul class="facts-list">
+          <li><b>Na escala da guia,</b> 50 mil t por ano de minério com o teor médio declarado, de cerca de 20% de Mn, somam 10 mil t de manganês contido, perto de 2% da produção brasileira de 2025. Conta ilustrativa.</li>
+          <li><b>Minas Gerais</b> é o terceiro estado produtor de manganês e recebeu 25,1% dos investimentos do setor em 2025.</li>
+        </ul>
+      </div>
+      <div class="panelbox mk">
+        <div>
+          <h3>Consumidores perto da área, em linha reta</h3>
+          <ul class="dist" id="dist-ind"></ul>
+        </div>
+        <div>
+          <h3>Produção brasileira de manganês contido, em mil toneladas</h3>
+          <div class="bars" id="bars-prod"></div>
+        </div>
+        <div>
+          <h3>Comércio exterior do manganês em 2025, em US$ milhões FOB</h3>
+          <div class="bars" id="bars-trade"></div>
+          <p class="note">Sumário Mineral Brasileiro 2026, da ANM. Comércio exterior do setor de manganês, com minérios, ligas e outros produtos.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.deal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.mandate{border:1px solid var(--ink);border-radius:4px;padding:clamp(18px,3vw,28px);display:grid;gap:12px;background:var(--raise)}
+.mandate .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.mandate b.big{font-family:var(--f-display);font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;letter-spacing:-.02em}
+.mandate p{margin:0;color:var(--ink-2)}
+.mandate ul{margin:4px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.mandate li{padding:9px 0;border-bottom:1px solid var(--rule-2);font-size:.9375rem;display:flex;gap:10px;align-items:baseline}
+.mandate li:last-child{border-bottom:0}
+.mandate li::before{content:"";width:7px;height:7px;background:var(--mark);transform:rotate(45deg);flex:none;position:relative;top:-1px}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule);display:grid}
+.timeline li{position:relative;padding:0 0 18px 22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 14px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;background:var(--raise);border:2px solid var(--ink-3);transform:rotate(45deg)}
+.timeline li.now::before{background:var(--mark);border-color:var(--mark)}
+.timeline li.fut{opacity:.75}
+.timeline li.fut::before{border-style:dashed;border-color:var(--seal)}
+.timeline time{font-family:var(--f-mono);font-size:.8125rem;color:var(--ink-3);padding-top:2px}
+.timeline span{color:var(--ink-2);font-size:.9375rem}
+.timeline b{color:var(--ink);font-weight:600}
+@media (max-width:980px){.deal{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:680px){.timeline li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="negocio">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Negócio</p>
+      <h2>Apresentação pela CSC</h2>
+      <p class="lede">A CSC apresenta o Projeto Manganês Queluzito. A identificação do processo, a empresa titular, a localização exata e as condições comerciais são enviadas diretamente aos interessados, depois do acordo de confidencialidade.</p>
+    </div>
+    <div class="deal">
+      <div class="mandate">
+        <span class="k">Corretora</span>
+        <b class="big">CSC</b>
+        <p>Condições comerciais tratadas em reunião com a corretora.</p>
+        <span class="k" style="margin-top:6px">O dossiê inclui</span>
+        <ul>
+          <li>Número do processo na ANM e poligonal para Google Earth</li>
+          <li>Pareceres da ANM que aprovaram a pesquisa e a prorrogação da guia de utilização</li>
+          <li>Certificado da licença ambiental, com o número e as coordenadas</li>
+          <li>Os dois laudos do Geo Analabs e os dois boletins da Granha Ligas, completos</li>
+          <li>Identificação da empresa titular</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-bottom:14px">História do projeto</h3>
+        <ol class="timeline">
+          <li><time>out 2015</time><span><b>Alvará de pesquisa</b> de minério de manganês publicado.</span></li>
+          <li><time>out 2018</time><span><b>Licença ambiental simplificada</b> para lavra a céu aberto de até 50 mil t por ano, válida por dez anos.</span></li>
+          <li><time>set 2019</time><span><b>Guia de utilização</b> da ANM para 50 mil t por ano de minério de manganês.</span></li>
+          <li><time>out 2020</time><span><b>Cessão total do direito</b> ao titular atual, averbada na ANM.</span></li>
+          <li><time>jul 2023</time><span><b>Relatório final de pesquisa</b> entregue, com sondagens, trincheiras e análises de laboratório.</span></li>
+          <li><time>jan 2024</time><span><b>Pesquisa aprovada:</b> 1,56 Mt de recurso medido, 0,54 Mt de indicado e 5,09 Mt de inferido.</span></li>
+          <li><time>jan 2025</time><span><b>Plano de aproveitamento econômico</b> entregue. O processo entra em requerimento de lavra.</span></li>
+          <li class="now"><time>abr 2025</time><span><b>Guia de utilização prorrogada</b> por três anos pela Diretoria Colegiada da ANM.</span></li>
+          <li class="fut"><time>out 2028</time><span><b>Vencimento da licença ambiental,</b> com renovação prevista no decreto estadual.</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="terms">
+      <article><span class="n">01</span><h3>Acordo de confidencialidade</h3><p>Primeiro passo para receber a identificação do processo, a localização exata e o dossiê.</p></article>
+      <article><span class="n">02</span><h3>Reunião com a corretora</h3><p>Condições comerciais e esclarecimento de dúvidas sobre a documentação.</p></article>
+      <article><span class="n">03</span><h3>Visita técnica</h3><p>Recomendada na estação seca, de maio a setembro, com coleta de amostras pelo próprio comprador se ele quiser.</p></article>
+      <article><span class="n">04</span><h3>Estrutura da operação</h3><p>Cessão do direito minerário, com anuência prévia da ANM, ou aquisição da empresa titular, a definir com a corretora.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
+.spec dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);border-top:1px solid var(--rule)}
+.spec dt,.spec dd{padding:11px 0;border-bottom:1px solid var(--rule);margin:0;font-size:.9375rem}
+.spec dt{color:var(--ink-3);padding-right:12px}
+.spec dd{font-weight:500;font-variant-numeric:tabular-nums}
+.sources{margin-top:clamp(28px,4vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;font-size:.875rem;color:var(--ink-2)}
+.sources h3{font-size:.75rem;font-family:var(--f-mono);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:8px}
+.sources ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.sources p{margin:0 0 8px}
+@media (max-width:680px){.spec,.sources{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="ficha">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Ficha técnica</p>
+      <h2>Dados do projeto</h2>
+    </div>
+    <div class="spec">
+      <dl>
+        <dt>Denominação</dt><dd>Projeto Manganês Queluzito</dd>
+        <dt>Substância</dt><dd>Minério de manganês, uso industrial</dd>
+        <dt>Fase na ANM</dt><dd>Requerimento de lavra, com plano de aproveitamento entregue em jan/2025</dd>
+        <dt>Alvará de pesquisa</dt><dd>2015</dd>
+        <dt>Pesquisa aprovada</dt><dd>jan/2024</dd>
+        <dt>Recursos de Mn</dt><dd>1,56 Mt medido, 0,54 Mt indicado, 5,09 Mt inferido, teor médio ≈ 20%</dd>
+        <dt>Filito grafitoso</dt><dd>8,6 Mt medido, 9,4 Mt indicado</dd>
+        <dt>Área</dt><dd>1.757,7 ha</dd>
+        <dt>Último evento</dt><dd>Relatório anual entregue em mar/2026</dd>
+        <dt>Municípios</dt><dd>Queluzito, Entre Rios de Minas e São Brás do Suaçuí, MG</dd>
+        <dt>Região</dt><dd>Distrito manganesífero de Conselheiro Lafaiete</dd>
+        <dt>Distâncias</dt><dd>≈ 15 km de Conselheiro Lafaiete, 30 km de Ouro Branco e 60 km de Barbacena, em linha reta</dd>
+        <dt>Corretora</dt><dd>CSC</dd>
+      </dl>
+      <dl>
+        <dt>Guia de utilização</dt><dd>50.000 t/ano, emitida em 2019, prorrogada em abr/2025 por 3 anos</dd>
+        <dt>Licença ambiental</dt><dd>LAS-RAS, SEMAD, emitida em out/2018</dd>
+        <dt>Atividade</dt><dd>Lavra a céu aberto, minerais metálicos exceto ferro (A-02-01-1)</dd>
+        <dt>Produção licenciada</dt><dd>50.000 t/ano, produção bruta</dd>
+        <dt>Validade</dt><dd>Até 19/10/2028, com condicionantes</dd>
+        <dt>Análises</dt><dd>6 amostras: 2 na Granha Ligas (jul/2020) e 4 no Geo Analabs, da Fundação Gorceix (mar/2023, FRX em base seca)</dd>
+        <dt>Mn</dt><dd>20,46% a 46,74%</dd>
+        <dt>Fe</dt><dd>3,73% a 15,60%</dd>
+        <dt>SiO₂</dt><dd>7,60% a 24,98%</dd>
+        <dt>P</dt><dd>0,069% a 0,208%, nas amostras de 2023</dd>
+        <dt>PPC</dt><dd>15,29% a 17,38%, nas amostras de 2023</dd>
+              </dl>
+    </div>
+    <div class="sources">
+      <div>
+        <h3>Fontes</h3>
+        <ul>
+          <li>Fase, área, substância e último evento: SIGMINE, da ANM, consulta em 07/12/2026.</li>
+          <li>Recursos, trabalhos de pesquisa e guia de utilização: pareceres, voto da Diretoria Colegiada e guia publicados no processo, pesquisa pública do SEI da ANM, consulta em 07/12/2026.</li>
+          <li>Títulos de manganês da região: SIGMINE, mesma consulta, num quadro de cerca de 50 por 50 km em volta da área.</li>
+          <li>Licença: certificado LAS-RAS emitido pela SEMAD em 23/10/2018.</li>
+          <li>Teores: boletins de análise de matéria-prima da Granha Ligas, de 17/07/2020, e relatórios analíticos NL2311348 e NL2311854 do Geo Analabs, de março de 2023.</li>
+          <li>Distrito de Lafaiete: Candia e Girardi, Boletim IG-USP, 1979; Pires, Anuário do Instituto de Geociências da UFRJ, 1993.</li>
+          <li>Morro da Mina: Mining Data Online.</li>
+          <li>Mercado: Sumário Mineral Brasileiro 2026, capítulo do manganês, ANM.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sobre os números</h3>
+        <p>Os recursos são os declarados pelo titular no relatório final de pesquisa e aprovados pela ANM, que não certifica recursos nem reservas. O teor médio declarado para o conjunto é de cerca de 20% de Mn. As seis amostras de 2020 e 2023 são pontuais e não representam esse teor médio. A situação da licença ambiental diante do titular atual é conferida na due diligence.</p>
+        <p>No mapa, a área aparece por um símbolo no seu centro, sem a poligonal. Os outros títulos aparecem pelo centro de cada poligonal do SIGMINE. As distâncias partem do centro da área até a sede de cada município.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.close{background:var(--ink);color:var(--paper);padding-block:clamp(48px,7vw,80px)}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.close h2{color:var(--paper)}
+.close p{color:color-mix(in srgb,var(--paper) 72%,var(--ink));max-width:56ch;margin:12px 0 0}
+.close .contact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:18px 0 0;font-size:.9375rem}
+.close .contact dt{color:color-mix(in srgb,var(--paper) 60%,var(--ink))}
+.close .contact dd{margin:0;font-family:var(--f-mono);word-break:break-word}
+.close .btn.primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.close .btn.primary:hover{background:var(--mark);border-color:var(--mark);color:#fff}
+.close .btn.ghost{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 50%,var(--ink))}
+.close .btn.ghost:hover{background:color-mix(in srgb,var(--paper) 10%,var(--ink))}
+footer{padding-block:24px;font-size:.8125rem;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.tip{position:fixed;z-index:50;pointer-events:none;background:var(--raise);color:var(--ink);border:1px solid var(--rule);border-radius:6px;box-shadow:var(--shadow);padding:8px 10px;font-size:.8125rem;line-height:1.35;min-width:120px;max-width:280px;transform:translate(-50%,calc(-100% - 12px))}
+.tip strong{display:block;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.tip span{color:var(--ink-2);display:block}
+@media (max-width:680px){.close .wrap{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary:hover{color:#1c1c1a}}
+:root[data-theme="dark"] .btn.primary:hover{color:#1c1c1a}
+@media print{
+  .bar,.ctas,.plan .layers,.close .ctas{display:none!important}
+  .sec{break-before:page;padding-block:28px}
+  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .hero{padding-block:6px 0}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:20px}
+  .hero .lead{max-width:none}
+  .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .facts div:nth-child(n){padding:10px 14px 8px;border-right:1px solid var(--rule)}
+  .facts div:nth-child(3n){border-right:0}
+  #teores .sub{break-before:page;margin-top:0}
+  .docs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+  .docs .pair{display:contents}
+  .pair .pic{height:300px}
+  .spec dt,.spec dd{padding:5px 0;font-size:.875rem}
+  .sources{font-size:.78rem;margin-top:18px}
+  #ficha .sec-head{margin-bottom:16px}
+  .close{break-inside:avoid;padding-block:32px}
+  footer{display:none}
+  #plan-hint{display:none}
+}
+</style>
+<section class="close" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Fale com a corretora</h2>
+      <p>Para assinar o acordo de confidencialidade, receber o dossiê ou agendar uma visita.</p>
+      <dl class="contact">
+        <dt>Corretor</dt><dd>Sandoval Carvalho, corretor de substâncias minerais</dd>
+        <dt>Telefone</dt><dd id="ct-phone">(31) 99236-5122</dd>
+        <dt>E-mail</dt><dd id="ct-mail">sandovalcarvalho10@gmail.com</dd>
+        <dt>Empresa</dt><dd>CSC · CNPJ 32.750.851/0001-48 · Congonhas, MG</dd>
+      </dl>
+    </div>
+    <div class="ctas" style="margin-top:0">
+      <button class="btn primary" type="button" id="copy-phone">Copiar telefone</button>
+      <button class="btn ghost" type="button" id="copy-mail">Copiar e-mail</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Projeto Manganês Queluzito · Queluzito, MG</span><span>Material de apresentação. Dados da ANM, da licença ambiental e das análises de 2020 e 2023.</span></div></footer>
+
+<div class="tip" id="tip" hidden></div>
+<dialog class="lb" id="lb"><button type="button" id="lb-close">Fechar</button><img id="lb-img" alt=""><p id="lb-cap"></p></dialog>
+<script>
+{
+const $=s=>document.querySelector(s);
+const clamp=(v,a,b)=>v<a?a:v>b?b:v;
+const nf=(v,d=0)=>Number(v).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+
+/* copiar contato */
+function copyBtn(btn,text,srcSel,label,done){
+  btn.addEventListener('click',()=>{
+    const ok=()=>{btn.textContent=done;setTimeout(()=>btn.textContent=label,2200)};
+    const fb=()=>{const r=document.createRange();r.selectNodeContents($(srcSel));const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Texto selecionado, use Ctrl+C';setTimeout(()=>btn.textContent=label,3000)};
+    try{navigator.clipboard.writeText(text).then(ok,fb)}catch(e){fb()}
+  });
+}
+copyBtn($('#copy-mail'),'sandovalcarvalho10@gmail.com','#ct-mail','Copiar e-mail','E-mail copiado');
+copyBtn($('#copy-phone'),'(31) 99236-5122','#ct-phone','Copiar telefone','Telefone copiado');
+
+/* dica flutuante */
+const tip=$('#tip');
+function showTip(x,y,strong,subs){tip.textContent='';const s=document.createElement('strong');s.textContent=strong;tip.appendChild(s);(subs||[]).forEach(t=>{const p=document.createElement('span');p.textContent=t;tip.appendChild(p)});tip.style.left=clamp(x,150,innerWidth-150)+'px';tip.style.top=y+'px';tip.hidden=false}
+function hideTip(){tip.hidden=true}
+
+/* mapa: 40 unidades por km, a partir de 44,17° W e 20,42° S */
+const LON0=-44.17,LAT0=-20.42,KX=104.1*40,KY=111.2*40;
+const X=lon=>(lon-LON0)*KX, Y=lat=>(LAT0-lat)*KY;
+const MW=X(-43.62),MH=Y(-20.93);
+const CEN=[-43.94,-20.69],CX=X(CEN[0]),CY=Y(CEN[1]);
+const NS='vector-effect="non-scaling-stroke"';
+const T=(x,y,t,a='start',sz=72,w=600,fill='var(--ink)')=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="${sz}" font-weight="${w}" fill="${fill}" paint-order="stroke" stroke="var(--raise)" stroke-width="18" stroke-linejoin="round">${t}</text>`;
+/* títulos de manganês da ANM (centro de cada poligonal), sem o do projeto: [fase, área ha, ano, lon, lat] */
+const ANM=[["CL",16.96,1940,-43.7616,-20.6394],["CL",161.49,1935,-43.7703,-20.6408],["CL",135.47,1956,-43.7703,-20.6305],["CL",167.9,1956,-43.8457,-20.6514],["CL",489.16,1935,-43.9269,-20.6764],["CL",603.24,1935,-43.9113,-20.6726],["CL",22,1961,-43.8948,-20.6736],["CL",4.23,1971,-43.8573,-20.6524],["CL",5114.14,1956,-43.9999,-20.7121],["RL",172,1982,-43.8967,-20.6009],["RL",313.5,1985,-43.8407,-20.5792],["RL",67.12,1983,-44.0339,-20.8115],["AP",1025.78,2008,-44.0044,-20.6604],["DRL",1913.34,2008,-43.8951,-20.6241],["AP",484.22,2008,-44.0417,-20.7279],["AP",130.01,1994,-43.801,-20.4589],["AP",31.12,2008,-43.9761,-20.723],["AP",749.18,2008,-44.0039,-20.7475],["AP",33.04,2011,-43.6424,-20.6409],["RP",313.51,2011,-43.8407,-20.5792],["AP",45.09,2009,-43.9159,-20.6854],["RP",56.08,2010,-44.075,-20.7555],["RL",187.48,2005,-43.8838,-20.6319],["DRL",1528.89,2008,-43.8257,-20.6073],["RP",6.13,2010,-43.8546,-20.6994],["AP",57.82,2009,-43.7762,-20.6439],["AP",95.5,2009,-43.8382,-20.6409],["AP",530.83,2012,-43.9016,-20.5903],["RP",1.01,2010,-43.8867,-20.684],["AP",1848.85,2013,-43.9518,-20.7227],["AP",14.5,2015,-43.9602,-20.7074],["RL",71.33,2003,-43.7546,-20.6418],["AP",1839.33,2011,-44.0138,-20.7723],["CL",53,1980,-43.8568,-20.6227],["AP",109.4,1981,-43.7615,-20.6346],["AP",1945.66,2013,-44.0952,-20.8489],["AP",1322.81,2011,-44.0228,-20.4494],["AP",1307.07,2007,-43.9467,-20.6672],["RL",166.47,2002,-44.0661,-20.7612],["RP",234.16,2017,-44.0328,-20.8107],["AP",216.12,2017,-43.8572,-20.6225],["RP",235.27,2010,-44.0306,-20.7761],["RL",588.84,2004,-44.0482,-20.7654],["AP",1000,2016,-43.9866,-20.5933],["AP",22.46,2010,-43.8741,-20.5999],["RP",1928.25,2011,-43.8765,-20.7067],["RL",235.99,2005,-43.7468,-20.6527],["AP",1682.81,2018,-43.867,-20.6574],["RL",0.85,1984,-43.7664,-20.6418],["AP",1560.11,2018,-43.8447,-20.6305],["RP",21.44,2018,-44.0361,-20.8101],["AP",1907.68,2018,-43.8735,-20.6864],["RL",1.01,1973,-43.7668,-20.6417],["RP",122.16,2014,-43.8905,-20.6706],["RL",335.82,2007,-44.1594,-20.8109],["AP",1315.87,2019,-43.7019,-20.8241],["AP",875.89,2021,-44.068,-20.759],["RP",486,2021,-43.9236,-20.7823],["AP",199.57,2021,-43.8927,-20.7334],["CL",304.47,2021,-43.9413,-20.7719],["RP",1996.3,2021,-43.8144,-20.6956],["AP",1655.7,2021,-44.1051,-20.806],["AP",7.32,2021,-43.7649,-20.6414],["AP",437.5,2021,-43.8823,-20.634],["AP",1822.35,2021,-44.1308,-20.8109],["RL",88.73,2004,-43.8916,-20.674],["AP",1957.94,2022,-44.0598,-20.7252],["AP",1951.82,2022,-43.8619,-20.87],["AP",53.3,2022,-43.8455,-20.8843],["AP",1990.43,2022,-43.6599,-20.7187],["AP",454.73,2022,-44.0378,-20.6579],["AP",481.85,2022,-44.0427,-20.7188],["AP",333.5,2022,-43.7775,-20.7146],["AP",7.57,2022,-44.0279,-20.6747],["AP",195.7,2022,-43.8977,-20.6894],["AP",239.05,2022,-43.9549,-20.7704],["AP",1970.24,2023,-43.7424,-20.7122],["AP",61.73,2015,-43.9907,-20.4749],["AP",1024.46,2023,-44.0009,-20.6585],["AP",45.09,2023,-43.9159,-20.6854],["AP",534.43,2024,-43.7491,-20.6337],["AP",920.1,2024,-43.7863,-20.6215],["AP",349.03,2025,-43.7378,-20.8999],["AP",209.58,2026,-44.1024,-20.7753],["AP",35.68,2026,-44.0995,-20.7715],["AP",95.91,2026,-44.0527,-20.89],["RP",1.49,2024,-43.9242,-20.6581],["AP",274.87,2026,-43.7181,-20.6448],["RP",1.15,2024,-43.9254,-20.6545],["RP",350.56,2026,-43.8189,-20.6636],["DISP",304.47,1976,-43.9413,-20.7719],["DISP",5.74,1978,-43.9466,-20.4499],["DISP",333.5,2008,-43.7775,-20.7146]];
+const FASE={CL:'Concessão de lavra',RL:'Requerimento de lavra',DRL:'Direito de requerer a lavra',AP:'Autorização de pesquisa',RP:'Requerimento de pesquisa',DISP:'Disponibilidade'};
+const TOWNS=[['Queluzito',-43.8853,-20.7414,40,58,'start'],['Casa Grande',-43.9356,-20.7951,40,62,'start'],['Entre Rios de Minas',-44.0656,-20.6706,-30,82,'middle'],['Conselheiro Lafaiete',-43.7861,-20.6603,0,96,'middle'],['Jeceaba',-43.9861,-20.5346,-44,18,'end'],['Cristiano Otoni',-43.8166,-20.8336,40,20,'start'],['Congonhas',-43.8616,-20.4999,40,18,'start'],['Ouro Branco',-43.6962,-20.5263,0,-48,'middle'],['Lagoa Dourada',-44.0797,-20.9139,40,18,'start']];
+const IND=[['ob','Usina siderúrgica',-43.6962,-20.5263,0,92,'middle','Ouro Branco · usina siderúrgica','≈ 30 km em linha reta'],['je','Usina de tubos',-43.9861,-20.5346,-44,78,'end','Jeceaba · usina de tubos','≈ 20 km em linha reta'],['mm','Morro da Mina',-43.7703,-20.6408,30,-66,'start','Morro da Mina · Conselheiro Lafaiete','Jazida de manganês histórica, ≈ 15 km']];
+const INFO={};
+let s=`<defs><clipPath id="mclip"><rect x="0" y="0" width="${MW}" height="${MH}"/></clipPath></defs>`;
+s+=`<rect x="0" y="0" width="${MW}" height="${MH}" fill="none" stroke="var(--rule)" stroke-width="1" ${NS}/>`;
+/* grade de 10 km */
+let g='';for(let k=10;k*40<MW;k+=10)g+=`<line x1="${k*40}" x2="${k*40}" y1="0" y2="${MH}" stroke="var(--rule-2)" stroke-width="1" ${NS}/>`;
+for(let k=10;k*40<MH;k+=10)g+=`<line x1="0" x2="${MW}" y1="${k*40}" y2="${k*40}" stroke="var(--rule-2)" stroke-width="1" ${NS}/>`;
+s+=`<g pointer-events="none">${g}</g>`;
+/* raios */
+s+=`<g class="lay" data-g="raio" pointer-events="none" clip-path="url(#mclip)">`+[10,25].map(r=>`<circle cx="${CX}" cy="${CY}" r="${r*40}" fill="none" stroke="var(--mark)" stroke-width="1.5" stroke-dasharray="9 7" opacity=".8" ${NS}/>`).join('')
+ +T(CX,CY-430,'10 km','middle',62,600,'var(--mark)')+T(CX-25*40*0.71-24,CY-25*40*0.71-14,'25 km','end',62,600,'var(--mark)')+`</g>`;
+/* títulos da ANM */
+let an='';
+ANM.forEach((a,i)=>{const x=X(a[3]),y=Y(a[4]),k='a'+i;INFO[k]=[FASE[a[0]],nf(a[1],a[1]<10?2:0)+' ha · processo de '+a[2]];
+  if(a[0]==='CL')an+=`<rect x="${x-22}" y="${y-22}" width="44" height="44" fill="var(--ore)" stroke="var(--raise)" stroke-width="1.5" ${NS} data-k="${k}"/>`;
+  else if(a[0]==='RL'||a[0]==='DRL')an+=`<path d="M${x} ${y-28} L${x+25} ${y+17} L${x-25} ${y+17} Z" fill="var(--raise)" stroke="var(--ore)" stroke-width="2" ${NS} data-k="${k}"/>`;
+  else an+=`<circle cx="${x}" cy="${y}" r="13" fill="var(--ink-3)" opacity=".55" data-k="${k}"/>`;
+});
+s+=`<g class="lay" data-g="anm" clip-path="url(#mclip)">${an}</g>`;
+/* cidades */
+let ci='';TOWNS.forEach(t=>{const x=X(t[1]),y=Y(t[2]);ci+=`<circle cx="${x}" cy="${y}" r="16" fill="var(--ink-2)"/>`+T(x+t[3],y+t[4],t[0],t[5],74,600,'var(--ink-2)')});
+s+=`<g class="lay" data-g="cid" pointer-events="none">${ci}</g>`;
+/* siderurgia e Morro da Mina */
+let id='';IND.forEach(t=>{const x=X(t[2]),y=Y(t[3]);INFO['i'+t[0]]=[t[7],t[8]];id+=`<rect x="${x-30}" y="${y-30}" width="60" height="60" rx="8" fill="var(--steel)" stroke="var(--raise)" stroke-width="2" ${NS} data-k="i${t[0]}" tabindex="0"/>`+`<g pointer-events="none">${T(x+t[4],y+t[5],t[1],t[6],66,600,'var(--steel)')}</g>`});
+s+=`<g class="lay" data-g="ind">${id}</g>`;
+/* o projeto */
+INFO.me=['Projeto Manganês Queluzito','1.757,7 ha · requerimento de lavra','Licença para 50 mil t/ano'];
+s+=`<circle cx="${CX}" cy="${CY}" r="150" fill="var(--mark)" opacity=".16" pointer-events="none"/><path d="M${CX} ${CY-76} L${CX+76} ${CY} L${CX} ${CY+76} L${CX-76} ${CY} Z" fill="var(--mark)" stroke="var(--raise)" stroke-width="3" ${NS} data-k="me" tabindex="0"/>`;
+s+=`<g pointer-events="none">${T(CX-230,CY-180,'Projeto Queluzito','middle',96,700,'var(--mark)')}</g>`;
+/* norte e escala */
+s+=`<g pointer-events="none" transform="translate(${MW-90},170)"><path d="M0 -100 L38 28 L0 6 L-38 28 Z" fill="var(--ink)"/><text y="-122" font-size="76" font-weight="600" text-anchor="middle" fill="var(--ink)">N</text></g>`;
+const SX=MW-560,SY=MH-90;
+s+=`<g pointer-events="none"><rect x="${SX}" y="${SY}" width="200" height="22" fill="var(--ink)"/><rect x="${SX+200}" y="${SY}" width="200" height="22" fill="var(--raise)" stroke="var(--ink)" stroke-width="1" ${NS}/><text x="${SX}" y="${SY+76}" font-size="58" fill="var(--ink-2)" text-anchor="middle">0</text><text x="${SX+200}" y="${SY+76}" font-size="58" fill="var(--ink-2)" text-anchor="middle">5</text><text x="${SX+400}" y="${SY+76}" font-size="58" fill="var(--ink-2)" text-anchor="middle">10 km</text></g>`;
+/* legenda */
+let ly=1250;const LX=-1080;
+const key=(sw,t)=>{const r=sw(LX,ly)+`<text x="${LX+100}" y="${ly+22}" font-size="64" fill="var(--ink-2)">${t}</text>`;ly+=118;return r};
+s+=`<g pointer-events="none">`
+ +`<text x="${LX}" y="${ly-90}" font-size="66" font-weight="600" fill="var(--ink-2)">Legenda</text>`
+ +key((x,y)=>`<path d="M${x+36} ${y-34} L${x+70} ${y} L${x+36} ${y+34} L${x+2} ${y} Z" fill="var(--mark)"/>`,'Projeto Queluzito')
+ +key((x,y)=>`<rect x="${x+18}" y="${y-18}" width="36" height="36" fill="var(--ore)"/>`,'Concessão de lavra')
+ +key((x,y)=>`<path d="M${x+36} ${y-22} L${x+56} ${y+14} L${x+16} ${y+14} Z" fill="var(--raise)" stroke="var(--ore)" stroke-width="2" ${NS}/>`,'Requerimento de lavra')
+ +key((x,y)=>`<circle cx="${x+36}" cy="${y}" r="11" fill="var(--ink-3)" opacity=".55"/>`,'Pesquisa de manganês')
+ +key((x,y)=>`<rect x="${x+12}" y="${y-24}" width="48" height="48" rx="6" fill="var(--steel)"/>`,'Siderurgia, Morro da Mina')
+ +key((x,y)=>`<circle cx="${x+36}" cy="${y}" r="13" fill="var(--ink-2)"/>`,'Sede municipal')
+ +key((x,y)=>`<line x1="${x}" x2="${x+72}" y1="${y}" y2="${y}" stroke="var(--mark)" stroke-width="1.5" stroke-dasharray="9 7" ${NS}/>`,'Raios de 10 e 25 km')
+ +`</g>`;
+/* situação regional, 5 unidades por km */
+const K=5.6,ILON=-44.66,ILAT=-19.66,IX0=-1080,IY0=0,ix=l=>IX0+(l-ILON)*104.1*K,iy=l=>IY0+(ILAT-l)*111.2*K;
+const IW=1000,IH=1100;
+const IT=[['Belo Horizonte',-43.9345,-19.9167,30,20,'start'],['Ouro Preto',-43.504,-20.3856,0,-30,'middle'],['Barbacena',-43.7703,-21.2214,36,18,'start'],['São João del-Rei',-44.2617,-21.1356,26,-30,'start']];
+INFO.bq=['Barbacena','Ferroligas de silicomanganês e ferromanganês','≈ 60 km em linha reta'];
+let si=`<rect x="${IX0}" y="${IY0}" width="${IW}" height="${IH}" rx="10" fill="var(--panel)" stroke="var(--rule)" stroke-width="1" ${NS}/>`;
+si+=`<text x="${IX0+40}" y="${IY0+84}" font-size="64" font-weight="600" fill="var(--ink-2)">Situação regional</text>`;
+si+=`<rect x="${ix(LON0)}" y="${iy(LAT0)}" width="${ix(-43.62)-ix(LON0)}" height="${iy(-20.93)-iy(LAT0)}" fill="none" stroke="var(--ink-3)" stroke-width="1.5" stroke-dasharray="6 5" ${NS}/>`;
+si+=IT.map(t=>`<circle cx="${ix(t[1])}" cy="${iy(t[2])}" r="14" fill="var(--ink-2)"/><text x="${ix(t[1])+t[3]}" y="${iy(t[2])+t[4]}" text-anchor="${t[5]}" font-size="58" fill="var(--ink-2)">${t[0]}</text>`).join('');
+si+=`<rect x="${ix(-43.7703)-20}" y="${iy(-21.2214)-20}" width="40" height="40" rx="5" fill="var(--steel)" data-k="bq" tabindex="0"/><text x="${ix(-43.7703)+36}" y="${iy(-21.2214)+76}" font-size="54" fill="var(--steel)" font-weight="600">ferroligas</text>`;
+si+=`<path d="M${ix(CEN[0])} ${iy(CEN[1])-30} L${ix(CEN[0])+30} ${iy(CEN[1])} L${ix(CEN[0])} ${iy(CEN[1])+30} L${ix(CEN[0])-30} ${iy(CEN[1])} Z" fill="var(--mark)" stroke="var(--raise)" stroke-width="1.5" ${NS}/>`;
+si+=`<rect x="${IX0+IW-40-50*K}" y="${IY0+52}" width="${50*K}" height="14" fill="var(--ink-2)"/><text x="${IX0+IW-40}" y="${IY0+124}" text-anchor="end" font-size="52" fill="var(--ink-3)">50 km</text>`;
+s+=`<g class="lay" data-g="situ">${si}</g>`;
+
+const svg=$('#plan-svg');svg.innerHTML=s;
+svg.addEventListener('pointermove',e=>{const k=e.target.dataset&&e.target.dataset.k;if(k&&INFO[k]){const v=INFO[k];showTip(e.clientX,e.clientY,v[0],v.slice(1))}else hideTip()});
+svg.addEventListener('pointerleave',hideTip);
+svg.addEventListener('focusin',e=>{const k=e.target.dataset.k;if(k&&INFO[k]){const r=e.target.getBoundingClientRect(),v=INFO[k];showTip(r.left+r.width/2,r.top,v[0],v.slice(1))}});
+svg.addEventListener('focusout',hideTip);
+document.querySelectorAll('.layers .chip').forEach(b=>b.addEventListener('click',()=>{
+  const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+  svg.querySelectorAll(`[data-g="${b.dataset.l}"]`).forEach(x=>x.classList.toggle('off',!on));
+}));
+if(matchMedia('(hover:none)').matches)$('#plan-hint').textContent='Toque nos pontos';
+
+/* distâncias */
+const DIST=[['Queluzito',10],['Casa Grande',10],['Entre Rios de Minas',15],['Conselheiro Lafaiete',15],['Jeceaba',20],['Cristiano Otoni',20],['Congonhas',25],['Lagoa Dourada',30],['Ouro Branco',30],['Barbacena',60],['São João del-Rei',60],['Belo Horizonte',85]];
+$('#dist').innerHTML=DIST.map(d=>`<li><span class="n">${d[0]}</span><span class="b"><i style="width:${d[1]/85*100}%"></i></span><span class="v">≈ ${d[1]} km</span></li>`).join('');
+const DIND=[['Morro da Mina','Conselheiro Lafaiete',15],['Usina de tubos','Jeceaba',20],['Usina siderúrgica','Ouro Branco',30],['Ferroligas','Barbacena',60]];
+$('#dist-ind').innerHTML=DIND.map(d=>`<li><span class="n">${d[0]}<small>${d[1]}</small></span><span class="b"><i class="s" style="width:${d[2]/60*100}%"></i></span><span class="v">≈ ${d[2]} km</span></li>`).join('');
+
+/* barras */
+const bar=(name,sub,segs,max,val,cls='')=>`<div class="brow ${cls}"><span class="n">${name}${sub?`<small>${sub}</small>`:''}</span><span class="t">${segs.map(x=>`<i style="width:${x[0]/max*100}%;background:${x[1]}"></i>`).join('')}</span><span class="v">${val}</span></div>`;
+const FASES=[['Autorização de pesquisa',51],['Requerimento de pesquisa',14],['Requerimento de lavra',13,'inclui este projeto'],['Concessão de lavra',11],['Disponibilidade',3],['Direito de requerer a lavra',2]];
+$('#bars-fase').innerHTML=FASES.map(f=>bar(f[0],f[2]||'',[[f[1],f[2]?'var(--mark)':'var(--ink-3)']],51,f[1]+(f[1]===1?' título':' títulos'),f[2]?'me':'')).join('');
+
+/* teores */
+const AM=[['Amostra 1997','Granha Ligas · jul 2020 · granulado',46.74,3.96,7.60,6.45,null,null],['Amostra 1995','Granha Ligas · jul 2020 · rocha',42.64,3.73,10.40,7.22,null,null],['Amostra 1','NL2311348 · mar 2023',30.18,7.89,16.33,12.62,0.093,16.86],['Amostra 56','NL2311854 · mar 2023',20.90,15.60,14.88,14.71,0.208,17.38],['Amostra 57','NL2311854 · mar 2023',38.35,4.94,13.40,10.22,0.069,16.14],['Amostra 58','NL2311854 · mar 2023',20.46,12.80,24.98,11.94,0.200,15.29]];
+const calc=a=>a[7]==null?null:a[2]/(1-a[7]/100);
+const nd=(v,d)=>v==null?'n.d.':nf(v,d);
+$('#bars-mn').innerHTML=AM.map(a=>{const c=calc(a);return bar(a[0],c==null?a[1].split(' · ').slice(0,2).join(' · '):'Geo Analabs · calcinada: '+nf(c,1)+'%',c==null?[[a[2],'var(--mark)']]:[[a[2],'var(--mark)'],[c-a[2],'var(--mark-2)']],50,nf(a[2],2)+'%')}).join('');
+const best=(i,v)=>{if(v==null)return false;const col=AM.map(a=>a[i]).filter(x=>x!=null);return v===(i===2?Math.max(...col):Math.min(...col))};
+$('#tab').innerHTML=`<thead><tr><th>Amostra</th><th>Mn</th><th>Fe</th><th>SiO₂</th><th>Al₂O₃</th><th>P</th><th>PPC</th><th>Mn/Fe</th><th>Mn calcinado</th></tr></thead><tbody>`
+ +AM.map(a=>`<tr><td>${a[0]}<small>${a[1]}</small></td><td class="${best(2,a[2])?'hi':''}">${nf(a[2],2)}</td><td class="${best(3,a[3])?'hi':''}">${nf(a[3],2)}</td><td>${nf(a[4],2)}</td><td>${nf(a[5],2)}</td><td class="${best(6,a[6])?'hi':''}">${nd(a[6],3)}</td><td>${nd(a[7],2)}</td><td>${nf(a[2]/a[3],1)}</td><td>${nd(calc(a),1)}</td></tr>`).join('')+`</tbody>`;
+
+/* mercado */
+$('#bars-prod').innerHTML=[[2023,631.5],[2024,537.5],[2025,519.1]].map(r=>bar(r[0],'',[[r[1],'var(--mark)']],631.5,nf(r[1],1)+' mil t')).join('');
+$('#bars-trade').innerHTML=[bar('Importações','',[[649.4,'var(--ink-3)']],649.4,'US$ '+nf(649.4,1)+' mi'),bar('Exportações','',[[204.2,'var(--mark)']],649.4,'US$ '+nf(204.2,1)+' mi')].join('');
+
+/* prazo da licença */
+const L0=new Date(2018,9,23),L1=new Date(2028,9,19),now=new Date();
+const p=clamp((now-L0)/(L1-L0),0,1);
+$('#lfill').style.width=(p*100)+'%';$('#lnow').style.left=`calc(${p*100}% - 1px)`;
+const meses=Math.max(0,Math.round((L1-now)/(1000*60*60*24*30.44)));
+const mesNome=now.toLocaleDateString('pt-BR',{month:'short',year:'numeric'}).replace('.','').replace(' de ',' ');
+const G0=new Date(2025,3,4),G1=new Date(2028,3,4),pos=d=>clamp((d-L0)/(L1-L0),0,1)*100;
+$('#gfill').style.left=pos(G0)+'%';$('#gfill').style.width=(pos(G1)-pos(G0))+'%';$('#gnow').style.left=`calc(${p*100}% - 1px)`;
+const mesesG=Math.max(0,Math.round((G1-now)/(1000*60*60*24*30.44)));
+$('#lnowtxt').innerHTML=p<1?`Em ${mesNome}, faltam <b>${mesesG} meses</b> para o fim da guia e <b>${meses} meses</b> para o vencimento da licença. A linha preta marca hoje.`:`<b>Prazos vencidos.</b> Confirme a renovação com a corretora.`;
+$('#bars-rec').innerHTML=[['Medido',1.559796,'var(--mark)'],['Indicado',0.5438475,'var(--mark-2)'],['Inferido',5.094606,'var(--ink-3)']].map(r=>bar(r[0],'',[[r[1],r[2]]],5.094606,nf(r[1],2)+' Mt')).join('');
+
+/* ampliar laudos */
+const lb=$('#lb');
+document.querySelectorAll('.repfig button.pic').forEach(b=>b.addEventListener('click',()=>{
+  const im=b.querySelector('img'),cap=b.closest('figure').querySelector('figcaption');
+  $('#lb-img').src=im.src;$('#lb-img').alt=im.alt;$('#lb-cap').textContent=cap?cap.textContent:im.alt;
+  try{lb.showModal()}catch(err){lb.setAttribute('open','')}
+}));
+$('#lb-close').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body></html>

@@ -41,7 +41,7 @@ UI = {
     "about_pts": [
         ("Confidencialidad", "Identificación del activo solo tras el acuerdo de confidencialidad."),
         ("Documentación", "Datos técnicos reunidos de informes, análisis de laboratorio y registros públicos."),
-        ("Alcance", "Sitio en seis idiomas para compradores de todo el mundo."),
+        ("Alcance", "Sitio en siete idiomas para compradores de todo el mundo."),
     ],
     "contact_h2": "Contacte a CSC",
     "contact_p": "Para firmar el acuerdo de confidencialidad, recibir el dossier de un activo o agendar una visita.",
@@ -72,18 +72,18 @@ UI = {
 }
 
 A = {
-    "serra-pelada": {
-        "name": "Proyecto Serra Pelada",
+    "curionopolis": {
+        "name": "Proyecto Curionópolis",
         "cat": "Oro · Paladio · Platino · Sílice",
         "loc": "Curionópolis y Marabá, Pará · Provincia Mineral de Carajás",
         "loc_short": "Pará",
         "status": "Informe final aprobado",
-        "lead": "Área en el distrito de Serra Pelada con informe final de exploración aprobado por la Agencia Nacional de Minería (ANM) para oro: 13,7 millones de toneladas de mineral primario a 2,4 g/t. Los relaves de los antiguos garimpos contienen además oro, paladio y platino, y hay cuarcita con 99% de sílice.",
+        "lead": "Área en Curionópolis, en la Provincia Mineral de Carajás, con informe final de exploración aprobado por la Agencia Nacional de Minería (ANM) para oro: 13,7 millones de toneladas de mineral primario a 2,4 g/t. Los relaves de antiguos garimpos contienen además oro, paladio y platino, y hay cuarcita con 99% de sílice.",
         "hl": [
             "Oro primario en cinco cuerpos mineralizados definidos por 85 sondajes: 33 toneladas de oro contenido.",
             "Relaves y aluviones de los antiguos garimpos: 1,25 millones de toneladas a 0,4 g/t, con 502 kg de oro, 186 kg de paladio y 112 kg de platino.",
             "17,1 millones de toneladas de cuarcita con 99,14% de sílice, materia prima para silicio metálico.",
-            "En la Provincia Mineral de Carajás, junto al histórico yacimiento de Serra Pelada.",
+            "En la Provincia Mineral de Carajás, región de minería histórica de oro.",
         ],
         "facts": ["área del expediente en la ANM", "oro en el mineral primario", "ley media del oro primario",
                   "oro primario en onzas", "cuarcita con 99,14% de SiO₂", "Au, Pd y Pt en los relaves"],
@@ -218,3 +218,36 @@ A = {
                   "perímetro", "hasta la ciudad de Três Marias", "hasta el río São Francisco"],
     },
 }
+
+# Flujo del dossier y de la negociación
+UI.update({
+    "how_p": "El dossier completo se abre con su correo. Los datos que identifican al titular quedan con CSC hasta el acuerdo de confidencialidad.",
+    "steps": [
+        ("Elija el activo", "Vea los datos principales, el mapa y el precio de cada activo."),
+        ("Abra el dossier", "Indique su correo y vea al instante el dossier completo, con fotos, mapas, análisis y estudios."),
+        ("Avance en la negociación", "Envíe un mensaje a CSC. Titular, expedientes y documentos llegan tras el acuerdo de confidencialidad."),
+        ("Visite y haga su oferta", "Visita técnica al área y oferta formal, con el apoyo de CSC."),
+    ],
+    "dossier_btn": "Ver dossier completo",
+    "dossier_lang_note": "El dossier completo está en portugués.",
+    "lead_title": "Vea el dossier completo",
+    "lead_text": "Indique su correo y el dossier se abre al instante, con fotos, mapas, análisis y estudios del activo.",
+    "email_label": "Su correo",
+    "email_invalid": "Indique un correo válido.",
+    "consent": "Acepto que CSC use mi correo para contactarme sobre este activo.",
+    "lead_submit": "Abrir dossier",
+    "close": "Cerrar",
+    "negotiate_btn": "Avanzar en la negociación",
+    "neg_h2": "Avanzar en la negociación",
+    "neg_p": "Envíe un mensaje a CSC. Respondemos por correo y, para seguir, enviamos el acuerdo de confidencialidad.",
+    "f_name": "Nombre",
+    "f_email": "Correo",
+    "f_phone": "Teléfono (opcional)",
+    "f_company": "Empresa (opcional)",
+    "f_msg": "Mensaje",
+    "f_msg_ph": "Cuéntenos su interés en el activo y el perfil del comprador.",
+    "neg_submit": "Enviar mensaje",
+    "sending": "Enviando…",
+    "neg_ok": "Mensaje enviado. CSC responderá al correo indicado.",
+    "neg_err": "No fue posible enviarlo ahora. Escriba a sandovalcarvalho10@gmail.com.",
+})

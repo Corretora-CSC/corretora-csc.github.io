@@ -1,6 +1,6 @@
 # Site da Corretora CSC
 
-Site oficial da CSC com o portfólio de jazidas minerais e imóveis rurais, em seis idiomas (pt, en, es, ar, zh, ja).
+Site oficial da CSC com o portfólio de jazidas minerais e imóveis rurais, em sete idiomas (pt, en, es, de, ar, zh, ja), com o dossiê completo de cada ativo liberado por e-mail.
 
 Endereço: https://corretora-csc.github.io (GitHub Pages, grátis, sem domínio próprio).
 
@@ -19,7 +19,7 @@ Endereço: https://corretora-csc.github.io (GitHub Pages, grátis, sem domínio 
 
 ## Atualizar o site
 
-1. Mude os dados em `src/data.py` ou os textos em `src/i18n/` (sempre nos seis idiomas).
+1. Mude os dados em `src/data.py` ou os textos em `src/i18n/` (sempre nos sete idiomas).
 2. Rode `python src/build.py` (só precisa do Python, sem bibliotecas extras).
 3. Rode `python src/tools/check_sigilo.py` e confira que não aparece nada.
 4. Faça commit de `src/` e `docs/` e dê push na `main`. O GitHub Pages publica sozinho em 1 ou 2 minutos.

@@ -4,7 +4,7 @@ Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados t
 
 ## Os ativos
 
-1. [Projeto Serra Pelada](https://corretora-csc.github.io/pt/serra-pelada/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: Sob consulta
+1. [Projeto Curionópolis](https://corretora-csc.github.io/pt/curionopolis/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: Sob consulta
 2. [Projeto Cavalcante](https://corretora-csc.github.io/pt/cavalcante/): Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros · Relatório final de pesquisa · Preço: Sob consulta
 3. [Projeto Trairão I](https://corretora-csc.github.io/pt/trairao/): Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas · Autorização de pesquisa · Preço: Sob consulta
 4. [Projeto Sofia](https://corretora-csc.github.io/pt/sofia/): Minério de ferro · Itabirito · Belo Vale, MG · Quadrilátero Ferrífero · Concessão de lavra · Preço: US$ 80 mi
@@ -16,9 +16,9 @@ Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados t
 
 ## Como funciona
 
-1. Escolha o ativo: Fale com a CSC sobre o ativo que interessa e o perfil do comprador.
-2. Assine o NDA: O acordo de confidencialidade protege titular e comprador.
-3. Receba o dossiê: Titular, processos na ANM, poligonal, laudos e documentos.
+1. Escolha o ativo: Veja os dados principais, o mapa e o preço de cada ativo.
+2. Abra o dossiê: Informe seu e-mail e veja na hora o dossiê completo, com fotos, mapas, laudos e estudos.
+3. Avance na negociação: Mande uma mensagem à CSC. Titular, processos e documentos vêm após o acordo de confidencialidade.
 4. Visite e proponha: Visita técnica à área e proposta formal, com apoio da CSC.
 
 ## Sobre a CSC

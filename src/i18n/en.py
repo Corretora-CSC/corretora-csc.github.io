@@ -41,7 +41,7 @@ UI = {
     "about_pts": [
         ("Confidentiality", "Asset identity only after a non-disclosure agreement."),
         ("Documentation", "Technical data gathered from reports, lab results and public records."),
-        ("Reach", "Website in six languages for buyers worldwide."),
+        ("Reach", "Website in seven languages for buyers worldwide."),
     ],
     "contact_h2": "Contact CSC",
     "contact_p": "To sign the non-disclosure agreement, receive an asset dossier or schedule a site visit.",
@@ -72,18 +72,18 @@ UI = {
 }
 
 A = {
-    "serra-pelada": {
-        "name": "Serra Pelada Project",
+    "curionopolis": {
+        "name": "Curionópolis Project",
         "cat": "Gold · Palladium · Platinum · Silica",
         "loc": "Curionópolis and Marabá, Pará · Carajás Mineral Province",
         "loc_short": "Pará",
         "status": "Final report approved",
-        "lead": "Area in the Serra Pelada district with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Old placer tailings also hold gold, palladium and platinum, and there is quartzite with 99% silica.",
+        "lead": "Area in Curionópolis, in the Carajás Mineral Province, with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Tailings from old placer workings also hold gold, palladium and platinum, and there is quartzite with 99% silica.",
         "hl": [
             "Primary gold in five orebodies defined by 85 drill holes: 33 tonnes of contained gold.",
             "Tailings and alluvium from the old workings: 1.25 million tonnes at 0.4 g/t, with 502 kg of gold, 186 kg of palladium and 112 kg of platinum.",
             "17.1 million tonnes of quartzite with 99.14% silica, a feedstock for silicon metal.",
-            "In the Carajás Mineral Province, next to the historic Serra Pelada deposit.",
+            "In the Carajás Mineral Province, a region of historic gold mining.",
         ],
         "facts": ["ANM process area", "gold in primary ore", "average primary gold grade",
                   "primary gold in ounces", "quartzite at 99.14% SiO₂", "Au, Pd and Pt in tailings"],
@@ -218,3 +218,36 @@ A = {
                   "perimeter", "to Três Marias town", "to the São Francisco River"],
     },
 }
+
+# Dossier and negotiation flow
+UI.update({
+    "how_p": "The full dossier opens with your email. Data that identify the owner stay with CSC until a non-disclosure agreement is signed.",
+    "steps": [
+        ("Choose the asset", "See the key data, map and price of each asset."),
+        ("Open the dossier", "Enter your email and see the full dossier right away, with photos, maps, lab reports and studies."),
+        ("Move forward", "Send CSC a message. Owner, ANM records and documents follow the non-disclosure agreement."),
+        ("Visit and make an offer", "Site visit and formal offer, with CSC's support."),
+    ],
+    "dossier_btn": "View full dossier",
+    "dossier_lang_note": "The full dossier is in Portuguese.",
+    "lead_title": "See the full dossier",
+    "lead_text": "Enter your email and the dossier opens right away, with photos, maps, lab reports and studies of the asset.",
+    "email_label": "Your email",
+    "email_invalid": "Please enter a valid email.",
+    "consent": "I agree that CSC may use my email to contact me about this asset.",
+    "lead_submit": "Open dossier",
+    "close": "Close",
+    "negotiate_btn": "Move forward",
+    "neg_h2": "Move forward with the negotiation",
+    "neg_p": "Send CSC a message. We reply by email and, to proceed, send the non-disclosure agreement.",
+    "f_name": "Name",
+    "f_email": "Email",
+    "f_phone": "Phone (optional)",
+    "f_company": "Company (optional)",
+    "f_msg": "Message",
+    "f_msg_ph": "Tell us about your interest in the asset and the buyer profile.",
+    "neg_submit": "Send message",
+    "sending": "Sending…",
+    "neg_ok": "Message sent. CSC will reply to the email you provided.",
+    "neg_err": "We could not send it right now. Please write to sandovalcarvalho10@gmail.com.",
+})

@@ -4,7 +4,7 @@ Yacimientos de oro, hierro y manganeso y una hacienda en el Cerrado de Minas Ger
 
 ## Los activos
 
-1. [Proyecto Serra Pelada](https://corretora-csc.github.io/es/serra-pelada/): Oro · Paladio · Platino · Sílice · Curionópolis y Marabá, Pará · Provincia Mineral de Carajás · Informe final aprobado · Precio: A consultar
+1. [Proyecto Curionópolis](https://corretora-csc.github.io/es/curionopolis/): Oro · Paladio · Platino · Sílice · Curionópolis y Marabá, Pará · Provincia Mineral de Carajás · Informe final aprobado · Precio: A consultar
 2. [Proyecto Cavalcante](https://corretora-csc.github.io/es/cavalcante/): Oro de alta ley · Cavalcante, Goiás · región de la Chapada dos Veadeiros · Informe final de exploración · Precio: A consultar
 3. [Proyecto Trairão I](https://corretora-csc.github.io/es/trairao/): Oro · Cobalto · Tierras raras · Amajari, Roraima · Escudo Guayanés · Autorización de exploración · Precio: A consultar
 4. [Proyecto Sofia](https://corretora-csc.github.io/es/sofia/): Mineral de hierro · Itabirita · Belo Vale, Minas Gerais · Cuadrilátero Ferrífero · Concesión de explotación · Precio: US$ 80 M
@@ -16,9 +16,9 @@ Yacimientos de oro, hierro y manganeso y una hacienda en el Cerrado de Minas Ger
 
 ## Cómo funciona
 
-1. Elija el activo: Hable con CSC sobre el activo que le interesa y el perfil del comprador.
-2. Firme el NDA: El acuerdo de confidencialidad protege al titular y al comprador.
-3. Reciba el dossier: Titular, expedientes en la ANM, poligonal, análisis y documentos.
+1. Elija el activo: Vea los datos principales, el mapa y el precio de cada activo.
+2. Abra el dossier: Indique su correo y vea al instante el dossier completo, con fotos, mapas, análisis y estudios.
+3. Avance en la negociación: Envíe un mensaje a CSC. Titular, expedientes y documentos llegan tras el acuerdo de confidencialidad.
 4. Visite y haga su oferta: Visita técnica al área y oferta formal, con el apoyo de CSC.
 
 ## Quiénes somos

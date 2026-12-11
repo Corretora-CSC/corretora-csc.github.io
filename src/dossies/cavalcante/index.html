@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projeto Cavalcante</title>
+<meta name="description" content="Projeto Cavalcante: área de 1.000 ha em Cavalcante (GO) com reservas de ouro de alto teor, cascalho medido a 11,6 g/t e veios de quartzo a 13,2 g/t, e estudo de viabilidade para usina de 25 t/dia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Young+Serif&display=swap">
+<style>
+
+/* Layout: prancha geológica, o mesmo sistema do Projeto Sofia, do Trairão I, da Fazenda Três Marias e do Curionópolis.
+   Ideia: a planta do processo desenhada como folha de levantamento, com os dois blocos de reserva, a falha e as anomalias.
+   Cor: cinza claro de quartzito com o ouro velho como acento; vermelho de óxido para a rocha, azul para o cascalho de córrego, lilás para o tório.
+   Tipo: Young Serif nos títulos, Public Sans no texto, IBM Plex Mono em rótulos e números de referência.
+   Layout: colunas assimétricas, fichas com fios finos, simulador do fluxo de caixa, contato em faixa escura no fim. */
+:root{
+  --paper:#eae8e1; --panel:#dedcd3; --raise:#f6f5f0;
+  --ink:#1c1c1a; --ink-2:#4b4b47; --ink-3:#696964; --rule:#c8c8c1; --rule-2:#d7d7d0;
+  --mark:#8a5d08; --gold:#dba521; --body:#b03a16; --water:#2f78a8; --creek:#1b8f6a; --qz:#8a5cc2; --fault:#c0262d;
+  --shadow:0 1px 2px rgba(27,28,30,.08),0 8px 24px rgba(27,28,30,.08);
+  --f-display:"Young Serif","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --f-body:"Public Sans","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --step--1:.8125rem; --step-0:1rem; --step-1:1.125rem; --step-2:1.375rem; --step-3:clamp(1.75rem,3.4vw,2.6rem); --step-4:clamp(2.75rem,7.2vw,5.75rem);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#131311; --panel:#1c1c19; --raise:#23231f;
+  --ink:#e8e8e4; --ink-2:#b0b0a8; --ink-3:#8a8a83; --rule:#33332e; --rule-2:#282824;
+  --mark:#e3b04b; --gold:#e8b93a; --body:#e2673a; --water:#62b2e0; --creek:#45c497; --qz:#b08ae0; --fault:#ef5a5f;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#131311; --panel:#1c1c19; --raise:#23231f;
+  --ink:#e8e8e4; --ink-2:#b0b0a8; --ink-3:#8a8a83; --rule:#33332e; --rule-2:#282824;
+  --mark:#e3b04b; --gold:#e8b93a; --body:#e2673a; --water:#62b2e0; --creek:#45c497; --qz:#b08ae0; --fault:#ef5a5f;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:var(--step-0);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--mark);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1220px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+.num{font-variant-numeric:tabular-nums}
+
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px}
+.brand{font-family:var(--f-display);font-size:1.05rem;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand i{width:10px;height:10px;background:var(--mark);transform:rotate(45deg);display:inline-block}
+.bar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{font-size:.8125rem;text-decoration:none;color:var(--ink-2);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.bar nav a:hover{color:var(--ink);background:var(--panel)}
+@media (max-width:900px){.bar nav{display:none}}
+
+.sec{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--rule)}
+.eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);margin:0 0 14px}
+.eyebrow::before{content:"";width:8px;height:8px;background:var(--mark);transform:rotate(45deg);flex:none}
+h1,h2,h3{text-wrap:balance;margin:0}
+h2{font-family:var(--f-display);font-weight:400;font-size:var(--step-3);line-height:1.08;letter-spacing:-.01em}
+h3{font-size:var(--step-0);font-weight:600}
+.lede{max-width:66ch;color:var(--ink-2);font-size:var(--step-1);margin:16px 0 0}
+.sec-head{margin-bottom:clamp(28px,4vw,44px)}
+.note{font-size:.8125rem;color:var(--ink-3);margin:12px 0 0;max-width:72ch}
+.sub{margin-top:clamp(40px,6vw,64px)}
+.sub>h3{font-family:var(--f-display);font-weight:400;font-size:var(--step-2);margin-bottom:6px}
+.sub>p.intro{color:var(--ink-2);margin:0 0 20px;max-width:66ch}
+
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 .9375rem/1 var(--f-body);padding:13px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--ink);cursor:pointer;transition:background .15s,color .15s;min-height:44px}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{background:var(--mark);border-color:var(--mark);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--panel)}
+.chip{font:500 .8125rem/1 var(--f-body);color:var(--ink-2);border:1px solid var(--rule);background:var(--raise);display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;min-height:36px}
+.chip i{width:12px;height:12px;border-radius:3px;flex:none;opacity:.35}
+.chip[aria-pressed="true"]{color:var(--ink);border-color:var(--ink-3)}
+.chip[aria-pressed="true"] i{opacity:1}
+
+/* hero */
+.hero{padding-block:clamp(28px,5vw,56px) clamp(48px,7vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-family:var(--f-display);font-weight:400;font-size:var(--step-4);line-height:.94;letter-spacing:-.02em;margin:6px 0 0}
+.hero h1 span{display:block;color:var(--mark)}
+.hero .lead{font-size:var(--step-1);color:var(--ink-2);max-width:48ch;margin:22px 0 0}
+.coords{font-family:var(--f-mono);font-size:.78rem;color:var(--ink-3);letter-spacing:.03em;margin:0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:28px 0 0;border-top:1px solid var(--rule)}
+.facts div{padding:14px 0 12px;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.facts div:nth-child(odd){padding-right:16px;border-right:1px solid var(--rule)}
+.facts div:nth-child(even){padding-left:16px}
+.facts dt{font-size:.8125rem;color:var(--ink-3)}
+.facts dd{margin:0;font-weight:600;font-size:clamp(1.4rem,2.4vw,1.9rem);letter-spacing:-.01em;line-height:1.15;font-variant-numeric:tabular-nums}
+.facts dd small{font-size:.55em;font-weight:500;color:var(--ink-2);margin-left:2px}
+.facts dd.word{font-size:clamp(1.05rem,1.7vw,1.3rem)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+
+.plan{position:relative;border:1px solid var(--rule);background:linear-gradient(180deg,var(--raise),var(--panel));border-radius:4px;margin:0;display:flex;flex-direction:column}
+.plan .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:14px 16px 0}
+.plan .head span{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.plan .svgbox{position:relative;height:clamp(460px,56vw,660px)}
+.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.plan .layers{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 14px}
+.plan .tick{position:absolute;width:14px;height:14px;border-color:var(--ink-3);border-style:solid;opacity:.6;pointer-events:none}
+.plan .t1{top:10px;left:10px;border-width:1px 0 0 1px}.plan .t2{top:10px;right:10px;border-width:1px 1px 0 0}
+.plan .t3{bottom:10px;left:10px;border-width:0 0 1px 1px}.plan .t4{bottom:10px;right:10px;border-width:0 1px 1px 0}
+.plan text{font-family:var(--f-body)}
+.lay{transition:opacity .25s}
+.lay.off{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion: reduce){.lay{transition:none}}
+
+/* listas, fichas */
+.loc-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,48px)}
+.dist{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.dist li{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr) 76px;align-items:center;gap:12px;padding:7px 0;border-bottom:1px solid var(--rule-2);font-size:.9375rem}
+.dist .b{height:10px;background:var(--rule-2);border-radius:0 4px 4px 0;position:relative}
+.dist .b i{position:absolute;inset:0 auto 0 0;background:var(--water);border-radius:0 4px 4px 0}
+.dist .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.coordbox{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:18px 18px 16px;display:grid;gap:14px;align-content:start}
+.coordbox dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0}
+.coordbox dt{font-size:.8125rem;color:var(--ink-3)}
+.coordbox dd{margin:0;font-family:var(--f-mono);font-size:.875rem;word-break:break-word}
+.near{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.near div{border-top:2px solid var(--mark);padding-top:8px}
+.near b{display:block;font-size:1.4rem;font-weight:600;line-height:1.2;white-space:nowrap}
+.near span{font-size:.8125rem;color:var(--ink-2)}
+.finds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px);border-top:1px solid var(--rule);margin-top:clamp(28px,4vw,40px)}
+.finds div{padding:14px 0;border-bottom:1px solid var(--rule);display:grid;gap:4px;align-content:start}
+.finds b{font-size:1.02rem}
+.finds span{color:var(--ink-2);font-size:.9375rem}
+
+/* números grandes */
+.res{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,48px);align-items:start}
+.bigfig{display:grid;gap:4px;border-top:1px solid var(--rule);padding-top:16px}
+.bigfig b{font-family:var(--f-display);font-weight:400;font-size:clamp(3rem,7vw,5rem);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.bigfig b small{font-family:var(--f-body);font-size:.3em;font-weight:600;letter-spacing:0;margin-left:6px;color:var(--ink-2)}
+.bigfig span{color:var(--ink-2)}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 0;border-top:1px solid var(--rule)}
+.minis div{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.minis div+div{padding-left:12px;border-left:1px solid var(--rule)}
+.minis dt{font-size:.78rem;color:var(--ink-3)}
+.minis dd{margin:0;font-weight:600;font-size:1.25rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.facts-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.facts-list li{padding:10px 0;border-bottom:1px solid var(--rule-2);color:var(--ink-2);font-size:.9375rem}
+.facts-list b{color:var(--ink);font-weight:600}
+
+/* barras em HTML */
+.bars{display:grid;gap:14px}
+.brow{display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr) 92px;gap:12px;align-items:center}
+.brow .n{font-size:.9375rem}
+.brow .n small{display:block;font-size:.78rem;color:var(--ink-3)}
+.brow .t{height:26px;background:var(--rule-2);border-radius:0 4px 4px 0;display:flex;overflow:hidden}
+.brow .t i{height:100%;display:block}
+.brow .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.legend-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.8125rem;color:var(--ink-2);margin:0 0 12px}
+.legend-row span{display:inline-flex;align-items:center;gap:6px}
+.legend-row i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.panelbox{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:clamp(16px,2.4vw,24px)}
+.panelbox h3{margin-bottom:14px}
+
+.prods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,28px)}
+.prod{border-top:2px solid var(--ink);padding-top:14px;display:grid;gap:6px;align-content:start;min-width:0}
+.prod .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.prod b{font-family:var(--f-display);font-weight:400;font-size:clamp(1.9rem,3.6vw,2.6rem);line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.prod b small{font-family:var(--f-body);font-size:.36em;font-weight:600;color:var(--ink-2);margin-left:4px}
+.prod p{margin:0;color:var(--ink-2);font-size:.9375rem}
+
+.strat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px)}
+.strat article{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:6px;align-content:start}
+.strat p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.strat .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.strat .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+
+.geoq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.geoq figure{margin:0;display:grid;gap:6px;min-width:0}
+.geoq img{width:100%;aspect-ratio:7/10;object-fit:cover;object-position:top left;border:1px solid var(--rule);border-radius:4px;display:block;background:var(--raise)}
+.geoq figcaption{font-size:.8125rem;color:var(--ink-2)}
+.geoq figcaption b{color:var(--ink)}
+
+.photo-row{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-top:clamp(24px,3vw,32px)}
+.photo-row figure{margin:0;display:grid;gap:6px;min-width:0}
+.photo-row img{width:100%;height:clamp(160px,22vw,260px);object-fit:cover;border-radius:4px;border:1px solid var(--rule);display:block}
+.photo-row figcaption{font-size:.8125rem;color:var(--ink-2)}
+
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.gallery figure{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.gallery button{all:unset;cursor:zoom-in;display:block;aspect-ratio:1/1;overflow:hidden;border-radius:4px;border:1px solid var(--rule);background:var(--panel)}
+.gallery button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.gallery button:hover img{transform:scale(1.04)}
+.gallery figcaption{display:grid;gap:2px;font-size:.8125rem;color:var(--ink-2)}
+.gallery figcaption b{color:var(--ink);font-weight:600;font-size:.875rem;line-height:1.3}
+.gallery .wide{grid-column:span 2;grid-row:span 2}
+.gallery .wide button{aspect-ratio:auto;height:100%;min-height:260px}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(94vw,1100px);max-height:92vh;color:#e8e8e4}
+dialog.lb::backdrop{background:rgba(10,10,9,.84)}
+dialog.lb img{display:block;max-width:100%;max-height:80vh;margin:auto;border-radius:4px}
+dialog.lb p{margin:10px 0 0;font-size:.9375rem;text-align:center}
+dialog.lb button{position:absolute;top:8px;right:8px;font:600 .875rem/1 var(--f-body);background:rgba(20,20,18,.7);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:12px 14px;cursor:pointer}
+
+/* negócio */
+.deal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.mandate{border:1px solid var(--ink);border-radius:4px;padding:clamp(18px,3vw,28px);display:grid;gap:12px;background:var(--raise)}
+.mandate .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.mandate b.big{font-family:var(--f-display);font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;letter-spacing:-.02em}
+.mandate p{margin:0;color:var(--ink-2)}
+.mandate ul{margin:4px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.mandate li{padding:9px 0;border-bottom:1px solid var(--rule-2);font-size:.9375rem;display:flex;gap:10px;align-items:baseline}
+.mandate li:last-child{border-bottom:0}
+.mandate li::before{content:"";width:7px;height:7px;background:var(--mark);transform:rotate(45deg);flex:none;position:relative;top:-1px}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule);display:grid}
+.timeline li{position:relative;padding:0 0 18px 22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 14px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;background:var(--raise);border:2px solid var(--ink-3);transform:rotate(45deg)}
+.timeline li.now::before{background:var(--mark);border-color:var(--mark)}
+.timeline time{font-family:var(--f-mono);font-size:.8125rem;color:var(--ink-3);padding-top:2px}
+.timeline span{color:var(--ink-2);font-size:.9375rem}
+.timeline b{color:var(--ink);font-weight:600}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px);margin-top:clamp(28px,4vw,40px)}
+.terms article{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:6px;align-content:start}
+.terms p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.terms .n{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;color:var(--ink-3)}
+.callout-note{margin-top:clamp(24px,3vw,32px);border-left:3px solid var(--mark);padding:10px 0 10px 16px;color:var(--ink-2);font-size:.9375rem;max-width:80ch}
+
+/* ficha */
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
+.spec dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);border-top:1px solid var(--rule)}
+.spec dt,.spec dd{padding:11px 0;border-bottom:1px solid var(--rule);margin:0;font-size:.9375rem}
+.spec dt{color:var(--ink-3);padding-right:12px}
+.spec dd{font-weight:500;font-variant-numeric:tabular-nums}
+.sources{margin-top:clamp(28px,4vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;font-size:.875rem;color:var(--ink-2)}
+.sources h3{font-size:.75rem;font-family:var(--f-mono);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:8px}
+.sources ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.sources p{margin:0 0 8px}
+
+.close{background:var(--ink);color:var(--paper);padding-block:clamp(48px,7vw,80px)}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.close h2{color:var(--paper)}
+.close p{color:color-mix(in srgb,var(--paper) 72%,var(--ink));max-width:56ch;margin:12px 0 0}
+.close .contact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:18px 0 0;font-size:.9375rem}
+.close .contact dt{color:color-mix(in srgb,var(--paper) 60%,var(--ink))}
+.close .contact dd{margin:0;font-family:var(--f-mono);word-break:break-word}
+.close .btn.primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.close .btn.primary:hover{background:var(--mark);border-color:var(--mark);color:#fff}
+.close .btn.ghost{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 50%,var(--ink))}
+.close .btn.ghost:hover{background:color-mix(in srgb,var(--paper) 10%,var(--ink))}
+footer{padding-block:24px;font-size:.8125rem;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.tip{position:fixed;z-index:50;pointer-events:none;background:var(--raise);color:var(--ink);border:1px solid var(--rule);border-radius:6px;box-shadow:var(--shadow);padding:8px 10px;font-size:.8125rem;line-height:1.35;min-width:120px;max-width:280px;transform:translate(-50%,calc(-100% - 12px))}
+.tip strong{display:block;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.tip span{color:var(--ink-2);display:block}
+
+@media (max-width:980px){
+  .hero .wrap,.loc-grid,.res,.deal{grid-template-columns:minmax(0,1fr)}
+  .prods,.geoq{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:680px){
+  .strat,.spec,.sources,.terms,.finds{grid-template-columns:minmax(0,1fr)}
+  .close .wrap{grid-template-columns:minmax(0,1fr)}
+  .dist li{grid-template-columns:minmax(0,1fr) 70px;grid-template-areas:"n v" "b b";gap:6px 12px}
+  .dist .n{grid-area:n}.dist .v{grid-area:v}.dist .b{grid-area:b}
+  .brow{grid-template-columns:minmax(0,1fr) 84px;grid-template-areas:"n v" "t t";gap:6px 12px}
+  .brow .n{grid-area:n}.brow .v{grid-area:v}.brow .t{grid-area:t}
+  .facts dd{font-size:1.35rem}
+  .minis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .minis div:nth-child(3){grid-column:1/-1;border-left:0;padding-left:0}
+  .timeline li{grid-template-columns:minmax(0,1fr)}
+  .photo-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .photo-row figure:first-child{grid-column:1/-1}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery .wide{grid-column:span 2;grid-row:auto}
+  .plan .svgbox{height:min(118vw,560px)}
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary:hover{color:#1c1c1a}}
+:root[data-theme="dark"] .btn.primary:hover{color:#1c1c1a}
+
+/* Projeto Cavalcante: acréscimos ao sistema da prancha */
+.plan .svgbox{height:auto;aspect-ratio:4300/3560}
+.bigfig b.au{color:var(--mark)}
+
+.scroll{overflow-x:auto}
+table.rt{width:100%;border-collapse:collapse;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.rt th,.rt td{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+.rt th:nth-child(-n+2),.rt td:nth-child(-n+2){text-align:left}
+.rt thead th{font-size:.78rem;color:var(--ink-3);font-weight:500;border-bottom-color:var(--ink-3)}
+.rt tfoot td{font-weight:600;border-bottom:0}
+.rt .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px;vertical-align:0}
+
+.repfig{margin:0;display:grid;gap:8px;min-width:0;align-content:start}
+.repfig .pic{background:#fff;border:1px solid var(--rule);border-radius:4px;padding:10px;display:flex;align-items:center;justify-content:center}
+.repfig img{max-width:100%;height:auto;display:block}
+.repfig figcaption{font-size:.8125rem;color:var(--ink-2)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(24px,3vw,32px)}
+.pair .pic{height:clamp(240px,30vw,380px)}
+.pair img{max-height:100%;width:auto;object-fit:contain}
+
+.gantt{display:grid;gap:4px}
+.grow{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr);gap:12px;align-items:center;font-size:.875rem;color:var(--ink-2)}
+.gtrack{position:relative;height:20px;background:repeating-linear-gradient(to right,var(--rule) 0 1px,transparent 1px calc(100% / 7))}
+.gtrack i{position:absolute;top:4px;bottom:4px;background:var(--ink-3);border-radius:2px}
+.gtrack i.op{background:var(--mark);border-radius:2px 10px 10px 2px}
+.ghead .gtrack{height:auto;background:none;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));font-family:var(--f-mono);font-size:.72rem;color:var(--ink-3)}
+.ghead .gtrack span{padding-left:4px}
+.grow.sec-row{color:var(--ink);font-weight:600;margin-top:6px}
+
+.sim{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,48px);align-items:start}
+.ctrl{display:grid;gap:14px}
+.ctrl label{display:grid;gap:2px;font-size:.9375rem}
+.ctrl .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.ctrl output{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:1.05rem}
+.ctrl input[type=range]{width:100%;accent-color:var(--mark);height:44px;margin:0;cursor:pointer}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--rule);margin:0}
+.kpis div{padding:14px 0 12px;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.kpis div:nth-child(odd){padding-right:16px;border-right:1px solid var(--rule)}
+.kpis div:nth-child(even){padding-left:16px}
+.kpis dt{font-size:.8125rem;color:var(--ink-3)}
+.kpis dd{margin:0;font-weight:600;font-size:clamp(1.3rem,2.2vw,1.7rem);line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpis dd.hl{color:var(--mark)}
+.cf{position:relative;height:250px;margin-top:6px}
+.cf svg{position:absolute;inset:0;width:100%;height:100%}
+.cf text{font-family:var(--f-body)}
+
+.res>.repfig img{max-height:560px;width:auto}
+@media (min-width:681px){#bars-capex .brow{grid-template-columns:minmax(150px,260px) minmax(0,1fr) 92px}}
+@media (max-width:980px){.sim{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:680px){
+  .pair{grid-template-columns:minmax(0,1fr)}
+  .grow{grid-template-columns:minmax(0,104px) minmax(0,1fr);font-size:.8125rem;gap:8px}
+  .kpis dd{font-size:1.25rem}
+}
+.repfig button.pic{appearance:none;font:inherit;color:inherit;cursor:zoom-in;width:100%}
+.repfig button.pic:hover{border-color:var(--ink-3)}
+dialog.lb img{background:#fff}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><i aria-hidden="true"></i>Projeto Cavalcante</a>
+    <nav aria-label="Seções">
+      <a href="#localizacao">Localização</a>
+      <a href="#reservas">Reservas</a>
+      <a href="#bloco-b">Bloco B</a>
+      <a href="#bloco-a">Bloco A</a>
+      <a href="#potencial">Potencial</a>
+      <a href="#estudo">Estudo econômico</a>
+      <a href="#negocio">Negócio</a>
+      <a href="#ficha">Ficha técnica</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="coords">Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros</p>
+      <h1>Projeto <span>Cavalcante</span></h1>
+      <p class="lead">Área de 1.000 hectares no norte de Cavalcante, com ouro de alto teor a poucos metros da superfície. As reservas do relatório final de pesquisa, readequadas em 2023 a pedido da ANM, somam 1,2 tonelada de ouro: cascalho com 11,6 g/t já medido e veios de quartzo com 13,2 g/t na rocha.</p>
+      <dl class="facts">
+        <div><dt>área do processo na ANM</dt><dd>1.000 <small>ha</small></dd></div>
+        <div><dt>ouro nas reservas medida, indicada e inferida</dt><dd>1,2 <small>t Au</small></dd></div>
+        <div><dt>teor da reserva medida, no Bloco B</dt><dd>11,6 <small>g/t</small></dd></div>
+        <div><dt>teor da reserva indicada, no Bloco A</dt><dd>13,2 <small>g/t</small></dd></div>
+        <div><dt>investimento estimado em mina e usina</dt><dd>R$ 7,4 <small>mi</small></dd></div>
+        <div><dt>fase do processo na ANM</dt><dd class="word">Relatório final de pesquisa</dd></div>
+      </dl>
+      <div class="ctas">
+        <a class="btn primary" href="#estudo">Ver o estudo econômico</a>
+        <a class="btn ghost" href="#contato">Falar com a corretora</a>
+      </div>
+    </div>
+    <figure class="plan" id="plan" aria-label="Planta da área com os blocos de reserva, as anomalias geofísicas, a falha e a trincheira">
+      <div class="head"><span>Planta da área · redesenhada do relatório</span><span id="plan-hint">Passe o cursor nos blocos</span></div>
+      <div class="svgbox">
+        <svg id="plan-svg" viewBox="-150 -170 4300 3560" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Polígono em L de 1.000 hectares, 4 km por 3 km. No centro, o Bloco A, alongado, e logo ao norte o Bloco B, junto ao canto interno do L. Uma falha corta o Bloco A com três anomalias geofísicas rasas. Uma faixa de anomalia de tório atravessa a área de sudoeste para nordeste."></svg>
+        <span class="tick t1"></span><span class="tick t2"></span><span class="tick t3"></span><span class="tick t4"></span>
+      </div>
+      <div class="layers" role="group" aria-label="Camadas da planta">
+        <button type="button" class="chip" data-l="blocos" aria-pressed="true"><i style="background:var(--body)"></i>Blocos de reserva</button>
+        <button type="button" class="chip" data-l="anom" aria-pressed="true"><i style="background:var(--gold)"></i>Anomalias a 2 m</button>
+        <button type="button" class="chip" data-l="torio" aria-pressed="true"><i style="background:var(--qz)"></i>Anomalia de tório</button>
+        <button type="button" class="chip" data-l="falha" aria-pressed="true"><i style="background:var(--fault)"></i>Falha e trincheira</button>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="localizacao">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Localização</p>
+      <h2>No norte de Cavalcante, terra do ouro desde o século XVIII</h2>
+      <p class="lede">A área fica no norte do município de Cavalcante, perto da divisa com o Tocantins, na microrregião da Chapada dos Veadeiros. A cidade nasceu de uma corrida do ouro iniciada em 1736 e é uma das mais antigas de Goiás.</p>
+    </div>
+    <div class="loc-grid">
+      <div>
+        <h3 style="margin-bottom:12px">Distância em linha reta até a sede de cada município</h3>
+        <ul class="dist" id="dist"></ul>
+        <p class="note">Distâncias do centro da área até a sede municipal, arredondadas a 5 km. Por estrada são maiores.</p>
+      </div>
+      <div class="coordbox">
+        <h3>Onde fica</h3>
+        <dl>
+          <dt>Município</dt><dd>Cavalcante, GO</dd>
+          <dt>Região</dt><dd>Nordeste goiano, microrregião da Chapada dos Veadeiros</dd>
+          <dt>Forma</dt><dd>L de 4 km leste-oeste por 3 km norte-sul</dd>
+          <dt>Acesso</dt><dd>Estrada de acesso prevista no cronograma de implantação</dd>
+          <dt>Coordenadas</dt><dd>enviadas após acordo de confidencialidade</dd>
+        </dl>
+        <div class="near">
+          <div><b>≈ 55 km</b><span>da sede de Cavalcante, em linha reta</span></div>
+          <div><b>≈ 280 km</b><span>de Brasília, em linha reta</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reservas">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Reservas</p>
+      <h2>1,2 tonelada de ouro em dois blocos</h2>
+      <p class="lede">O relatório final de pesquisa divide as reservas em medida, indicada e inferida. A medida está no Bloco B, um depósito raso de cascalho. A indicada está no Bloco A, em veios de quartzo na rocha até 14 m de profundidade.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b class="au">1,2<small>t Au</small></b><span>ouro contido nas três categorias, cerca de 38,6 mil onças</span></div>
+        <dl class="minis">
+          <div><dt>minério</dt><dd>117,7 mil t</dd></div>
+          <div><dt>teor médio</dt><dd>10,2 g/t</dd></div>
+          <div><dt>medida + indicada</dt><dd>84%</dd></div>
+        </dl>
+        <ul class="facts-list" style="margin-top:20px">
+          <li><b>Medida e indicada: 1.011 kg de ouro</b> em 80,5 mil t, com teor médio de 12,5 g/t.</li>
+          <li><b>Readequação de 2023:</b> uma vistoria de campo em 2021 mostrou que os blocos C e D do relatório original ficaram fora da poligonal reduzida. A ANM pediu a revisão, e as reservas passaram a contar só os blocos A e B.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Ouro contido por categoria, em quilos</h3>
+        <div class="legend-row"><span><i style="background:var(--water)"></i>Bloco B, cascalho</span><span><i style="background:var(--body)"></i>Bloco A, rocha</span></div>
+        <div class="bars" id="bars-res"></div>
+        <div class="scroll" style="margin-top:22px">
+          <table class="rt">
+            <thead><tr><th>Bloco</th><th>Categoria</th><th>Minério (t)</th><th>Teor (g/t)</th><th>Ouro (kg)</th></tr></thead>
+            <tbody>
+              <tr><td><i class="sw" style="background:var(--water)"></i>B</td><td>Medida</td><td>32.551</td><td>11,58</td><td>376,8</td></tr>
+              <tr><td><i class="sw" style="background:var(--body)"></i>A</td><td>Indicada</td><td>47.996</td><td>13,2</td><td>634</td></tr>
+              <tr><td><i class="sw" style="background:var(--body)"></i>A</td><td>Inferida</td><td>11.128</td><td>13,2</td><td>147</td></tr>
+              <tr><td><i class="sw" style="background:var(--water)"></i>B</td><td>Inferida</td><td>26.046</td><td>1,7</td><td>44</td></tr>
+            </tbody>
+            <tfoot><tr><td>Total</td><td></td><td>117.721</td><td>10,2</td><td>1.201,8</td></tr></tfoot>
+          </table>
+        </div>
+        <p class="note">Quadro de reservas da resposta à ANM de agosto de 2023. O teor total é a média ponderada pela tonelagem.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="bloco-b">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Bloco B · reserva medida</p>
+      <h2>Cascalho com 11,6 g/t, já medido</h2>
+      <p class="lede">No Bloco B o ouro está numa camada rasa de cascalho de encosta e de córrego, na junção de duas drenagens. A reserva foi medida com furos de trado em malha regular e cubada pelas curvas de espessura da camada, que vai de 0,1 a 1,2 m.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b class="au">377<small>kg Au</small></b><span>na reserva medida, cerca de 12,1 mil onças</span></div>
+        <dl class="minis">
+          <div><dt>minério</dt><dd>32.551 t</dd></div>
+          <div><dt>teor médio</dt><dd>11,58 g/t</dd></div>
+          <div><dt>zona central</dt><dd>26,6 g/t</dd></div>
+        </dl>
+        <ul class="facts-list" style="margin-top:20px">
+          <li><b>Zona central:</b> 8.017 t a 26,6 g/t, com 213 kg de ouro.</li>
+          <li><b>Zona periférica:</b> 24.534 t a 6,67 g/t, com 164 kg de ouro.</li>
+          <li><b>Zona de baixo teor:</b> 26.046 t a 1,7 g/t, com 44 kg de ouro, classificada como inferida.</li>
+          <li><b>Cubagem:</b> 18.080 m³ de cascalho mineralizado, com densidade de 1,8 t/m³.</li>
+        </ul>
+      </div>
+      <figure class="repfig">
+        <button type="button" class="pic" aria-label="Ampliar figura"><img src="img/bloco-b-zonas.jpg" alt="Mapa do Bloco B com os teores de ouro em cada ponto da malha e as zonas central, periférica e de baixo teor" loading="lazy" width="828" height="953"></button>
+        <figcaption>Teores de ouro em g/t na malha do Bloco B. Rosa: zona central. Marrom: zona periférica. Amarelo: baixo teor. Linhas azuis: drenagens. Escala de 100 m no canto.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="bloco-a">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Bloco A · reserva indicada</p>
+      <h2>Veios de quartzo com 13,2 g/t ao longo de uma falha</h2>
+      <p class="lede">No Bloco A o ouro está em veios de quartzo com hematita dentro de quartzito, guiados por uma falha. A pesquisa combinou geoquímica de solo, amostras de rocha, uma trincheira e geofísica elétrica até 20 m de profundidade. A reserva indicada considera só a parte rasa, até 14 m.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b class="au">634<small>kg Au</small></b><span>na reserva indicada, cerca de 20,4 mil onças</span></div>
+        <dl class="minis">
+          <div><dt>minério</dt><dd>47.996 t</dd></div>
+          <div><dt>teor médio</dt><dd>13,2 g/t</dd></div>
+          <div><dt>profundidade</dt><dd>até 14 m</dd></div>
+        </dl>
+      </div>
+      <ul class="facts-list">
+        <li><b>Reserva inferida:</b> zona oblíqua com 11.128 t a 13,2 g/t, mais 147 kg de ouro.</li>
+        <li><b>Trincheira:</b> aberta no ponto de maior teor em rocha. Os veios de quartzo ricos aparecem com curvas de 121,6 e 43,4 ppm de ouro.</li>
+        <li><b>Geofísica elétrica:</b> zona interna com mais de 13,2 ppm, zona intermediária de 3,5 a 13,2 ppm e zona externa abaixo de 3,5 ppm, seguidas até 20 m.</li>
+        <li><b>Geofísica rasa:</b> três anomalias a 2 m de profundidade, alinhadas com a falha.</li>
+      </ul>
+    </div>
+    <div class="pair">
+      <figure class="repfig"><button type="button" class="pic" aria-label="Ampliar figura"><img src="img/bloco-a-trincheira.jpg" alt="Planta da trincheira sobre a anomalia e corte com veios de quartzo e curvas de teor" loading="lazy" width="859" height="1037"></button><figcaption>Trincheira: localização sobre a anomalia (escala de 250 m) e corte com os veios de quartzo e as curvas de teor em ppm (escala de 4 m).</figcaption></figure>
+      <figure class="repfig"><button type="button" class="pic" aria-label="Ampliar figura"><img src="img/bloco-a-3d.jpg" alt="Bloco diagrama com quatro níveis de profundidade, de 0 a 20 m, mostrando as zonas mineralizadas" loading="lazy" width="769" height="665"></button><figcaption>O corpo mineralizado em quatro profundidades: 0 a 2 m, 8 m, 14 m e 20 m. Em laranja, as zonas de teor mais alto.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="potencial">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Potencial</p>
+      <h2>Uma anomalia que atravessa a área</h2>
+      <p class="lede">Em março de 2023 os dados públicos de geofísica aérea foram reprocessados. Magnetometria, tório e urânio marcam uma anomalia de direção nordeste que cruza o centro da área, engloba os dois blocos e coincide com a anomalia de ouro em rocha. O estudo lê isso como sinal de que a mineralização continua em profundidade.</p>
+    </div>
+    <div class="res">
+      <figure class="repfig">
+        <button type="button" class="pic" aria-label="Ampliar figura"><img src="img/geofisica-anomalias.jpg" alt="Quatro mapas lado a lado: anomalia geoquímica de ouro, magnetometria, tório e urânio, com setas ligando a mesma posição" loading="lazy" width="866" height="645"></button>
+        <figcaption>A anomalia de ouro em rocha (acima, à esquerda) cai sobre anomalias de magnetometria, tório e urânio. As linhas pretas são as falhas.</figcaption>
+      </figure>
+      <div class="finds" style="margin-top:0">
+        <div><b>Controle estrutural</b><span>Os veios ricos seguem a falha mapeada na trincheira. O reprocessamento de 2023 confirmou esse controle e ampliou a área anômala.</span></div>
+        <div><b>Abaixo de 14 m</b><span>A reserva indicada para em 14 m, mas a geofísica elétrica segue com zonas anômalas até 20 m.</span></div>
+        <div><b>Tório e urânio</b><span>A anomalia de tório se alinha às zonas de falha descritas no relatório final de pesquisa.</span></div>
+        <div><b>Fora dos blocos</b><span>Os blocos A e B ocupam a faixa central. O resto dos 1.000 ha não tem reserva calculada.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="estudo">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Estudo econômico</p>
+      <h2>Usina de 25 t/dia, operando em seis meses</h2>
+      <p class="lede">O estudo de viabilidade entregue à ANM em 2023 dimensiona uma operação pequena sobre a reserva medida do Bloco B: lavra a céu aberto, usina de concentração de 25 t/dia e recuperação de 80%. A reserva indicada do Bloco A fica fora da conta e serve para ampliar a operação.</p>
+    </div>
+    <div class="prods">
+      <article class="prod"><span class="k">Investimento</span><b>7,37<small>R$ mi</small></b><p>Mina, usina, infraestrutura, engenharia, meio ambiente e 10% de contingência.</p></article>
+      <article class="prod"><span class="k">Produção</span><b>72<small>kg/ano</small></b><p>650 t de minério por mês a 11,58 g/t, com 80% de recuperação.</p></article>
+      <article class="prod"><span class="k">Vida útil</span><b>45<small>meses</small></b><p>Só com 90% da reserva medida, 29.296 t. O Bloco A estende a vida.</p></article>
+      <article class="prod"><span class="k">Custo operacional</span><b>204<small>R$/t</small></b><p>R$ 1,6 milhão por ano, com base em usinas de pequena escala.</p></article>
+    </div>
+
+    <div class="sub">
+      <h3>Fluxo de caixa: simule o preço do ouro</h3>
+      <p class="intro">O estudo usou o ouro a R$ 308,39/g, cotação de agosto de 2023, e chegou a VPL de R$ 26,4 milhões a 12% ao ano, com retorno do investimento em cerca de um ano. Em 22/11/2026 o grama estava em R$ 715,66. Mova o preço e a recuperação; os demais números são os do estudo.</p>
+      <div class="sim">
+        <div class="ctrl">
+          <label for="in-p"><span class="row"><span>Preço do ouro</span><output id="out-p" for="in-p"></output></span><input type="range" id="in-p" min="100" max="1000" step="1" value="716"></label>
+          <div class="presets"><button type="button" class="chip" data-p="308.39" aria-pressed="false">Estudo · R$ 308,39</button><button type="button" class="chip" data-p="715.66" aria-pressed="true">22/11/2026 · R$ 715,66</button></div>
+          <label for="in-r"><span class="row"><span>Recuperação da usina</span><output id="out-r" for="in-r"></output></span><input type="range" id="in-r" min="60" max="95" step="1" value="80"></label>
+          <dl class="kpis">
+            <div><dt>VPL a 12% ao ano</dt><dd class="hl" id="k-npv"></dd></div>
+            <div><dt>receita por ano cheio</dt><dd id="k-rev"></dd></div>
+            <div><dt>ouro vendido por ano</dt><dd id="k-au"></dd></div>
+            <div><dt>retorno do investimento, desde o início das obras</dt><dd id="k-pb"></dd></div>
+          </dl>
+        </div>
+        <div class="panelbox">
+          <h3>Fluxo de caixa por ano, em R$ milhões</h3>
+          <div class="cf"><svg id="cf-svg" role="img" aria-label="Fluxo de caixa dos cinco anos do estudo"></svg></div>
+          <p class="note">Ano 1: investimento, seis meses de obras e seis de operação. Anos 2 a 4: operação plena. Ano 5: último mês de lavra, fechamento de mina e venda dos equipamentos. Impostos e taxas de 35% sobre a receita, custos de 2023 sem reajuste.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Para onde vai o investimento</h3>
+      <p class="intro">R$ 7.371.949 no total, com contingência de 10%.</p>
+      <div class="bars" id="bars-capex"></div>
+    </div>
+
+    <div class="sub">
+      <h3>Cronograma de implantação</h3>
+      <p class="intro">Seis meses de obras. A usina e a mina começam a operar juntas no sétimo mês.</p>
+      <div class="gantt" id="gantt"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="negocio">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Negócio</p>
+      <h2>Apresentação pela CSC</h2>
+      <p class="lede">A CSC apresenta o Projeto Cavalcante. A identificação do processo, a poligonal oficial e as condições comerciais são enviadas diretamente aos interessados, depois do acordo de confidencialidade.</p>
+    </div>
+    <div class="deal">
+      <div class="mandate">
+        <span class="k">Corretora</span>
+        <b class="big">CSC</b>
+        <p>Condições comerciais tratadas em reunião com a corretora.</p>
+        <span class="k" style="margin-top:6px">O dossiê inclui</span>
+        <ul>
+          <li>Número do processo, poligonal oficial e arquivo para Google Earth</li>
+          <li>Resposta à ANM de 2023, com o quadro de reservas readequado</li>
+          <li>Estudo de viabilidade com investimento, cronograma e fluxo de caixa</li>
+          <li>Mapas de solo, rocha, trincheira e geofísica</li>
+          <li>Reprocessamento da geofísica aérea de 2023</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-bottom:14px">Histórico do processo</h3>
+        <ol class="timeline">
+          <li><time>1997</time><span><b>Requerimento de pesquisa</b> para ouro na ANM, então DNPM.</span></li>
+          <li><time>1998</time><span><b>Alvará de pesquisa.</b> Começam as amostragens de solo e rocha.</span></li>
+          <li><time>Pesquisa</time><span><b>Relatório final de pesquisa</b> com quatro blocos de reserva, de A a D.</span></li>
+          <li><time>2021</time><span><b>Vistoria de campo.</b> Os blocos C e D ficam fora da poligonal reduzida.</span></li>
+          <li><time>2022</time><span><b>ANM pede a readequação</b> das reservas e o estudo de viabilidade só com os blocos A e B.</span></li>
+          <li><time>mar 2023</time><span><b>Reprocessamento da geofísica aérea</b> confirma o controle estrutural.</span></li>
+          <li class="now"><time>ago 2023</time><span><b>Resposta à ANM</b> com as reservas readequadas e o estudo de viabilidade.</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="terms">
+      <article><span class="n">01</span><h3>Acordo de confidencialidade</h3><p>Primeiro passo para receber a identificação do processo, a localização exata e o dossiê.</p></article>
+      <article><span class="n">02</span><h3>Reunião com a corretora</h3><p>Condições comerciais e esclarecimento de dúvidas sobre a documentação.</p></article>
+      <article><span class="n">03</span><h3>Visita técnica</h3><p>Recomendada na estação seca, de maio a setembro.</p></article>
+      <article><span class="n">04</span><h3>Próximos passos na ANM</h3><p>Acompanhar a análise da resposta de 2023 e, com o relatório aprovado, requerer a concessão de lavra com o plano de aproveitamento econômico e obter a licença ambiental.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ficha">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Ficha técnica</p>
+      <h2>Dados do projeto</h2>
+    </div>
+    <div class="spec">
+      <dl>
+        <dt>Denominação</dt><dd>Projeto Cavalcante</dd>
+        <dt>Substância</dt><dd>Ouro</dd>
+        <dt>Fase na ANM</dt><dd>Relatório final de pesquisa, exigência respondida em 2023</dd>
+        <dt>Município</dt><dd>Cavalcante, GO</dd>
+        <dt>Região</dt><dd>Nordeste goiano, Chapada dos Veadeiros</dd>
+        <dt>Área</dt><dd>1.000 ha, poligonal reduzida</dd>
+        <dt>Forma</dt><dd>L, 4 km por 3 km</dd>
+        <dt>Distâncias</dt><dd>≈ 55 km de Cavalcante e 280 km de Brasília, em linha reta</dd>
+        <dt>Licenciamento</dt><dd>Licença ambiental de lavra a obter</dd>
+        <dt>Corretora</dt><dd>CSC</dd>
+      </dl>
+      <dl>
+        <dt>Reserva medida</dt><dd>32.551 t a 11,58 g/t · 376,8 kg</dd>
+        <dt>Reserva indicada</dt><dd>47.996 t a 13,2 g/t · 634 kg</dd>
+        <dt>Reserva inferida</dt><dd>37.174 t a 5,1 g/t · 191 kg</dd>
+        <dt>Ouro total</dt><dd>1,2 t, cerca de 38,6 mil onças</dd>
+        <dt>Tipos de minério</dt><dd>Cascalho coluvionar e aluvionar (B); veios de quartzo em quartzito (A)</dd>
+        <dt>Pesquisa</dt><dd>Trado, solo, rocha, trincheira, geofísica elétrica e aérea</dd>
+        <dt>Usina do estudo</dt><dd>25 t/dia, recuperação de 80%</dd>
+        <dt>Investimento</dt><dd>R$ 7,37 milhões</dd>
+        <dt>Implantação</dt><dd>6 meses</dd>
+        <dt>VPL do estudo</dt><dd>R$ 26,4 milhões a 12%, ouro a R$ 308/g</dd>
+      </dl>
+    </div>
+    <div class="sources">
+      <div>
+        <h3>Fontes</h3>
+        <ul>
+          <li>Reservas, figuras e estudo de viabilidade: resposta à exigência da ANM, assinada por engenheiro de minas em agosto de 2023, que transcreve o relatório final de pesquisa.</li>
+          <li>Poligonal: coordenadas da poligonal reduzida informadas pela ANM.</li>
+          <li>Geofísica: reprocessamento de dados aéreos públicos, março de 2023.</li>
+          <li>Preço do ouro de 22/11/2026: dolarhoje.com, com dados do Banco Central.</li>
+          <li>História de Cavalcante: estudo turístico do município, Governo de Goiás.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sobre os números</h3>
+        <p>As reservas são as do relatório final de pesquisa, nas categorias medida, indicada e inferida. Não há relatório no padrão JORC ou NI 43-101. Na zona central do Bloco B o texto do estudo traz 23,62 g/t, mas a legenda do mapa e a conta (213,2 kg em 8.017 t) dão 26,6 g/t, valor usado aqui. Onças calculadas com 31,1035 g.</p>
+        <p>O simulador refaz o fluxo de caixa do estudo com desconto anual a 12%. No preço do estudo ele dá VPL de R$ 28,4 milhões; o estudo informa R$ 26,4 milhões porque descontou o terceiro ano por três períodos. Na planta, blocos, anomalias e falha foram redesenhados das figuras do relatório, com erro de posição de algumas dezenas de metros.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Fale com a corretora</h2>
+      <p>Para assinar o acordo de confidencialidade, receber o dossiê ou agendar uma reunião.</p>
+      <dl class="contact">
+        <dt>Corretor</dt><dd>Sandoval Carvalho, corretor de substâncias minerais</dd>
+        <dt>Telefone</dt><dd id="ct-phone">(31) 99236-5122</dd>
+        <dt>E-mail</dt><dd id="ct-mail">sandovalcarvalho10@gmail.com</dd>
+        <dt>Empresa</dt><dd>CSC · CNPJ 32.750.851/0001-48 · Congonhas, MG</dd>
+      </dl>
+    </div>
+    <div class="ctas" style="margin-top:0">
+      <button class="btn primary" type="button" id="copy-phone">Copiar telefone</button>
+      <button class="btn ghost" type="button" id="copy-mail">Copiar e-mail</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Projeto Cavalcante · Cavalcante, GO</span><span>Material de apresentação. Dados técnicos do relatório final de pesquisa e da resposta à ANM de 2023.</span></div></footer>
+
+<div class="tip" id="tip" hidden></div>
+<dialog class="lb" id="lb"><button type="button" id="lb-close">Fechar</button><img id="lb-img" alt=""><p id="lb-cap"></p></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const clamp=(v,a,b)=>v<a?a:v>b?b:v;
+const nf=(v,d=0)=>Number(v).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+
+/* copiar contato */
+function copyBtn(btn,text,srcSel,label,done){
+  btn.addEventListener('click',()=>{
+    const ok=()=>{btn.textContent=done;setTimeout(()=>btn.textContent=label,2200)};
+    const fb=()=>{const r=document.createRange();r.selectNodeContents($(srcSel));const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Texto selecionado, use Ctrl+C';setTimeout(()=>btn.textContent=label,3000)};
+    try{navigator.clipboard.writeText(text).then(ok,fb)}catch(e){fb()}
+  });
+}
+copyBtn($('#copy-mail'),'sandovalcarvalho10@gmail.com','#ct-mail','Copiar e-mail','E-mail copiado');
+copyBtn($('#copy-phone'),'(31) 99236-5122','#ct-phone','Copiar telefone','Telefone copiado');
+
+/* dica flutuante */
+const tip=$('#tip');
+function showTip(x,y,strong,subs){tip.textContent='';const s=document.createElement('strong');s.textContent=strong;tip.appendChild(s);(subs||[]).forEach(t=>{const p=document.createElement('span');p.textContent=t;tip.appendChild(p)});tip.style.left=clamp(x,150,innerWidth-150)+'px';tip.style.top=y+'px';tip.hidden=false}
+function hideTip(){tip.hidden=true}
+
+/* planta, em metros a partir do canto sudoeste */
+const H=3000;
+const P=pts=>pts.map(p=>p[0]+','+(H-p[1])).join(' ');
+const poly=(pts,a)=>`<polygon points="${P(pts)}" ${a}/>`;
+const NS='vector-effect="non-scaling-stroke"';
+const POLY=[[0,0],[0,2000],[2000,2000],[2000,3000],[4000,3000],[4000,0]];
+const BA=[[1528,1342],[3412,1677],[3501,1099],[1632,764]];
+const BB=[[2032,1611],[2477,1611],[2477,1995],[2032,1995]];
+const TH=[[602,740],[1223,623],[1806,955],[2291,1461],[2718,1792],[3165,2026],[3068,2240],[2718,2221],[2252,1792],[1806,1344],[1359,1052],[835,896]];
+const AN=[[2073,1429,230,90],[2378,1422,140,70],[2753,1270,150,95]];
+const FA=[[1450,1636],[3330,1098]];
+const TR=[2073,1429];
+const INFO={
+  ba:['Bloco A · veios de quartzo','Indicada: 47.996 t a 13,2 g/t, 634 kg','Inferida: 11.128 t a 13,2 g/t, 147 kg'],
+  bb:['Bloco B · cascalho','Medida: 32.551 t a 11,58 g/t, 377 kg','Inferida: 26.046 t a 1,7 g/t, 44 kg'],
+  an:['Anomalia geofísica a 2 m','Alinhada à falha, sobre a zona de maior teor em rocha'],
+  th:['Anomalia de tório','Geofísica aérea reprocessada em 2023, direção nordeste'],
+  tr:['Trincheira','Veios de quartzo com curvas de 121,6 e 43,4 ppm']
+};
+const T=(x,y,t,a='start',sz=120,w=600,fill='var(--ink)')=>`<text x="${x}" y="${H-y}" text-anchor="${a}" font-size="${sz}" font-weight="${w}" fill="${fill}" paint-order="stroke" stroke="var(--raise)" stroke-width="22" stroke-linejoin="round">${t}</text>`;
+let s='';
+s+=poly(POLY,`fill="var(--raise)" stroke="none"`);
+/* grade de 500 m */
+let g='';for(let x=500;x<4000;x+=500)g+=`<line x1="${x}" x2="${x}" y1="${x<2000?H-2000:0}" y2="${H}" stroke="var(--rule-2)" stroke-width="1" ${NS}/>`;
+for(let y=500;y<3000;y+=500)g+=`<line x1="${y>2000?2000:0}" x2="4000" y1="${H-y}" y2="${H-y}" stroke="var(--rule-2)" stroke-width="1" ${NS}/>`;
+s+=`<g pointer-events="none">${g}</g>`;
+s+=`<g class="lay" data-g="torio">${poly(TH,`fill="color-mix(in srgb,var(--qz) 24%,transparent)" stroke="var(--qz)" stroke-width="1.5" stroke-linejoin="round" ${NS} data-k="th"`)}</g>`;
+s+=`<g class="lay" data-g="blocos">${poly(BA,`fill="color-mix(in srgb,var(--body) 30%,transparent)" stroke="var(--body)" stroke-width="2" ${NS} data-k="ba" tabindex="0"`)}${poly(BB,`fill="color-mix(in srgb,var(--water) 55%,transparent)" stroke="var(--water)" stroke-width="2" ${NS} data-k="bb" tabindex="0"`)}</g>`;
+s+=`<g class="lay" data-g="anom">${AN.map(a=>`<ellipse cx="${a[0]}" cy="${H-a[1]}" rx="${a[2]}" ry="${a[3]}" transform="rotate(16 ${a[0]} ${H-a[1]})" fill="var(--gold)" stroke="color-mix(in srgb,var(--gold) 60%,var(--ink))" stroke-width="1" ${NS} data-k="an"/>`).join('')}</g>`;
+s+=`<g class="lay" data-g="falha"><polyline points="${P(FA)}" fill="none" stroke="var(--fault)" stroke-width="2.5" stroke-dasharray="9 6" ${NS}/><line x1="${TR[0]-22}" y1="${H-TR[1]+75}" x2="${TR[0]+22}" y2="${H-TR[1]-75}" stroke="var(--ink)" stroke-width="34" stroke-linecap="round"/><circle cx="${TR[0]}" cy="${H-TR[1]}" r="150" fill="transparent" data-k="tr"/></g>`;
+s+=poly(POLY,`fill="none" stroke="var(--ink)" stroke-width="1.6" ${NS}`);
+/* rótulos */
+s+=`<g class="lay" data-g="blocos" pointer-events="none">${T(2420,960,'Bloco A','middle',120,600,'var(--body)')}${T(2255,2075,'Bloco B','middle',120,600,'var(--water)')}</g>`;
+s+=`<g class="lay" data-g="torio" pointer-events="none">${T(560,500,'Anomalia de tório','start',100,500,'var(--qz)')}</g>`;
+s+=`<g class="lay" data-g="falha" pointer-events="none">${T(3370,1050,'Falha','start',100,500,'var(--fault)')}<line x1="1640" y1="${H-1830}" x2="1985" y2="${H-1500}" stroke="var(--ink-3)" stroke-width="1" ${NS}/>${T(1630,1860,'Trincheira','end',100,500)}</g>`;
+/* legenda no vazio do L */
+const LX=110;let ly=2860;
+const key=(sw,t)=>{const r=sw(LX,H-ly-64)+`<text x="${LX+130}" y="${H-ly-8}" font-size="88" fill="var(--ink-2)">${t}</text>`;ly-=128;return r};
+s+=`<g pointer-events="none">`
+ +key((x,y)=>`<rect x="${x}" y="${y}" width="90" height="64" rx="8" fill="color-mix(in srgb,var(--body) 30%,transparent)" stroke="var(--body)" stroke-width="1.5" ${NS}/>`,'Bloco A, rocha')
+ +key((x,y)=>`<rect x="${x}" y="${y}" width="90" height="64" rx="8" fill="color-mix(in srgb,var(--water) 55%,transparent)" stroke="var(--water)" stroke-width="1.5" ${NS}/>`,'Bloco B, cascalho')
+ +key((x,y)=>`<ellipse cx="${x+45}" cy="${y+32}" rx="45" ry="24" fill="var(--gold)"/>`,'Anomalia geofísica a 2 m')
+ +key((x,y)=>`<rect x="${x}" y="${y}" width="90" height="64" rx="8" fill="color-mix(in srgb,var(--qz) 24%,transparent)" stroke="var(--qz)" stroke-width="1.5" ${NS}/>`,'Anomalia de tório')
+ +key((x,y)=>`<line x1="${x}" x2="${x+90}" y1="${y+32}" y2="${y+32}" stroke="var(--fault)" stroke-width="2.5" stroke-dasharray="9 6" ${NS}/>`,'Falha')
+ +`</g>`;
+s+=`<g pointer-events="none" transform="translate(1840,${H-2700})"><path d="M0 -150 L55 40 L0 10 L-55 40 Z" fill="var(--ink)"/><text y="-185" font-size="100" font-weight="600" text-anchor="middle" fill="var(--ink)">N</text></g>`;
+const SX=3000,SY=H+70;
+s+=`<g pointer-events="none"><rect x="${SX}" y="${SY}" width="500" height="30" fill="var(--ink)"/><rect x="${SX+500}" y="${SY}" width="500" height="30" fill="var(--raise)" stroke="var(--ink)" stroke-width="1" ${NS}/><text x="${SX}" y="${SY+130}" font-size="90" fill="var(--ink-2)" text-anchor="middle">0</text><text x="${SX+500}" y="${SY+130}" font-size="90" fill="var(--ink-2)" text-anchor="middle">500</text><text x="${SX+1000}" y="${SY+130}" font-size="90" fill="var(--ink-2)" text-anchor="middle">1 km</text></g>`;
+const svg=$('#plan-svg');svg.innerHTML=s;
+svg.addEventListener('pointermove',e=>{const k=e.target.dataset&&e.target.dataset.k;if(k&&INFO[k]){const v=INFO[k];showTip(e.clientX,e.clientY,v[0],v.slice(1))}else hideTip()});
+svg.addEventListener('pointerleave',hideTip);
+svg.addEventListener('focusin',e=>{const k=e.target.dataset.k;if(k&&INFO[k]){const r=e.target.getBoundingClientRect(),v=INFO[k];showTip(r.left+r.width/2,r.top,v[0],v.slice(1))}});
+svg.addEventListener('focusout',hideTip);
+document.querySelectorAll('.layers .chip').forEach(b=>b.addEventListener('click',()=>{
+  const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+  svg.querySelectorAll(`[data-g="${b.dataset.l}"]`).forEach(g=>g.classList.toggle('off',!on));
+}));
+if(matchMedia('(hover:none)').matches)$('#plan-hint').textContent='Toque nos blocos';
+
+/* distâncias */
+const DIST=[['Cavalcante',55],['Teresina de Goiás',55],['Monte Alegre de Goiás',65],['Arraias (TO)',75],['Campos Belos',80],['Minaçu',85],['Alto Paraíso de Goiás',90]];
+$('#dist').innerHTML=DIST.map(d=>`<li><span class="n">${d[0]}</span><span class="b"><i style="width:${d[1]/90*100}%"></i></span><span class="v">≈ ${d[1]} km</span></li>`).join('');
+
+/* barras */
+const bar=(name,sub,segs,max,val)=>`<div class="brow"><span class="n">${name}${sub?`<small>${sub}</small>`:''}</span><span class="t">${segs.map(x=>`<i style="width:${x[0]/max*100}%;background:${x[1]}"></i>`).join('')}</span><span class="v">${val}</span></div>`;
+const BA_C='var(--body)',BB_C='var(--water)';
+$('#bars-res').innerHTML=[
+  bar('Medida','Bloco B',[[376.8,BB_C]],634,'376,8 kg'),
+  bar('Indicada','Bloco A',[[634,BA_C]],634,'634 kg'),
+  bar('Inferida','A e B',[[147,BA_C],[44,BB_C]],634,'191 kg')
+].join('');
+const CAPEX=[['Usina','mecânica, elétrica, civil, montagem',2646752],['Equipamento de mina','',1289000],['Infraestrutura','',1263540],['Engenharia e meio ambiente','EPCM e comissionamento',1176000],['Contingência','10%',670177.2],['Geologia e pesquisa','pesquisa complementar',326480]];
+$('#bars-capex').innerHTML=CAPEX.map(c=>bar(c[0],c[1],[[c[2],'var(--mark)']],2646752,'R$ '+nf(c[2]/1e6,2)+' mi')).join('');
+
+/* cronograma, em meses */
+const GT=[['Infraestrutura'],['Estrada de acesso',0,2],['Canteiro de obras',.3,2],['Edificações',1.4,3],['Usina de beneficiamento'],['Sistema hídrico',2,3],['Energia elétrica',2.5,4],['Montagem industrial',3,4.5],['Comissionamento',4,6],['Mina'],['Supressão vegetal',1,3],['Acesso operacional',2,4.4],['Abertura da frente de lavra',3.65,6],['Operação',6,7,1]];
+$('#gantt').innerHTML=`<div class="grow ghead"><span>Mês</span><span class="gtrack">${[1,2,3,4,5,6,7].map(m=>`<span>${m}</span>`).join('')}</span></div>`+GT.map(r=>r.length===1?`<div class="grow sec-row"><span>${r[0]}</span><span></span></div>`:`<div class="grow"><span>${r[0]}</span><span class="gtrack"><i${r[3]?' class="op"':''} style="left:${r[1]/7*100}%;width:${(r[2]-r[1])/7*100}%"></i></span></div>`).join('');
+
+/* simulador: o fluxo de caixa do estudo de 2023 */
+const MESES=[6,12,12,12,1],OPEX=[798070,1596140,1596140,1596140,399035],DEP=[103120,206240,206240,206240,0],FECH=[0,0,0,0,2211584.76],OUTR=[0,0,0,0,567160];
+const INV=7371949.20+532046.67;
+function sim(p,rec){
+  const gm=650*11.58*rec;
+  const cf=MESES.map((m,i)=>{const rv=gm*m*p;return rv+OUTR[i]-OPEX[i]-DEP[i]-FECH[i]-.35*rv-(i?0:INV)});
+  const npv=cf.reduce((a,v,i)=>a+v/1.12**i,0);
+  const net=gm*p*.65-(1596140+206240)/12;
+  return {cf,npv,rev:gm*12*p,kg:gm*12/1000,pb:net>0?6+INV/net:Infinity};
+}
+const inP=$('#in-p'),inR=$('#in-r'),cfs=$('#cf-svg');
+let price=715.66,cur=null;
+const mi=v=>(v<0?'-':'')+'R$ '+nf(Math.abs(v)/1e6,1)+' mi';
+function drawCF(){
+  if(!cur)return;
+  const W=cfs.clientWidth,Hh=cfs.clientHeight;if(!W||!Hh)return;
+  const pad={t:26,b:30,l:8,r:8},vals=cur.cf.map(v=>v/1e6);
+  const mx=Math.max(5,...vals),mn=Math.min(0,...vals),span=mx-mn;
+  const y=v=>pad.t+(mx-v)/span*(Hh-pad.t-pad.b);
+  const bw=(W-pad.l-pad.r)/5;
+  let o=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink-3)" stroke-width="1"/>`;
+  vals.forEach((v,i)=>{const x=pad.l+i*bw+bw*.18,w=bw*.64,y0=y(Math.max(v,0)),h=Math.max(1,Math.abs(y(v)-y(0)));
+    o+=`<rect x="${x}" y="${y0}" width="${w}" height="${h}" rx="2" fill="${v<0?'var(--body)':'var(--mark)'}"/>`;
+    const ly=v<0?y(v)+15:y(v)-8;
+    o+=`<text x="${x+w/2}" y="${clamp(ly,12,Hh-pad.b-4)}" text-anchor="middle" font-size="${W<420?11:12.5}" font-weight="600" fill="var(--ink)">${nf(v,1)}</text>`;
+    o+=`<text x="${x+w/2}" y="${Hh-8}" text-anchor="middle" font-size="12" fill="var(--ink-3)">Ano ${i+1}</text>`});
+  cfs.innerHTML=o;
+}
+function upd(){
+  const rec=+inR.value/100;cur=sim(price,rec);
+  $('#out-p').textContent='R$ '+nf(price,2)+'/g';
+  $('#out-r').textContent=nf(+inR.value)+'%';
+  $('#k-npv').textContent=mi(cur.npv);
+  $('#k-rev').textContent=mi(cur.rev);
+  $('#k-au').textContent=nf(cur.kg,1)+' kg';
+  $('#k-pb').textContent=cur.pb>51?'não se paga':'≈ '+Math.ceil(cur.pb)+' meses';
+  document.querySelectorAll('.presets .chip').forEach(b=>b.setAttribute('aria-pressed',Math.abs(+b.dataset.p-price)<.01));
+  drawCF();
+}
+inP.addEventListener('input',()=>{price=+inP.value;upd()});
+inR.addEventListener('input',upd);
+document.querySelectorAll('.presets .chip').forEach(b=>b.addEventListener('click',()=>{price=+b.dataset.p;inP.value=Math.round(price);upd()}));
+const cfObs=new ResizeObserver(drawCF);cfObs.observe(cfs);
+upd();
+
+/* ampliar figuras */
+const lb=$('#lb');
+document.querySelectorAll('.repfig button.pic').forEach(b=>b.addEventListener('click',()=>{
+  const im=b.querySelector('img'),cap=b.closest('figure').querySelector('figcaption');
+  $('#lb-img').src=im.src;$('#lb-img').alt=im.alt;$('#lb-cap').textContent=cap?cap.textContent:'';
+  try{lb.showModal()}catch(err){lb.setAttribute('open','')}
+}));
+$('#lb-close').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body></html>

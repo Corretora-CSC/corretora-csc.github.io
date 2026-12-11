@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projeto São Jorge</title>
+<meta name="description" content="Projeto São Jorge: duas áreas de minério de ferro com cerca de 684 ha entre Passa Tempo e Desterro de Entre Rios (MG), com hematita de 60 a 67% de Fe em trincheiras e 10,4 Mt estimadas pelo estudo na área norte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Young+Serif&display=swap">
+<style>
+
+
+/* Layout: prancha geológica, o mesmo sistema do Curionópolis, do Cavalcante e da Mina das Flores.
+   Ideia: a folha de levantamento do estudo, com as duas áreas, as trincheiras, os polígonos de minério e o quadro das minas vizinhas.
+   Cor: cinza claro com o vermelho da hematita como acento; ocre para as trincheiras, terra escura para o solo com minério, verde da fazenda, amarelo dos laudos.
+   Tipo: Young Serif nos títulos, Public Sans no texto, IBM Plex Mono em rótulos e números de referência.
+   Layout: colunas assimétricas, fichas com fios finos, linha do tempo dos titulares, galeria de campo, contato em faixa escura no fim. */
+:root{
+  --paper:#eae8e1; --panel:#dedcd3; --raise:#f6f5f0;
+  --ink:#1c1c1a; --ink-2:#4b4b47; --ink-3:#696964; --rule:#c8c8c1; --rule-2:#d7d7d0;
+  --mark:#9b3418; --pit:#c0812c; --ore:#3b302c; --seal:#e0ad00; --water:#2f78a8; --farm:#4d7a3a;
+  --shadow:0 1px 2px rgba(27,28,30,.08),0 8px 24px rgba(27,28,30,.08);
+  --f-display:"Young Serif","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --f-body:"Public Sans","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --step--1:.8125rem; --step-0:1rem; --step-1:1.125rem; --step-2:1.375rem; --step-3:clamp(1.75rem,3.4vw,2.6rem); --step-4:clamp(2.75rem,7.2vw,5.75rem);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#131311; --panel:#1c1c19; --raise:#23231f;
+  --ink:#e8e8e4; --ink-2:#b0b0a8; --ink-3:#8a8a83; --rule:#33332e; --rule-2:#282824;
+  --mark:#e8896b; --pit:#e3a85a; --ore:#b9a8a0; --seal:#f0c234; --water:#62b2e0; --farm:#93c47e;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#131311; --panel:#1c1c19; --raise:#23231f;
+  --ink:#e8e8e4; --ink-2:#b0b0a8; --ink-3:#8a8a83; --rule:#33332e; --rule-2:#282824;
+  --mark:#e8896b; --pit:#e3a85a; --ore:#b9a8a0; --seal:#f0c234; --water:#62b2e0; --farm:#93c47e;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:var(--step-0);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--mark);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1220px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+.num{font-variant-numeric:tabular-nums}
+
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px}
+.brand{font-family:var(--f-display);font-size:1.05rem;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand i{width:10px;height:10px;background:var(--mark);transform:rotate(45deg);display:inline-block}
+.bar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{font-size:.8125rem;text-decoration:none;color:var(--ink-2);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.bar nav a:hover{color:var(--ink);background:var(--panel)}
+@media (max-width:900px){.bar nav{display:none}}
+
+.sec{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--rule)}
+.eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);margin:0 0 14px}
+.eyebrow::before{content:"";width:8px;height:8px;background:var(--mark);transform:rotate(45deg);flex:none}
+h1,h2,h3{text-wrap:balance;margin:0}
+h2{font-family:var(--f-display);font-weight:400;font-size:var(--step-3);line-height:1.08;letter-spacing:-.01em}
+h3{font-size:var(--step-0);font-weight:600}
+.lede{max-width:66ch;color:var(--ink-2);font-size:var(--step-1);margin:16px 0 0}
+.sec-head{margin-bottom:clamp(28px,4vw,44px)}
+.note{font-size:.8125rem;color:var(--ink-3);margin:12px 0 0;max-width:72ch}
+.sub{margin-top:clamp(40px,6vw,64px)}
+.sub>h3{font-family:var(--f-display);font-weight:400;font-size:var(--step-2);margin-bottom:6px}
+.sub>p.intro{color:var(--ink-2);margin:0 0 20px;max-width:66ch}
+
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 .9375rem/1 var(--f-body);padding:13px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--ink);cursor:pointer;transition:background .15s,color .15s;min-height:44px}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{background:var(--mark);border-color:var(--mark);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--panel)}
+.chip{font:500 .8125rem/1 var(--f-body);color:var(--ink-2);border:1px solid var(--rule);background:var(--raise);display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;min-height:36px}
+.chip i{width:12px;height:12px;border-radius:3px;flex:none;opacity:.35}
+.chip[aria-pressed="true"]{color:var(--ink);border-color:var(--ink-3)}
+.chip[aria-pressed="true"] i{opacity:1}
+
+/* hero */
+.hero{padding-block:clamp(28px,5vw,56px) clamp(48px,7vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-family:var(--f-display);font-weight:400;font-size:var(--step-4);line-height:.94;letter-spacing:-.02em;margin:6px 0 0}
+.hero h1 span{display:block;color:var(--mark)}
+.hero .lead{font-size:var(--step-1);color:var(--ink-2);max-width:48ch;margin:22px 0 0}
+.coords{font-family:var(--f-mono);font-size:.78rem;color:var(--ink-3);letter-spacing:.03em;margin:0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:28px 0 0;border-top:1px solid var(--rule)}
+.facts div{padding:14px 0 12px;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.facts div:nth-child(odd){padding-right:16px;border-right:1px solid var(--rule)}
+.facts div:nth-child(even){padding-left:16px}
+.facts dt{font-size:.8125rem;color:var(--ink-3)}
+.facts dd{margin:0;font-weight:600;font-size:clamp(1.4rem,2.4vw,1.9rem);letter-spacing:-.01em;line-height:1.15;font-variant-numeric:tabular-nums}
+.facts dd small{font-size:.55em;font-weight:500;color:var(--ink-2);margin-left:2px}
+.facts dd.word{font-size:clamp(1.05rem,1.7vw,1.3rem)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+
+.plan{position:relative;border:1px solid var(--rule);background:linear-gradient(180deg,var(--raise),var(--panel));border-radius:4px;margin:0;display:flex;flex-direction:column}
+.plan .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:14px 16px 0}
+.plan .head span{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.plan .svgbox{position:relative;height:clamp(460px,56vw,660px)}
+.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.plan .layers{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 14px}
+.plan .tick{position:absolute;width:14px;height:14px;border-color:var(--ink-3);border-style:solid;opacity:.6;pointer-events:none}
+.plan .t1{top:10px;left:10px;border-width:1px 0 0 1px}.plan .t2{top:10px;right:10px;border-width:1px 1px 0 0}
+.plan .t3{bottom:10px;left:10px;border-width:0 0 1px 1px}.plan .t4{bottom:10px;right:10px;border-width:0 1px 1px 0}
+.plan text{font-family:var(--f-body)}
+.lay{transition:opacity .25s}
+.lay.off{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion: reduce){.lay{transition:none}}
+
+/* listas, fichas */
+.loc-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,48px)}
+.dist{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.dist li{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr) 76px;align-items:center;gap:12px;padding:7px 0;border-bottom:1px solid var(--rule-2);font-size:.9375rem}
+.dist .b{height:10px;background:var(--rule-2);border-radius:0 4px 4px 0;position:relative}
+.dist .b i{position:absolute;inset:0 auto 0 0;background:var(--water);border-radius:0 4px 4px 0}
+.dist .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.coordbox{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:18px 18px 16px;display:grid;gap:14px;align-content:start}
+.coordbox dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0}
+.coordbox dt{font-size:.8125rem;color:var(--ink-3)}
+.coordbox dd{margin:0;font-family:var(--f-mono);font-size:.875rem;word-break:break-word}
+.near{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.near div{border-top:2px solid var(--mark);padding-top:8px}
+.near b{display:block;font-size:1.4rem;font-weight:600;line-height:1.2;white-space:nowrap}
+.near span{font-size:.8125rem;color:var(--ink-2)}
+.finds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px);border-top:1px solid var(--rule);margin-top:clamp(28px,4vw,40px)}
+.finds div{padding:14px 0;border-bottom:1px solid var(--rule);display:grid;gap:4px;align-content:start}
+.finds b{font-size:1.02rem}
+.finds span{color:var(--ink-2);font-size:.9375rem}
+
+/* números grandes */
+.res{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,48px);align-items:start}
+.bigfig{display:grid;gap:4px;border-top:1px solid var(--rule);padding-top:16px}
+.bigfig b{font-family:var(--f-display);font-weight:400;font-size:clamp(3rem,7vw,5rem);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.bigfig b small{font-family:var(--f-body);font-size:.3em;font-weight:600;letter-spacing:0;margin-left:6px;color:var(--ink-2)}
+.bigfig span{color:var(--ink-2)}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 0;border-top:1px solid var(--rule)}
+.minis div{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.minis div+div{padding-left:12px;border-left:1px solid var(--rule)}
+.minis dt{font-size:.78rem;color:var(--ink-3)}
+.minis dd{margin:0;font-weight:600;font-size:1.25rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.facts-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.facts-list li{padding:10px 0;border-bottom:1px solid var(--rule-2);color:var(--ink-2);font-size:.9375rem}
+.facts-list b{color:var(--ink);font-weight:600}
+
+/* barras em HTML */
+.bars{display:grid;gap:14px}
+.brow{display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr) 92px;gap:12px;align-items:center}
+.brow .n{font-size:.9375rem}
+.brow .n small{display:block;font-size:.78rem;color:var(--ink-3)}
+.brow .t{height:26px;background:var(--rule-2);border-radius:0 4px 4px 0;display:flex;overflow:hidden}
+.brow .t i{height:100%;display:block}
+.brow .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.legend-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.8125rem;color:var(--ink-2);margin:0 0 12px}
+.legend-row span{display:inline-flex;align-items:center;gap:6px}
+.legend-row i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.panelbox{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:clamp(16px,2.4vw,24px)}
+.panelbox h3{margin-bottom:14px}
+
+.prods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,28px)}
+.prod{border-top:2px solid var(--ink);padding-top:14px;display:grid;gap:6px;align-content:start;min-width:0}
+.prod .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.prod b{font-family:var(--f-display);font-weight:400;font-size:clamp(1.9rem,3.6vw,2.6rem);line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.prod b small{font-family:var(--f-body);font-size:.36em;font-weight:600;color:var(--ink-2);margin-left:4px}
+.prod p{margin:0;color:var(--ink-2);font-size:.9375rem}
+
+.strat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px)}
+.strat article{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:6px;align-content:start}
+.strat p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.strat .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.strat .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+
+.geoq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.geoq figure{margin:0;display:grid;gap:6px;min-width:0}
+.geoq img{width:100%;aspect-ratio:7/10;object-fit:cover;object-position:top left;border:1px solid var(--rule);border-radius:4px;display:block;background:var(--raise)}
+.geoq figcaption{font-size:.8125rem;color:var(--ink-2)}
+.geoq figcaption b{color:var(--ink)}
+
+.photo-row{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-top:clamp(24px,3vw,32px)}
+.photo-row figure{margin:0;display:grid;gap:6px;min-width:0}
+.photo-row img{width:100%;height:clamp(160px,22vw,260px);object-fit:cover;border-radius:4px;border:1px solid var(--rule);display:block}
+.photo-row figcaption{font-size:.8125rem;color:var(--ink-2)}
+
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.gallery figure{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.gallery button{all:unset;cursor:zoom-in;display:block;aspect-ratio:1/1;overflow:hidden;border-radius:4px;border:1px solid var(--rule);background:var(--panel)}
+.gallery button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.gallery button:hover img{transform:scale(1.04)}
+.gallery figcaption{display:grid;gap:2px;font-size:.8125rem;color:var(--ink-2)}
+.gallery figcaption b{color:var(--ink);font-weight:600;font-size:.875rem;line-height:1.3}
+.gallery .wide{grid-column:span 2;grid-row:span 2}
+.gallery .wide button{aspect-ratio:auto;height:100%;min-height:260px}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(94vw,1100px);max-height:92vh;color:#e8e8e4}
+dialog.lb::backdrop{background:rgba(10,10,9,.84)}
+dialog.lb img{display:block;max-width:100%;max-height:80vh;margin:auto;border-radius:4px}
+dialog.lb p{margin:10px 0 0;font-size:.9375rem;text-align:center}
+dialog.lb button{position:absolute;top:8px;right:8px;font:600 .875rem/1 var(--f-body);background:rgba(20,20,18,.7);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:12px 14px;cursor:pointer}
+
+/* negócio */
+.deal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.mandate{border:1px solid var(--ink);border-radius:4px;padding:clamp(18px,3vw,28px);display:grid;gap:12px;background:var(--raise)}
+.mandate .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.mandate b.big{font-family:var(--f-display);font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;letter-spacing:-.02em}
+.mandate p{margin:0;color:var(--ink-2)}
+.mandate ul{margin:4px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.mandate li{padding:9px 0;border-bottom:1px solid var(--rule-2);font-size:.9375rem;display:flex;gap:10px;align-items:baseline}
+.mandate li:last-child{border-bottom:0}
+.mandate li::before{content:"";width:7px;height:7px;background:var(--mark);transform:rotate(45deg);flex:none;position:relative;top:-1px}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule);display:grid}
+.timeline li{position:relative;padding:0 0 18px 22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 14px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;background:var(--raise);border:2px solid var(--ink-3);transform:rotate(45deg)}
+.timeline li.now::before{background:var(--mark);border-color:var(--mark)}
+.timeline time{font-family:var(--f-mono);font-size:.8125rem;color:var(--ink-3);padding-top:2px}
+.timeline span{color:var(--ink-2);font-size:.9375rem}
+.timeline b{color:var(--ink);font-weight:600}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px);margin-top:clamp(28px,4vw,40px)}
+.terms article{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:6px;align-content:start}
+.terms p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.terms .n{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;color:var(--ink-3)}
+.callout-note{margin-top:clamp(24px,3vw,32px);border-left:3px solid var(--mark);padding:10px 0 10px 16px;color:var(--ink-2);font-size:.9375rem;max-width:80ch}
+
+/* ficha */
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
+.spec dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);border-top:1px solid var(--rule)}
+.spec dt,.spec dd{padding:11px 0;border-bottom:1px solid var(--rule);margin:0;font-size:.9375rem}
+.spec dt{color:var(--ink-3);padding-right:12px}
+.spec dd{font-weight:500;font-variant-numeric:tabular-nums}
+.sources{margin-top:clamp(28px,4vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;font-size:.875rem;color:var(--ink-2)}
+.sources h3{font-size:.75rem;font-family:var(--f-mono);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:8px}
+.sources ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.sources p{margin:0 0 8px}
+
+.close{background:var(--ink);color:var(--paper);padding-block:clamp(48px,7vw,80px)}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.close h2{color:var(--paper)}
+.close p{color:color-mix(in srgb,var(--paper) 72%,var(--ink));max-width:56ch;margin:12px 0 0}
+.close .contact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:18px 0 0;font-size:.9375rem}
+.close .contact dt{color:color-mix(in srgb,var(--paper) 60%,var(--ink))}
+.close .contact dd{margin:0;font-family:var(--f-mono);word-break:break-word}
+.close .btn.primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.close .btn.primary:hover{background:var(--mark);border-color:var(--mark);color:#fff}
+.close .btn.ghost{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 50%,var(--ink))}
+.close .btn.ghost:hover{background:color-mix(in srgb,var(--paper) 10%,var(--ink))}
+footer{padding-block:24px;font-size:.8125rem;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.tip{position:fixed;z-index:50;pointer-events:none;background:var(--raise);color:var(--ink);border:1px solid var(--rule);border-radius:6px;box-shadow:var(--shadow);padding:8px 10px;font-size:.8125rem;line-height:1.35;min-width:120px;max-width:280px;transform:translate(-50%,calc(-100% - 12px))}
+.tip strong{display:block;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.tip span{color:var(--ink-2);display:block}
+
+@media (max-width:980px){
+  .hero .wrap,.loc-grid,.res,.deal{grid-template-columns:minmax(0,1fr)}
+  .prods,.geoq{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:680px){
+  .strat,.spec,.sources,.terms,.finds{grid-template-columns:minmax(0,1fr)}
+  .close .wrap{grid-template-columns:minmax(0,1fr)}
+  .dist li{grid-template-columns:minmax(0,1fr) 70px;grid-template-areas:"n v" "b b";gap:6px 12px}
+  .dist .n{grid-area:n}.dist .v{grid-area:v}.dist .b{grid-area:b}
+  .brow{grid-template-columns:minmax(0,1fr) 84px;grid-template-areas:"n v" "t t";gap:6px 12px}
+  .brow .n{grid-area:n}.brow .v{grid-area:v}.brow .t{grid-area:t}
+  .facts dd{font-size:1.35rem}
+  .minis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .minis div:nth-child(3){grid-column:1/-1;border-left:0;padding-left:0}
+  .timeline li{grid-template-columns:minmax(0,1fr)}
+  .photo-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .photo-row figure:first-child{grid-column:1/-1}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery .wide{grid-column:span 2;grid-row:auto}
+  .plan .svgbox{height:min(118vw,560px)}
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary:hover{color:#1c1c1a}}
+:root[data-theme="dark"] .btn.primary:hover{color:#1c1c1a}
+.scroll{overflow-x:auto}
+table.rt{width:100%;border-collapse:collapse;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.rt th,.rt td{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+.rt th:nth-child(-n+2),.rt td:nth-child(-n+2){text-align:left}
+.rt thead th{font-size:.78rem;color:var(--ink-3);font-weight:500;border-bottom-color:var(--ink-3)}
+.rt tfoot td{font-weight:600;border-bottom:0}
+.rt .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px;vertical-align:0}
+
+.repfig{margin:0;display:grid;gap:8px;min-width:0;align-content:start}
+.repfig .pic{background:#fff;border:1px solid var(--rule);border-radius:4px;padding:10px;display:flex;align-items:center;justify-content:center}
+.repfig img{max-width:100%;height:auto;display:block}
+.repfig figcaption{font-size:.8125rem;color:var(--ink-2)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(24px,3vw,32px)}
+.pair .pic{height:clamp(240px,30vw,380px)}
+.pair img{max-height:100%;width:auto;object-fit:contain}
+.repfig button.pic{appearance:none;font:inherit;color:inherit;cursor:zoom-in;width:100%}
+.repfig button.pic:hover{border-color:var(--ink-3)}
+dialog.lb img{background:#fff}
+
+
+
+/* Projeto São Jorge: acréscimos ao sistema da prancha */
+.plan .svgbox{height:auto;aspect-ratio:4600/3800}
+.bigfig b.fe{color:var(--mark)}
+.pano{margin:0 0 clamp(24px,3vw,32px);display:grid;gap:8px}
+.pano button{all:unset;cursor:zoom-in;display:block;border-radius:4px;overflow:hidden;border:1px solid var(--rule)}
+.pano button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.pano img{width:100%;height:auto;display:block;aspect-ratio:1600/520;object-fit:cover}
+.pano figcaption{font-size:.8125rem;color:var(--ink-2)}
+.photo-row button{all:unset;cursor:zoom-in;display:block;border-radius:4px}
+.photo-row button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+
+.pts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,22px);border-top:1px solid var(--rule);padding-top:16px}
+.pts article{display:grid;gap:6px;align-content:start;min-width:0}
+.pts .tag{display:flex;align-items:center;gap:8px;font-family:var(--f-mono);font-size:.75rem;color:var(--ink-3)}
+.pts .tag i{width:12px;height:12px;flex:none}
+.pts h3{font-size:1rem}
+.pts p{margin:0;color:var(--ink-2);font-size:.9375rem}
+
+.figbox{border:1px solid var(--rule);border-radius:4px;background:linear-gradient(180deg,var(--raise),var(--panel));margin:0;display:flex;flex-direction:column}
+.figbox .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:14px 16px 0}
+.figbox .head span{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.figbox svg{display:block;width:100%;height:auto}
+.figbox text{font-family:var(--f-body)}
+.figbox figcaption{font-size:.8125rem;color:var(--ink-2);padding:0 16px 14px}
+
+.stack{display:flex;height:34px;border-radius:0 4px 4px 0;overflow:hidden;background:var(--rule-2)}
+.stack i{display:block;height:100%}
+.stack-key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+.stack-key div{display:grid;gap:2px;border-top:3px solid var(--c);padding-top:8px;min-width:0}
+.stack-key b{font-size:1.15rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stack-key span{font-size:.8125rem;color:var(--ink-2)}
+
+table.rt td.hl{font-weight:600;color:var(--mark)}
+.rt td small{color:var(--ink-3);font-size:.78rem}
+.rt td.l,.rt th.l{text-align:left}
+.labs{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,48px);align-items:start}
+
+.mines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(24px,3vw,32px)}
+.mines figure{margin:0;display:grid;gap:6px;min-width:0}
+.mines button{all:unset;cursor:zoom-in;display:block;border-radius:4px;overflow:hidden;border:1px solid var(--rule)}
+.mines button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.mines img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.mines figcaption{font-size:.8125rem;color:var(--ink-2)}
+
+#bars-fe .brow,#bars-price .brow,#bars-state .brow{grid-template-columns:minmax(110px,190px) minmax(0,1fr) 92px}
+.ref-line{position:relative}
+@media (max-width:980px){.pts{grid-template-columns:repeat(3,minmax(0,1fr))}.labs{grid-template-columns:minmax(0,1fr)}.stack-key{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:680px){
+  .pts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .mines{grid-template-columns:minmax(0,1fr)}
+  #bars-fe .brow,#bars-price .brow,#bars-state .brow{grid-template-columns:minmax(0,1fr) 84px}
+}
+
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><i aria-hidden="true"></i>Projeto São Jorge</a>
+    <nav aria-label="Seções">
+      <a href="#localizacao">Localização</a>
+      <a href="#areas">Áreas</a>
+      <a href="#norte">Área norte</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#sul">Área sul</a>
+      <a href="#geologia">Geologia</a>
+      <a href="#mercado">Mercado</a>
+      <a href="#negocio">Negócio</a>
+      <a href="#ficha">Ficha técnica</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="coords">Entre Passa Tempo e Desterro de Entre Rios, MG · ferro</p>
+      <h1>Projeto <span>São Jorge</span></h1>
+      <p class="lead">Duas áreas de minério de ferro que somam cerca de 684 hectares, a 150 km de Belo Horizonte por estrada e cercadas por minas de ferro em operação. Na área norte, trincheiras expõem camadas de hematita com 60 a 67% de ferro, e o estudo do projeto estima 10,4 milhões de toneladas. A mesma empresa é dona das duas áreas e da fazenda que cobre o alvo das trincheiras.</p>
+      <dl class="facts">
+        <div><dt>área das duas áreas na ANM</dt><dd>≈ 684 <small>ha</small></dd></div>
+        <div><dt>Fe nas amostras das trincheiras</dt><dd>60 a 67 <small>%</small></dd></div>
+        <div><dt>recurso estimado na área norte</dt><dd>10,4 <small>Mt</small></dd></div>
+        <div><dt>medido + indicado, área norte</dt><dd>1,5 <small>Mt</small></dd></div>
+        <div><dt>potencial estimado na área sul</dt><dd>3,6 <small>Mt</small></dd></div>
+        <div><dt>de Belo Horizonte, por estrada</dt><dd>≈ 150 <small>km</small></dd></div>
+      </dl>
+      <div class="ctas">
+        <a class="btn primary" href="#norte">Ver as trincheiras</a>
+        <a class="btn ghost" href="#contato">Falar com a corretora</a>
+      </div>
+    </div>
+    <figure class="plan" id="plan" aria-label="Planta esquemática das duas áreas, com o alvo das trincheiras, o solo escuro da área sul e o quadro das minas vizinhas">
+      <div class="head"><span>Planta esquemática · desenhada das imagens do estudo</span><span id="plan-hint">Passe o cursor nas formas</span></div>
+      <div class="svgbox">
+        <svg id="plan-svg" viewBox="-2150 -100 4600 3800" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Duas áreas empilhadas, a norte com cerca de 265 hectares e a sul com 418 hectares, num retângulo de 2,3 por 3,2 km. No leste da área norte fica o alvo das trincheiras, numa elevação alongada de sudoeste para nordeste. No oeste da área sul há cinco manchas de solo escuro com blocos de minério e os pontos de campo DP1 a DP5. A fazenda do titular cobre o centro. Um quadro mostra a área entre Passa Tempo e Desterro de Entre Rios, com oito minas de ferro num raio de 18 km."></svg>
+        <span class="tick t1"></span><span class="tick t2"></span><span class="tick t3"></span><span class="tick t4"></span>
+      </div>
+      <div class="layers" role="group" aria-label="Camadas da planta">
+        <button type="button" class="chip" data-l="norte" aria-pressed="true"><i style="background:var(--mark)"></i>Minério da área norte</button>
+        <button type="button" class="chip" data-l="sul" aria-pressed="true"><i style="background:var(--ore)"></i>Solo escuro e pontos da área sul</button>
+        <button type="button" class="chip" data-l="faz" aria-pressed="true"><i style="background:var(--farm)"></i>Fazenda</button>
+        <button type="button" class="chip" data-l="situ" aria-pressed="true"><i style="background:var(--water)"></i>Situação regional</button>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="localizacao">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Localização</p>
+      <h2>Entre Passa Tempo e Desterro de Entre Rios</h2>
+      <p class="lede">O projeto fica a sudoeste do Quadrilátero Ferrífero, entre as cidades de Passa Tempo e Desterro de Entre Rios, numa região de morros com pasto e mata entre 1.010 e 1.090 m de altitude. Chega-se por estradas a partir de Belo Horizonte, em cerca de 150 km.</p>
+    </div>
+    <div class="loc-grid">
+      <div>
+        <h3 style="margin-bottom:12px">Distância em linha reta até a sede de cada município</h3>
+        <ul class="dist" id="dist"></ul>
+        <p class="note">Distâncias do centro das duas áreas até a sede municipal, arredondadas ao km até 20 km e a 5 km acima disso. Por estrada são maiores.</p>
+      </div>
+      <div class="coordbox">
+        <h3>Onde fica</h3>
+        <dl>
+          <dt>Cidades próximas</dt><dd>Desterro de Entre Rios e Passa Tempo, MG</dd>
+          <dt>Região</dt><dd>Sudoeste do Quadrilátero Ferrífero, entre Oliveira e Conselheiro Lafaiete</dd>
+          <dt>Altitude</dt><dd>1.010 a 1.090 m</dd>
+          <dt>Acesso</dt><dd>Cerca de 150 km de Belo Horizonte por estradas de boa qualidade</dd>
+          <dt>Coordenadas</dt><dd>enviadas após acordo de confidencialidade</dd>
+        </dl>
+        <div class="near">
+          <div><b>≈ 5 km</b><span>da mina de ferro vizinha mais próxima</span></div>
+          <div><b>8 minas</b><span>de ferro num raio de 18 km, no mapa do estudo</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="photo-row">
+      <figure><button type="button" aria-label="Ampliar foto"><img src="img/paisagem.jpg" alt="Morro coberto de mata acima de pastos e eucaliptos" loading="lazy" width="808" height="361"></button><figcaption>A paisagem do projeto: morros com mata, pasto e eucalipto.</figcaption></figure>
+      <figure><button type="button" aria-label="Ampliar foto"><img src="img/vista-sudeste.jpg" alt="Encosta com cerrado e solo vermelho exposto, morros ao fundo" loading="lazy" width="1100" height="825"></button><figcaption>Flanco da elevação mineralizada, na área norte.</figcaption></figure>
+      <figure><button type="button" aria-label="Ampliar foto"><img src="img/vista-sul.jpg" alt="Vista ampla de morros com uma mina a céu aberto clara no horizonte" loading="lazy" width="905" height="444"></button><figcaption>Do norte da área sul se vê uma mina vizinha em operação.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Áreas e terreno</p>
+      <h2>Duas áreas contíguas e a fazenda do mesmo dono</h2>
+      <p class="lede">O projeto junta duas áreas de direito minerário para ferro, uma ao norte da outra, num bloco de 2,3 km de largura por 3,2 km de altura. A mesma empresa é titular das duas e dona da fazenda que dá nome ao projeto, com 301 ha, que cobre o centro do bloco e o alvo das trincheiras.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b class="fe">684<small>ha</small></b><span>área somada das duas áreas, segundo o estudo</span></div>
+        <dl class="minis">
+          <div><dt>área norte</dt><dd>≈ 265 ha</dd></div>
+          <div><dt>área sul</dt><dd>418,32 ha</dd></div>
+          <div><dt>fazenda do titular</dt><dd>301 ha</dd></div>
+        </dl>
+        <ul class="facts-list" style="margin-top:20px">
+          <li><b>Área norte:</b> parte de um processo minerário maior. É onde estão as trincheiras e o cálculo de recursos.</li>
+          <li><b>Área sul:</b> processo inteiro, um retângulo de 2,3 por 1,8 km, com blocos de minério de ferro espalhados em manchas de solo escuro.</li>
+          <li><b>Terreno:</b> a fazenda do titular cobre o alvo principal, o que simplifica o acesso às frentes de pesquisa e de lavra.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Área de cada parte, em hectares</h3>
+        <div class="bars" id="bars-area"></div>
+        <p class="note">Áreas informadas no estudo. A da área norte é aproximada; a da fazenda vem de um contorno aproximado. Os números dos processos e a fase de cada um na ANM vão no dossiê.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="norte">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Área norte · trincheiras</p>
+      <h2>Camadas de hematita expostas no flanco de uma elevação</h2>
+      <p class="lede">O alvo principal é uma elevação alongada de sudoeste para nordeste, no leste da área norte. As trincheiras abertas no flanco da elevação, numeradas de T1 a T6, mostram camadas de minério in situ, com direção N30°E e mergulho de 21° para noroeste. A espessura média do minério nas trincheiras é de 4,5 m, e o estudo traçou três seções geológicas espaçadas de 100 m.</p>
+    </div>
+    <div class="labs">
+      <figure class="figbox" id="detail">
+        <div class="head"><span>Alvo das trincheiras · planta</span><span>Passe o cursor</span></div>
+        <svg id="detail-svg" viewBox="0 0 1000 900" role="img" aria-label="Planta do alvo: um polígono de minério aflorante com cerca de 6,6 hectares dentro de um polígono maior, extrapolado, com cerca de 10 hectares. Três seções geológicas cortam os dois polígonos de noroeste para sudeste. As trincheiras Lage, T1, T4 e T6 ficam no polígono aflorante. As camadas têm direção N30°E e mergulham 21° para noroeste."></svg>
+        <figcaption>Polígonos e seções redesenhados das figuras do estudo. As trincheiras T2 e T3 não aparecem nos mapas do estudo.</figcaption>
+      </figure>
+      <div>
+        <div class="finds" style="margin-top:0">
+          <div><b>Polígono aflorante, 6,6 ha</b><span>Área onde o minério aparece na superfície e nas trincheiras. Base do recurso medido.</span></div>
+          <div><b>Polígono extrapolado, 10 ha</b><span>Extensão do minério logo abaixo da superfície, além dos pontos amostrados. Base do recurso indicado.</span></div>
+          <div><b>Camadas in situ</b><span>Direção N30°E, mergulho de 21° para noroeste, medidos nas trincheiras.</span></div>
+          <div><b>Elevação controlada pela estrutura</b><span>O estudo associa a forma alongada do morro à estrutura da jazida.</span></div>
+        </div>
+        <div class="pts" id="trench-cards" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px"></div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Fotos das trincheiras</h3>
+      <p class="intro">Clique para ampliar. Paredes de solo vermelho com blocos e camadas de minério escuro.</p>
+      <div class="gallery" id="gallery-n"></div>
+    </div>
+
+    <div class="sub" id="qualidade">
+      <h3>Qualidade: hematita com 60 a 67% de ferro</h3>
+      <p class="intro">Amostras das trincheiras 1 e 2 analisadas por fluorescência de raios X na Fundação Gorceix, em Ouro Preto, em janeiro de 2022. As amostras de minério ficam na faixa de teor do minério beneficiado vendido no Brasil, e a amostra HD tem sílica e fósforo baixos.</p>
+      <div class="labs">
+        <div class="scroll">
+          <table class="rt" id="tbl-gorceix">
+            <thead><tr><th>Amostra</th><th class="l">Material</th><th>Fe</th><th>SiO₂</th><th>Al₂O₃</th><th>P</th><th>Mn</th><th>PPC</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p class="note">Valores em %, base seca. PPC é a perda por calcinação a 1.000 °C. CaO, MgO, Na₂O, K₂O e Cr₂O₃ ficaram em 0,13% ou menos; TiO₂ até 0,48%, no solo. Laudo de 05/01/2022, amostragem feita pelo cliente.</p>
+        </div>
+        <div class="panelbox">
+          <h3>Fe das amostras e referências brasileiras</h3>
+          <div class="bars" id="bars-fe"></div>
+          <p class="note">Referências do Sumário Mineral Brasileiro 2026 (ANM): teor médio do minério beneficiado produzido em 2025 e das reservas brasileiras.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="recursos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Recursos estimados · área norte</p>
+      <h2>10,4 milhões de toneladas no alvo das trincheiras</h2>
+      <p class="lede">O estudo calculou os recursos do alvo pelo método das seções geológicas, com as categorias do Comitê Brasileiro de Recursos e Reservas (CBRR), que segue os códigos canadense e australiano. A densidade usada foi de 2,8 t/m³. O resultado vale só para este alvo, não para a área inteira.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b class="fe">10,36<small>Mt</small></b><span>recurso total estimado no alvo da área norte</span></div>
+        <dl class="minis">
+          <div><dt>medido</dt><dd>0,99 Mt</dd></div>
+          <div><dt>indicado</dt><dd>0,51 Mt</dd></div>
+          <div><dt>inferido</dt><dd>8,86 Mt</dd></div>
+        </dl>
+        <ul class="facts-list" style="margin-top:20px">
+          <li><b>Medido e indicado:</b> a camada de 4,5 m vista nas trincheiras, dentro dos polígonos aflorante e extrapolado, com 100 m de influência por seção.</li>
+          <li><b>Inferido:</b> a camada continua em profundidade, como nas minas vizinhas. O estudo considera 104 m de pacote com metade de minério comercial, acima de 60% de Fe.</li>
+          <li><b>Mais profundidade, mais minério:</b> cada 10 m de camada contínua abaixo do triângulo superficial soma cerca de 437 mil t.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Composição dos 10,36 Mt</h3>
+        <div class="stack" id="stack" aria-hidden="true"></div>
+        <div class="stack-key" id="stack-key"></div>
+        <p class="note">Medido e indicado vêm das trincheiras. O inferido soma o triângulo de camada entre a superfície e a base, menos o medido e o indicado, e a continuação da camada em profundidade.</p>
+      </div>
+    </div>
+    <div class="sub">
+      <h3>Como o estudo chega ao recurso inferido</h3>
+      <p class="intro">Esquema da seção geológica 1, de noroeste para sudeste, fora de escala. O triângulo tem 272 m de base e 52 m de minério útil; multiplicado pelos 300 m de largura do corpo ao longo das três seções, dá 5,99 Mt.</p>
+      <figure class="figbox" style="background:var(--raise)">
+        <svg id="section-svg" viewBox="0 0 1000 430" role="img" aria-label="Esquema de uma seção de noroeste para sudeste. A camada de minério aflora no sudeste e mergulha 21 graus para noroeste. Perto da superfície fica a faixa de 4,5 m amostrada nas trincheiras. Entre a superfície e a base da camada forma-se um triângulo com 5,99 milhões de toneladas. Abaixo dele, a camada continua em faixas de 10 m, cada uma com cerca de 437 mil toneladas, até 100 m."></svg>
+      </figure>
+    </div>
+    <div class="sub">
+      <h3>Cálculo por seção</h3>
+      <p class="intro">Comprimento de cada seção dentro de cada polígono, vezes a espessura de 4,5 m, vezes 100 m de influência e 2,8 t/m³.</p>
+      <div class="scroll">
+        <table class="rt" id="tbl-sec">
+          <thead><tr><th>Seção</th><th class="l">Polígono</th><th>Comprimento</th><th>Área da seção</th><th>Volume</th><th>Massa</th></tr></thead>
+          <tbody></tbody>
+          <tfoot></tfoot>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sul">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Área sul · reconhecimento</p>
+      <h2>Blocos de minério sob um solo mais escuro</h2>
+      <p class="lede">Na área sul, o reconhecimento de campo mostrou blocos de minério de ferro espalhados pelo pasto, cortes de estrada em rocha de ferro e cristais de magnetita e martita. O minério coincide com manchas de solo mais escuro, que aparecem nas imagens de satélite sem mudança na vegetação. Duas amostras de rocha deram 61,5% e 52,2% de Fe.</p>
+    </div>
+    <figure class="pano">
+      <button type="button" aria-label="Ampliar foto"><img src="img/muro.jpg" alt="Encosta de pasto seco com um muro antigo de pedras escuras e mata ao fundo" loading="lazy" width="901" height="556"></button>
+      <figcaption>Vista do ponto DP1, no norte da área sul. O muro antigo da encosta foi feito com blocos de minério de ferro.</figcaption>
+    </figure>
+    <div class="pts" id="dp-cards"></div>
+
+    <div class="sub">
+      <h3>Rochas da área sul</h3>
+      <p class="intro">Certificado de análise da SGS Geosol, por fluorescência de raios X. O ferro vem expresso como Fe₂O₃; a coluna Fe converte o valor.</p>
+      <div class="labs">
+        <div class="scroll">
+          <table class="rt" id="tbl-sgs">
+            <thead><tr><th>Amostra</th><th class="l">Origem</th><th>Fe₂O₃</th><th>Fe</th><th>SiO₂</th><th>Al₂O₃</th><th>P₂O₅</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p class="note">Valores em %. Fe = Fe₂O₃ × 0,6994. CaO, MgO e Na₂O abaixo do limite de detecção; TiO₂ até 0,08%.</p>
+        </div>
+        <div class="panelbox">
+          <h3>Potencial dos polígonos de solo escuro</h3>
+          <div class="bars" id="bars-poly"></div>
+          <p class="note">Área de cada polígono × 5 m de espessura × 3,0 t/m³, parâmetros médios da região segundo o estudo. Total: 23,8 ha e 3,56 Mt.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Fotos da área sul</h3>
+      <p class="intro">Clique para ampliar.</p>
+      <div class="gallery" id="gallery-s"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="geologia">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Geologia regional</p>
+      <h2>Rochas de ferro na extensão sudoeste do Quadrilátero</h2>
+      <p class="lede">O mapa geológico do Serviço Geológico do Brasil (Folha Entre Rios, 1:100.000, 2013) coloca a área num terreno de granitos e gnaisses mesoarqueanos, de 2,8 a 3,2 bilhões de anos. Na mesma região ocorrem faixas de rochas parecidas com as do Grupo Minas, que guardam os itabiritos da Formação Cauê no Quadrilátero Ferrífero. As camadas de ferro do projeto se correlacionam com essas rochas.</p>
+    </div>
+    <div class="res">
+      <figure class="repfig">
+        <button type="button" class="pic" aria-label="Ampliar foto"><img src="img/hematita.jpg" alt="Mão segurando um fragmento de rocha avermelhada de hematita" loading="lazy" width="508" height="621"></button>
+        <figcaption>Amostra de mão de minério de ferro, principalmente hematita, coletada na estrada de acesso da área sul.</figcaption>
+      </figure>
+      <div class="finds" style="margin-top:0">
+        <div><b>Influência do Quadrilátero</b><span>Numa visão regional, as estruturas do Quadrilátero Ferrífero se estendem para sudoeste, onde fica o projeto.</span></div>
+        <div><b>Interseção de estruturas</b><span>A área fica no cruzamento de grandes feições tectônicas, o que o estudo vê como sinal de potencial também para outros metais.</span></div>
+        <div><b>Hematita e magnetita</b><span>Hematita nas trincheiras da área norte; na área sul, blocos com magnetita e martita, parte deles magnéticos.</span></div>
+        <div><b>Minas vizinhas na mesma rocha</b><span>Minas próximas produzem a partir de rochas semelhantes, como as duas fotografadas abaixo.</span></div>
+      </div>
+    </div>
+    <div class="mines" id="mines"></div>
+  </div>
+</section>
+
+<section class="sec" id="mercado">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Mercado e escoamento</p>
+      <h2>Minas Gerais produz 60% do minério de ferro do Brasil</h2>
+      <p class="lede">O Brasil produziu 468,8 milhões de toneladas de minério de ferro beneficiado em 2025, com 61,8% de Fe em média. Minas Gerais respondeu por 280,1 Mt. Segundo o estudo, minas vizinhas já manifestaram interesse em comprar o minério do projeto, e as estradas da região levam até a ferrovia que chega ao porto de Itaguaí (RJ).</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b class="fe">59,8<small>%</small></b><span>parte de Minas Gerais na produção brasileira de 2025</span></div>
+        <dl class="minis">
+          <div><dt>produção 2025</dt><dd>468,8 Mt</dd></div>
+          <div><dt>teor médio</dt><dd>61,8% Fe</dd></div>
+          <div><dt>até Itaguaí, linha reta</dt><dd>≈ 250 km</dd></div>
+        </dl>
+        <ul class="facts-list" style="margin-top:20px">
+          <li><b>Compradores na vizinhança:</b> oito minas de ferro num raio de 18 km, segundo o mapa do estudo. A mais próxima fica a cerca de 5 km.</li>
+          <li><b>Exportação:</b> pelo porto de Itaguaí, ligado por ferrovia ao interior de Minas.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Produção de minério de ferro beneficiado em 2025, em Mt</h3>
+        <div class="bars" id="bars-state"></div>
+        <h3 style="margin:26px 0 14px">Preço médio de exportação do minério de ferro, em US$ FOB por tonelada</h3>
+        <div class="bars" id="bars-price"></div>
+        <p class="note">Sumário Mineral Brasileiro 2026, capítulo do ferro, da ANM. Preço médio do minério não aglomerado exportado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="negocio">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Negócio</p>
+      <h2>Apresentação pela CSC</h2>
+      <p class="lede">A CSC apresenta o Projeto São Jorge. A identificação dos processos, o titular, a localização exata e as condições comerciais são enviados diretamente aos interessados, depois do acordo de confidencialidade.</p>
+    </div>
+    <div class="deal">
+      <div class="mandate">
+        <span class="k">Corretora</span>
+        <b class="big">CSC</b>
+        <p>Condições comerciais tratadas em reunião com a corretora.</p>
+        <span class="k" style="margin-top:6px">O dossiê inclui</span>
+        <ul>
+          <li>Números dos dois processos na ANM e identificação do titular</li>
+          <li>Estudo técnico completo do projeto, com 89 lâminas</li>
+          <li>Laudos da Fundação Gorceix e da SGS Geosol</li>
+          <li>Seções geológicas e tabelas do cálculo de recursos</li>
+          <li>Fotos das trincheiras e dos pontos de campo</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-bottom:14px">Trabalhos já feitos</h3>
+        <ol class="timeline">
+          <li><time>Campo</time><span><b>Trincheiras de T1 a T6</b> no flanco da elevação da área norte, com camadas in situ medidas.</span></li>
+          <li><time>Laboratório</time><span><b>Fundação Gorceix:</b> quatro amostras das trincheiras e do solo, laudo de janeiro de 2022.</span></li>
+          <li><time>Laboratório</time><span><b>SGS Geosol:</b> análise das rochas de ferro da área sul.</span></li>
+          <li><time>Geologia</time><span><b>Três seções geológicas</b> espaçadas de 100 m e dois polígonos de minério no alvo norte.</span></li>
+          <li><time>Campo</time><span><b>Reconhecimento da área sul</b> em seis pontos, com teste de magnetismo e mapeamento do solo escuro.</span></li>
+          <li class="now"><time>Estudo</time><span><b>Estimativa de recursos:</b> 10,36 Mt no alvo norte e 3,56 Mt de potencial na área sul.</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="terms">
+      <article><span class="n">01</span><h3>Acordo de confidencialidade</h3><p>Primeiro passo para receber a identificação dos processos, a localização exata e o dossiê.</p></article>
+      <article><span class="n">02</span><h3>Reunião com a corretora</h3><p>Condições comerciais e esclarecimento de dúvidas sobre o estudo.</p></article>
+      <article><span class="n">03</span><h3>Visita técnica</h3><p>As trincheiras estão abertas e a área sul tem acesso de carro. Melhor na estação seca, de maio a setembro.</p></article>
+      <article><span class="n">04</span><h3>Sondagem de confirmação</h3><p>O estudo indica furos e escavações mais profundas para comprovar a continuidade da camada, que sustenta o recurso inferido.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ficha">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Ficha técnica</p>
+      <h2>Dados do projeto</h2>
+    </div>
+    <div class="spec">
+      <dl>
+        <dt>Denominação</dt><dd>Projeto São Jorge</dd>
+        <dt>Substância</dt><dd>Minério de ferro: hematita; magnetita e martita na área sul</dd>
+        <dt>Localização</dt><dd>Entre Passa Tempo e Desterro de Entre Rios, MG</dd>
+        <dt>Áreas</dt><dd>Norte ≈ 265 ha e Sul 418,32 ha; total ≈ 684 ha</dd>
+        <dt>Terreno</dt><dd>Fazenda de 301 ha do mesmo titular, sobre o alvo norte</dd>
+        <dt>Altitude</dt><dd>1.010 a 1.090 m</dd>
+        <dt>Acesso</dt><dd>≈ 150 km de Belo Horizonte por estrada</dd>
+        <dt>Distâncias</dt><dd>7 km de Desterro de Entre Rios, 13 km de Passa Tempo, em linha reta</dd>
+        <dt>Escoamento</dt><dd>Estradas até a ferrovia para o porto de Itaguaí (RJ)</dd>
+        <dt>Corretora</dt><dd>CSC</dd>
+      </dl>
+      <dl>
+        <dt>Trincheiras</dt><dd>T1 a T6, no flanco da elevação da área norte</dd>
+        <dt>Camada</dt><dd>N30°E, mergulho 21° NW; 4,5 m de espessura média</dd>
+        <dt>Teor nas trincheiras</dt><dd>60,1 a 66,9% Fe (Fundação Gorceix, jan/2022)</dd>
+        <dt>Contaminantes</dt><dd>SiO₂ 0,9 a 11,8%; P 0,018 a 0,078%</dd>
+        <dt>Medido + indicado</dt><dd>1,51 Mt (0,99 + 0,51)</dd>
+        <dt>Inferido</dt><dd>8,86 Mt; total no alvo norte 10,36 Mt</dd>
+        <dt>Densidade</dt><dd>2,8 t/m³ na área norte; 3,0 t/m³ na área sul</dd>
+        <dt>Área sul</dt><dd>3,56 Mt de potencial em 5 polígonos, 23,8 ha</dd>
+        <dt>Rocha da área sul</dt><dd>87,9% Fe₂O₃, ≈ 61,5% Fe (SGS Geosol)</dd>
+        <dt>Sondagem</dt><dd>Não realizada; recomendada pelo estudo</dd>
+      </dl>
+    </div>
+    <div class="sources">
+      <div>
+        <h3>Fontes</h3>
+        <ul>
+          <li>Estudo técnico "Projeto São Jorge", apresentação de 89 lâminas com localização, geologia, trincheiras, seções e cálculo de recursos.</li>
+          <li>Teores: laudo da Fundação Gorceix, Departamento de Análises e Inovações, de 05/01/2022, e certificado de análises da SGS Geosol, reproduzidos no estudo.</li>
+          <li>Geologia: Mapa Geológico Folha Entre Rios, 1:100.000, Serviço Geológico do Brasil (CPRM), 2013, citado no estudo.</li>
+          <li>Categorias de recursos: Comitê Brasileiro de Recursos e Reservas (CBRR), citado no estudo.</li>
+          <li>Mercado: Sumário Mineral Brasileiro 2026, capítulo do ferro, ANM.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sobre os números</h3>
+        <p>Recursos e potenciais são as estimativas do estudo do projeto, a partir de trincheiras, mapeamento de campo e análises de superfície. Não há sondagem. O recurso inferido supõe que a camada continue em profundidade com 104 m de pacote e metade de minério útil, o que o próprio estudo diz que só furos e escavações mais profundas podem comprovar. Na área sul, os 3,56 Mt multiplicam a área do solo escuro por 5 m e 3,0 t/m³.</p>
+        <p>A planta é um esquema desenhado sobre as imagens de satélite do estudo, com erro de algumas dezenas de metros, e não substitui a poligonal oficial. As distâncias partem do centro das duas áreas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Fale com a corretora</h2>
+      <p>Para assinar o acordo de confidencialidade, receber o dossiê ou agendar uma visita.</p>
+      <dl class="contact">
+        <dt>Corretor</dt><dd>Sandoval Carvalho, corretor de substâncias minerais</dd>
+        <dt>Telefone</dt><dd id="ct-phone">(31) 99236-5122</dd>
+        <dt>E-mail</dt><dd id="ct-mail">sandovalcarvalho10@gmail.com</dd>
+        <dt>Empresa</dt><dd>CSC · CNPJ 32.750.851/0001-48 · Congonhas, MG</dd>
+      </dl>
+    </div>
+    <div class="ctas" style="margin-top:0">
+      <button class="btn primary" type="button" id="copy-phone">Copiar telefone</button>
+      <button class="btn ghost" type="button" id="copy-mail">Copiar e-mail</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Projeto São Jorge · Passa Tempo e Desterro de Entre Rios, MG</span><span>Material de apresentação. Dados do estudo técnico do projeto e do Sumário Mineral Brasileiro 2026.</span></div></footer>
+
+<div class="tip" id="tip" hidden></div>
+<dialog class="lb" id="lb"><button type="button" id="lb-close">Fechar</button><img id="lb-img" alt=""><p id="lb-cap"></p></dialog>
+<script>
+{
+const G={"NORTH":[[8,3178],[1695,3186],[1701,2973],[1736,2957],[1744,2703],[1769,2654],[1769,2416],[1925,2408],[1941,2269],[2047,2260],[2072,2203],[2121,2121],[2211,2105],[2228,1998],[2260,1925],[2301,1818],[0,1818]],"SOUTH":[[0,1818],[2285,1818],[2285,0],[0,0]],"FARM":[[40,2100],[96,2241],[209,2252],[1620,3206],[1701,2973],[1736,2957],[1744,2703],[1769,2654],[1769,2416],[1925,2408],[1941,2269],[2047,2260],[2072,2203],[2121,2121],[2211,2105],[2228,1998],[2260,1925],[2301,1818],[2298,1778],[1902,1112],[1293,1214]],"DARK":[[[397,1473],[510,1423],[727,1214],[697,1189],[694,1123],[714,1006],[677,1011],[619,1036],[610,1098],[657,1123],[631,1219],[427,1231],[319,1281],[314,1356],[380,1376]],[[23,1193],[193,1203],[277,1131],[344,1089],[394,1126],[430,1026],[344,1036],[210,1064],[52,1131]],[[352,831],[514,859],[574,806],[564,739],[485,664],[674,542],[610,505],[340,485],[270,592],[427,702],[360,739]],[[569,335],[744,327],[886,272],[1014,17],[947,12],[877,118],[727,75],[754,135],[677,280]]],"DP":{"DP1":[864,1740],"DP2":[887,1646],"DP3":[777,1256],"DP4":[627,1199],"DP5":[744,1179],"DP6":[837,1306]},"YEL":[[1311,2756],[1334,2801],[1380,2821],[1429,2830],[1492,2829],[1537,2815],[1576,2780],[1588,2724],[1593,2661],[1583,2598],[1555,2546],[1509,2514],[1471,2518],[1436,2542],[1401,2584],[1366,2626],[1332,2668],[1313,2714]],"BLU":[[1261,2794],[1278,2854],[1317,2888],[1366,2899],[1429,2892],[1478,2871],[1527,2843],[1572,2808],[1588,2773],[1591,2710],[1597,2647],[1583,2584],[1548,2538],[1499,2500],[1457,2508],[1415,2528],[1359,2570],[1303,2633],[1264,2682],[1259,2731]],"SEC":[[[1390,2914],[1614,2639]],[[1292,2888],[1583,2528]],[[1219,2816],[1495,2473]]],"TR":{"Lage":[1402,2731],"T6":[1534,2731],"T1":[1455,2647],"T4":[1508,2534]}};
+const $=s=>document.querySelector(s);
+const clamp=(v,a,b)=>v<a?a:v>b?b:v;
+const nf=(v,d=0)=>Number(v).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const NS='vector-effect="non-scaling-stroke"';
+
+/* copiar contato */
+function copyBtn(btn,text,srcSel,label,done){
+  btn.addEventListener('click',()=>{
+    const ok=()=>{btn.textContent=done;setTimeout(()=>btn.textContent=label,2200)};
+    const fb=()=>{const r=document.createRange();r.selectNodeContents($(srcSel));const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Texto selecionado, use Ctrl+C';setTimeout(()=>btn.textContent=label,3000)};
+    try{navigator.clipboard.writeText(text).then(ok,fb)}catch(e){fb()}
+  });
+}
+copyBtn($('#copy-mail'),'sandovalcarvalho10@gmail.com','#ct-mail','Copiar e-mail','E-mail copiado');
+copyBtn($('#copy-phone'),'(31) 99236-5122','#ct-phone','Copiar telefone','Telefone copiado');
+
+/* dica flutuante */
+const tip=$('#tip');
+function showTip(x,y,strong,subs){tip.textContent='';const s=document.createElement('strong');s.textContent=strong;tip.appendChild(s);(subs||[]).forEach(t=>{const p=document.createElement('span');p.textContent=t;tip.appendChild(p)});tip.style.left=clamp(x,150,innerWidth-150)+'px';tip.style.top=y+'px';tip.hidden=false}
+function hideTip(){tip.hidden=true}
+function wireTips(svg,INFO){
+  svg.addEventListener('pointermove',e=>{const k=e.target.dataset&&e.target.dataset.k;if(k&&INFO[k]){const v=INFO[k];showTip(e.clientX,e.clientY,v[0],v.slice(1))}else hideTip()});
+  svg.addEventListener('pointerleave',hideTip);
+  svg.addEventListener('focusin',e=>{const k=e.target.dataset.k;if(k&&INFO[k]){const r=e.target.getBoundingClientRect(),v=INFO[k];showTip(r.left+r.width/2,r.top,v[0],v.slice(1))}});
+  svg.addEventListener('focusout',hideTip);
+}
+
+/* ===== planta geral, em metros a partir do canto sudoeste da área sul ===== */
+const H=3300,Y=y=>H-y;
+const pts=a=>a.map(p=>p[0]+','+Y(p[1])).join(' ');
+const T=(x,y,t,a='start',sz=110,w=600,fill='var(--ink)')=>`<text x="${x}" y="${Y(y)}" text-anchor="${a}" font-size="${sz}" font-weight="${w}" fill="${fill}" paint-order="stroke" stroke="var(--raise)" stroke-width="22" stroke-linejoin="round">${t}</text>`;
+const INFO={};
+let s='';
+/* grade de 500 m */
+let g='';for(let x=0;x<=2500;x+=500)g+=`<line x1="${x}" x2="${x}" y1="${Y(3350)}" y2="${Y(-150)}" stroke="var(--rule-2)" stroke-width="1" ${NS}/>`;
+for(let y=0;y<=3000;y+=500)g+=`<line x1="-120" x2="2450" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--rule-2)" stroke-width="1" ${NS}/>`;
+s+=`<g pointer-events="none">${g}</g>`;
+/* áreas, por baixo das outras camadas */
+INFO.an=['Área norte','≈ 265 ha','Parte de um processo minerário maior'];
+INFO.as=['Área sul','418,32 ha','Retângulo de 2,3 por 1,8 km'];
+s+=`<g><polygon points="${pts(G.NORTH)}" fill="transparent" data-k="an"/><polygon points="${pts(G.SOUTH)}" fill="transparent" data-k="as"/></g>`;
+/* fazenda */
+INFO.faz=['Fazenda do titular','301 ha, contorno aproximado do estudo','Cobre o centro das duas áreas e o alvo das trincheiras'];
+s+=`<g class="lay" data-g="faz"><polygon points="${pts(G.FARM)}" fill="var(--farm)" fill-opacity=".1" stroke="var(--farm)" stroke-width="2.5" stroke-dasharray="10 7" ${NS} data-k="faz"/></g>`;
+/* solo escuro da área sul */
+const POLY=[
+  {n:'Polígono 3',a:62315,t:934725,p:0},{n:'Polígono 4',a:34336,t:515040,p:1},{n:'Polígono 2',a:76162,t:1142430,p:2},{n:'Polígono 5',a:52902,t:793530,p:3}
+];
+/* o primeiro contorno do estudo junta os polígonos 1 e 3: separa o apêndice sul */
+const D0=G.DARK[0];
+const SPLIT=[D0.slice(0,3).concat(D0.slice(10)),D0.slice(2,11)];
+const DARKS=[SPLIT[0],SPLIT[1],G.DARK[1],G.DARK[2],G.DARK[3]];
+const DN=[['Polígono 3','62.315 m²','≈ 935 mil t'],['Polígono 1','11.904 m²','≈ 179 mil t'],['Polígono 4','34.336 m²','≈ 515 mil t'],['Polígono 2','76.162 m²','≈ 1,14 Mt'],['Polígono 5','52.902 m²','≈ 794 mil t']];
+let sd='';
+DARKS.forEach((p,i)=>{INFO['d'+i]=[DN[i][0]+' · solo escuro',DN[i][1]+', potencial '+DN[i][2],'5 m de espessura e 3,0 t/m³, segundo o estudo'];
+  sd+=`<polygon points="${pts(p)}" fill="var(--ore)" fill-opacity=".55" stroke="var(--ore)" stroke-width="1.5" ${NS} data-k="d${i}"/>`});
+/* pontos de campo */
+const DPI={DP1:'Topo de colina no extremo norte. Vista para a mina vizinha ao sul e muro de blocos de minério.',DP2:'Corte de estrada em rocha de ferro; hematita e cubos de magnetita e martita.',DP3:'Blocos de minério no pasto, alguns magnéticos; começa o solo escuro.',DP4:'Topo do morro de solo escuro, rocha rica em ferro; camada leste-oeste, mergulho 19° para sul.',DP5:'Solo claro, poucos blocos laminados; vista da mina vizinha ao sul.'};
+const dia=(x,y,r,k)=>`<path d="M${x} ${Y(y)-r} L${x+r} ${Y(y)} L${x} ${Y(y)+r} L${x-r} ${Y(y)} Z" fill="var(--raise)" stroke="var(--ink)" stroke-width="2" ${NS} data-k="${k}" tabindex="0"/>`;
+Object.entries(DPI).forEach(([k,v])=>{INFO[k]=['Ponto '+k,v]});
+let sp='';['DP1','DP2','DP3','DP4','DP5'].forEach(k=>{const p=G.DP[k];sp+=dia(p[0],p[1],34,k)});
+s+=`<g class="lay" data-g="sul">${sd}${sp}`
+  +`<line x1="${G.DP.DP1[0]+60}" y1="${Y(G.DP.DP1[1]+10)}" x2="1150" y2="${Y(1690)}" stroke="var(--ink-3)" stroke-width="1.5" ${NS} pointer-events="none"/>`
+  +T(1170,1660,'Pontos de campo','start',96,600)+T(1170,1555,'DP1 a DP5','start',84,500,'var(--ink-3)')
+  +`<line x1="1040" y1="${Y(300)}" x2="880" y2="${Y(190)}" stroke="var(--ink-3)" stroke-width="1.5" ${NS} pointer-events="none"/>`
+  +T(1060,300,'Solo escuro','start',96,600,'var(--ore)')+T(1060,200,'com blocos de minério','start',84,500,'var(--ink-3)')
+  +`</g>`;
+/* contorno das áreas */
+s+=`<g pointer-events="none"><polygon points="${pts(G.NORTH)}" fill="none" stroke="var(--ink)" stroke-width="3" ${NS}/><polygon points="${pts(G.SOUTH)}" fill="none" stroke="var(--ink)" stroke-width="3" ${NS}/></g>`;
+s+=`<g pointer-events="none">${T(110,3035,'ÁREA NORTE','start',118,700)}${T(110,2905,'≈ 265 ha','start',92,500,'var(--ink-2)')}${T(1630,560,'ÁREA SUL','start',118,700)}${T(1630,430,'418 ha','start',92,500,'var(--ink-2)')}</g>`;
+/* alvo norte */
+INFO.blu=['Polígono extrapolado','≈ 10 ha · base do recurso indicado','Minério logo abaixo da superfície'];
+INFO.yel=['Polígono aflorante','≈ 6,6 ha · base do recurso medido','Minério na superfície e nas trincheiras'];
+INFO.rid=['Elevação alongada SW-NE','Estrutura mapeada pelo estudo','A forma do morro segue a estrutura da jazida'];
+const TRI={Lage:'Laje, ponto marcado no estudo',T1:'Trincheira 1 · 60,3 e 66,9% Fe',T4:'Trincheira 4',T6:'Trincheira 6, no flanco da elevação'};
+Object.entries(TRI).forEach(([k,v])=>INFO['t'+k]=[v,'Alvo da área norte']);
+let sn=`<line x1="734" y1="${Y(2118)}" x2="1581" y2="${Y(2786)}" stroke="var(--mark)" stroke-width="3" stroke-dasharray="14 10" ${NS}/><line x1="734" y1="${Y(2118)}" x2="1581" y2="${Y(2786)}" stroke="transparent" stroke-width="40" data-k="rid"/>`;
+sn+=`<polygon points="${pts(G.BLU)}" fill="var(--mark)" fill-opacity=".2" stroke="var(--mark)" stroke-width="2" stroke-dasharray="6 5" ${NS} data-k="blu"/>`;
+sn+=`<polygon points="${pts(G.YEL)}" fill="var(--mark)" fill-opacity=".7" stroke="var(--mark)" stroke-width="2" ${NS} data-k="yel"/>`;
+Object.entries(G.TR).forEach(([k,p])=>{sn+=`<rect x="${p[0]-22}" y="${Y(p[1])-22}" width="44" height="44" fill="var(--pit)" stroke="var(--ink)" stroke-width="1.5" ${NS} data-k="t${k}" tabindex="0"/>`});
+sn+=`<line x1="1235" y1="${Y(2775)}" x2="1300" y2="${Y(2735)}" stroke="var(--ink-3)" stroke-width="1.5" ${NS} pointer-events="none"/>`;
+sn+=`<g pointer-events="none">${T(1215,2770,'Alvo das trincheiras','end',96,600,'var(--mark)')}${T(1215,2670,'10,4 Mt estimadas','end',84,500,'var(--ink-3)')}</g>`;
+s+=`<g class="lay" data-g="norte">${sn}</g>`;
+/* norte e escala */
+s+=`<g pointer-events="none" transform="translate(2330,${Y(3120)})"><path d="M0 -130 L48 35 L0 8 L-48 35 Z" fill="var(--ink)"/><text y="-160" font-size="96" font-weight="600" text-anchor="middle" fill="var(--ink)">N</text></g>`;
+const SX=1700,SY=Y(-150);
+s+=`<g pointer-events="none"><rect x="${SX}" y="${SY}" width="250" height="28" fill="var(--ink)"/><rect x="${SX+250}" y="${SY}" width="250" height="28" fill="var(--raise)" stroke="var(--ink)" stroke-width="1" ${NS}/><text x="${SX}" y="${SY+112}" font-size="72" fill="var(--ink-2)" text-anchor="middle">0</text><text x="${SX+250}" y="${SY+112}" font-size="72" fill="var(--ink-2)" text-anchor="middle">250</text><text x="${SX+500}" y="${SY+112}" font-size="72" fill="var(--ink-2)" text-anchor="middle">500 m</text></g>`;
+/* legenda */
+let ly=1420;const LX=-2040;
+const key=(sw,t)=>{const r=sw(LX,Y(ly))+`<text x="${LX+150}" y="${Y(ly)+28}" font-size="84" fill="var(--ink-2)">${t}</text>`;ly-=150;return r};
+s+=`<g pointer-events="none">`
+ +key((x,y)=>`<rect x="${x}" y="${y-36}" width="100" height="72" fill="none" stroke="var(--ink)" stroke-width="3" ${NS}/>`,'Área de direito minerário')
+ +key((x,y)=>`<rect x="${x}" y="${y-36}" width="100" height="72" fill="var(--mark)" fill-opacity=".7"/>`,'Minério aflorante')
+ +key((x,y)=>`<rect x="${x}" y="${y-36}" width="100" height="72" fill="var(--mark)" fill-opacity=".2" stroke="var(--mark)" stroke-width="2" stroke-dasharray="6 5" ${NS}/>`,'Minério extrapolado')
+ +key((x,y)=>`<rect x="${x+28}" y="${y-22}" width="44" height="44" fill="var(--pit)" stroke="var(--ink)" stroke-width="1.5" ${NS}/>`,'Trincheira')
+ +key((x,y)=>`<rect x="${x}" y="${y-36}" width="100" height="72" fill="var(--ore)" fill-opacity=".55"/>`,'Solo escuro com blocos de minério')
+ +key((x,y)=>`<path d="M${x+50} ${y-34} L${x+84} ${y} L${x+50} ${y+34} L${x+16} ${y} Z" fill="var(--raise)" stroke="var(--ink)" stroke-width="2" ${NS}/>`,'Ponto de campo')
+ +key((x,y)=>`<line x1="${x}" x2="${x+100}" y1="${y}" y2="${y}" stroke="var(--mark)" stroke-width="3" stroke-dasharray="14 10" ${NS}/>`,'Elevação mapeada')
+ +key((x,y)=>`<rect x="${x}" y="${y-36}" width="100" height="72" fill="var(--farm)" fill-opacity=".1" stroke="var(--farm)" stroke-width="2.5" stroke-dasharray="10 7" ${NS}/>`,'Fazenda do titular')
+ +`</g>`;
+/* situação regional: km a partir do centro das duas áreas */
+const K=62,ix=k=>-1150+(k+4.5)*K,iy=k=>2480+(k-2)*K;
+let si=`<rect x="-2110" y="${Y(3360)}" width="1940" height="1660" rx="12" fill="var(--panel)" stroke="var(--rule)" stroke-width="1" ${NS}/>`;
+si+=`<text x="-2050" y="${Y(3250)}" font-size="84" font-weight="600" fill="var(--ink-2)">Situação regional</text>`;
+const ROAD=[[-19.1,12.6],[-14.6,9.9],[-12.7,7.5],[-10.4,5.4],[-7.4,5.4],[-4.5,7.2],[-2.8,6.4],[-0.4,4.7],[2.1,4.7],[5.6,4.5],[8.8,4.7]].filter(p=>p[0]>-15.6);
+si+=`<polyline points="${ROAD.map(p=>ix(p[0])+','+Y(iy(p[1]))).join(' ')}" fill="none" stroke="var(--ink-3)" stroke-width="2.5" ${NS}/>`;
+si+=`<text x="${ix(-3.3)}" y="${Y(iy(7.8))}" font-size="66" fill="var(--ink-3)">MG-270</text>`;
+const TOWN=[['Passa Tempo',-11.5,5.6,'middle',-11.5,6.6],['Desterro de Entre Rios',5.6,4.6,'end',6.3,3.0]];
+TOWN.forEach(t=>{si+=`<circle cx="${ix(t[1])}" cy="${Y(iy(t[2]))}" r="20" fill="var(--ink-2)"/><text x="${ix(t[4])}" y="${Y(iy(t[5]))}" text-anchor="${t[3]}" font-size="72" fill="var(--ink-2)">${t[0]}</text>`});
+const MINES=[['Mina J. Mendes',5.7,10.3],['Mina Ferrous',7.5,9.3],['Mina Morro do Ferro',-16.4,-6.3],['Mina sem nome no estudo',-11.2,-5.7],['Mina sem nome no estudo',-8.9,-3.9],['Mina sem nome no estudo',-6.8,-5.7],['Mina sem nome no estudo',0.2,-5.5],['Mina sem nome no estudo',0.9,-4.7]];
+MINES.forEach((m,i)=>{const d=Math.hypot(m[1],m[2]);INFO['m'+i]=[m[0],'Mina de ferro marcada no mapa do estudo','≈ '+Math.round(d)+' km do centro do projeto'];
+  si+=`<rect x="${ix(m[1])-22}" y="${Y(iy(m[2]))-22}" width="44" height="44" fill="var(--pit)" stroke="var(--ink)" stroke-width="1.5" ${NS} transform="rotate(45 ${ix(m[1])} ${Y(iy(m[2]))})" data-k="m${i}" tabindex="0"/>`});
+si+=`<text x="${ix(5.7)}" y="${Y(iy(11.6))}" text-anchor="middle" font-size="66" fill="var(--ink-2)">J. Mendes e Ferrous</text>`;
+si+=`<text x="${ix(-5.2)}" y="${Y(iy(-7.9))}" text-anchor="middle" font-size="66" fill="var(--ink-2)">minas de ferro vizinhas</text>`;
+/* o projeto no quadro */
+const toKm=p=>[(p[0]-1150)/1000,(p[1]-1600)/1000];
+const ipts=a=>a.map(p=>{const k=toKm(p);return ix(k[0])+','+Y(iy(k[1]))}).join(' ');
+INFO.pj=['Projeto São Jorge','Duas áreas, ≈ 684 ha'];
+si+=`<polygon points="${ipts(G.NORTH)}" fill="var(--mark)" fill-opacity=".85" stroke="var(--ink)" stroke-width="1.5" ${NS} data-k="pj" tabindex="0"/><polygon points="${ipts(G.SOUTH)}" fill="var(--mark)" fill-opacity=".85" stroke="var(--ink)" stroke-width="1.5" ${NS} data-k="pj"/>`;
+si+=`<text x="${ix(1.6)}" y="${Y(iy(-0.4))}" font-size="72" font-weight="600" fill="var(--mark)">São Jorge</text>`;
+/* setas para BH e Lafaiete */
+si+=`<g pointer-events="none"><path d="M-290 ${Y(3150)} l70 -70 m0 0 l-44 0 m44 0 l0 44" fill="none" stroke="var(--ink-3)" stroke-width="2.5" ${NS}/><text x="-310" y="${Y(3150)}" text-anchor="end" font-size="64" fill="var(--ink-3)">BH · 150 km por estrada</text></g>`;
+si+=`<rect x="-700" y="${Y(1790)}" width="310" height="12" fill="var(--ink-2)"/><text x="-375" y="${Y(1790)+14}" font-size="60" fill="var(--ink-3)">5 km</text>`;
+s+=`<g class="lay" data-g="situ">${si}</g>`;
+/* seta da mina vizinha ao sul */
+s+=`<g class="lay" data-g="situ" pointer-events="none"><line x1="820" y1="${Y(-20)}" x2="820" y2="${Y(-300)}" stroke="var(--ink-3)" stroke-width="2.5" ${NS}/><path d="M780 ${Y(-240)} L820 ${Y(-310)} L860 ${Y(-240)}" fill="none" stroke="var(--ink-3)" stroke-width="2.5" ${NS}/>${T(770,-250,'mina vizinha a ≈ 5 km','end',78,500,'var(--ink-3)')}</g>`;
+
+const svg=$('#plan-svg');svg.innerHTML=s;wireTips(svg,INFO);
+document.querySelectorAll('.layers .chip').forEach(b=>b.addEventListener('click',()=>{
+  const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+  svg.querySelectorAll(`[data-g="${b.dataset.l}"]`).forEach(x=>x.classList.toggle('off',!on));
+}));
+if(matchMedia('(hover:none)').matches){$('#plan-hint').textContent='Toque nas formas'}
+
+/* ===== detalhe do alvo norte ===== */
+{
+const X0=1180,Y1=2960,SC=1000/620;
+const dx=x=>(x-X0)*SC,dy=y=>(Y1-y)*SC;
+const dp=a=>a.map(p=>dx(p[0])+','+dy(p[1])).join(' ');
+const TT=(x,y,t,a='start',sz=26,w=600,fill='var(--ink)')=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="${sz}" font-weight="${w}" fill="${fill}" paint-order="stroke" stroke="var(--raise)" stroke-width="6" stroke-linejoin="round">${t}</text>`;
+const I={};
+let d='';
+for(let x=1200;x<=1800;x+=100)d+=`<line x1="${dx(x)}" x2="${dx(x)}" y1="0" y2="900" stroke="var(--rule-2)" stroke-width="1"/>`;
+for(let y=2400;y<=2900;y+=100)d+=`<line x1="0" x2="1000" y1="${dy(y)}" y2="${dy(y)}" stroke="var(--rule-2)" stroke-width="1"/>`;
+/* limite leste da área norte */
+const east=G.NORTH.filter(p=>p[1]>2300&&p[1]<3000);
+d+=`<polyline points="${dp(east)}" fill="none" stroke="var(--ink)" stroke-width="2.5"/>`+TT(dx(1690),30,'limite leste da área norte','end',20,500,'var(--ink-3)');
+I.blu=['Polígono extrapolado','≈ 10 ha · base do recurso indicado','Seções de 355, 477 e 363 m'];
+I.yel=['Polígono aflorante','≈ 6,6 ha · base do recurso medido','Seções de 221, 361 e 207 m'];
+d+=`<polygon points="${dp(G.BLU)}" fill="var(--mark)" fill-opacity=".16" stroke="var(--mark)" stroke-width="2" stroke-dasharray="7 5" data-k="blu"/>`;
+d+=`<polygon points="${dp(G.YEL)}" fill="var(--mark)" fill-opacity=".42" stroke="var(--mark)" stroke-width="2" data-k="yel"/>`;
+const SL=[['Seção 1','221 m no aflorante · 355 m no extrapolado'],['Seção 2','361 m no aflorante · 477 m no extrapolado'],['Seção 3','207 m no aflorante · 363 m no extrapolado']];
+G.SEC.forEach((l,i)=>{I['s'+i]=[SL[i][0],SL[i][1],'Espaçamento de 100 m entre seções'];
+  d+=`<line x1="${dx(l[0][0])}" y1="${dy(l[0][1])}" x2="${dx(l[1][0])}" y2="${dy(l[1][1])}" stroke="var(--water)" stroke-width="3"/><line x1="${dx(l[0][0])}" y1="${dy(l[0][1])}" x2="${dx(l[1][0])}" y2="${dy(l[1][1])}" stroke="transparent" stroke-width="18" data-k="s${i}"/>`;
+  d+=TT(dx(l[0][0])-6,dy(l[0][1])-10,String(i+1),'end',26,700,'var(--water)')});
+/* direção e mergulho: N30E, mergulho 21 NW */
+const sym=(x,y)=>{const L=34,a=30*Math.PI/180,ux=Math.sin(a),uy=-Math.cos(a);const x1=x-ux*L,y1=y-uy*L,x2=x+ux*L,y2=y+uy*L;const tx=-Math.cos(a)*14,ty=-Math.sin(a)*14;
+  return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--ink)" stroke-width="3"/><line x1="${x}" y1="${y}" x2="${x+tx}" y2="${y+ty}" stroke="var(--ink)" stroke-width="3"/><text x="${x+tx-6}" y="${y+ty-4}" font-size="20" text-anchor="end" fill="var(--ink)" font-weight="600">21°</text>`};
+[[1300,2780],[1420,2800],[1330,2690],[1460,2700],[1560,2650],[1400,2600],[1520,2560],[1600,2780]].forEach(p=>{d+=sym(dx(p[0]),dy(p[1]))});
+const TRD={Lage:['Laje','Ponto marcado no estudo, no topo do alvo'],T1:['Trincheira 1','Amostras com 60,3% e 66,9% de Fe'],T4:['Trincheira 4','Blocos de minério no talude'],T6:['Trincheira 6','No flanco da elevação, vista para sudeste']};
+Object.entries(G.TR).forEach(([k,p])=>{I['t'+k]=TRD[k];d+=`<rect x="${dx(p[0])-11}" y="${dy(p[1])-11}" width="22" height="22" fill="var(--pit)" stroke="var(--ink)" stroke-width="2" data-k="t${k}" tabindex="0"/>`+TT(dx(p[0])+16,dy(p[1])+8,k==='Lage'?'Laje':k,'start',24,700)});
+/* legenda e escala */
+d+=`<g pointer-events="none">`+TT(30,840,'Direção N30°E · mergulho 21° NW','start',22,600,'var(--ink-2)')
+ +`<rect x="700" y="850" width="${100*SC}" height="10" fill="var(--ink)"/>`+TT(700+100*SC+10,862,'100 m','start',20,500,'var(--ink-2)')
+ +`<g transform="translate(60,80)"><path d="M0 -40 L16 12 L0 3 L-16 12 Z" fill="var(--ink)"/><text y="-50" font-size="26" font-weight="600" text-anchor="middle" fill="var(--ink)">N</text></g></g>`;
+const ds=$('#detail-svg');ds.innerHTML=d;wireTips(ds,I);
+}
+
+/* cartões das trincheiras */
+$('#trench-cards').innerHTML=[
+ ['Trincheira 1','60,3% e 66,9% Fe','Duas amostras analisadas; a amostra HD tem só 0,89% de sílica.'],
+ ['Trincheira 2','60,1% Fe','Parede alta com blocos de minério e solo vermelho.'],
+ ['Trincheira 3','Minério friável','O estudo descreve como rico em manganês; não há análise desta trincheira.'],
+ ['Trincheiras 4 e 6','Flanco da elevação','Blocos de minério no talude e camadas mergulhando para noroeste.']
+].map(c=>`<article><span class="tag"><i style="background:var(--pit);border:1px solid var(--ink)"></i>${c[1]}</span><h3>${c[0]}</h3><p>${c[2]}</p></article>`).join('');
+
+/* Gorceix */
+const GOR=[['259','Trincheira 1',60.34,7.98,1.88,'0,052','0,02',3.36],['259 B','Trincheira 1, amostra HD',66.90,0.89,1.56,'0,078','0,02',1.15],['260','Trincheira 2',60.14,11.77,0.60,'0,018','0,02',1.15],['260','Solo laterítico',26.97,47.11,7.48,'0,030','0,02',6.21]];
+$('#tbl-gorceix tbody').innerHTML=GOR.map(r=>`<tr><td>${r[0]}</td><td class="l">${r[1]}</td><td class="${r[2]>50?'hl':''}">${nf(r[2],2)}</td><td>${nf(r[3],2)}</td><td>${nf(r[4],2)}</td><td>${r[5]}</td><td>${r[6]}</td><td>${nf(r[7],2)}</td></tr>`).join('');
+const bar=(name,sub,segs,max,val)=>`<div class="brow"><span class="n">${name}${sub?`<small>${sub}</small>`:''}</span><span class="t">${segs.map(x=>`<i style="width:${x[0]/max*100}%;background:${x[1]}"></i>`).join('')}</span><span class="v">${val}</span></div>`;
+$('#bars-fe').innerHTML=[
+ ['Trincheira 1, HD','Gorceix',66.9,'var(--mark)'],['Trincheira 1','Gorceix',60.34,'var(--mark)'],['Trincheira 2','Gorceix',60.14,'var(--mark)'],['Rocha da área sul','SGS Geosol, amostra 03',61.48,'var(--ore)'],['Produção brasileira','média de 2025',61.8,'var(--ink-3)'],['Reservas brasileiras','média',40.2,'var(--ink-3)']
+].map(r=>bar(r[0],r[1],[[r[2],r[3]]],70,nf(r[2],1)+'% Fe')).join('');
+
+/* áreas */
+$('#bars-area').innerHTML=[['Área sul','processo inteiro',418.32,'var(--mark)'],['Área norte','parte de um processo',265,'var(--mark)'],['Fazenda do titular','contorno aproximado',301,'var(--farm)']].map(r=>bar(r[0],r[1],[[r[2],r[3]]],420,nf(r[2],r[2]%1?2:0)+' ha')).join('');
+
+/* recursos */
+const STK=[['Medido','0,99 Mt',0.99414,'var(--mark)'],['Indicado','0,51 Mt',0.51156,'color-mix(in srgb,var(--mark) 60%,var(--raise))'],['Inferido · triângulo','4,49 Mt',4.487483,'color-mix(in srgb,var(--mark) 32%,var(--raise))'],['Inferido · em profundidade','4,37 Mt',4.368,'color-mix(in srgb,var(--mark) 14%,var(--raise))']];
+$('#stack').innerHTML=STK.map(r=>`<i style="width:${r[2]/10.361183*100}%;background:${r[3]}"></i>`).join('');
+$('#stack-key').innerHTML=STK.map(r=>`<div style="--c:${r[3]}"><b>${r[1]}</b><span>${r[0]}</span></div>`).join('');
+const SEC=[['1','Aflorante',221,994.5,99450,278460],['2','Aflorante',361,1624.5,162450,454860],['3','Aflorante',207,931.5,93150,260820],['1','Extrapolado',355,1597.5,159750,447300],['2','Extrapolado',477,2146.5,214650,601020],['3','Extrapolado',363,1633.5,163350,457380]];
+$('#tbl-sec tbody').innerHTML=SEC.map(r=>`<tr><td>${r[0]}</td><td class="l">${r[1]}</td><td>${r[2]} m</td><td>${nf(r[3],1)} m²</td><td>${nf(r[4])} m³</td><td>${nf(r[5])} t</td></tr>`).join('');
+$('#tbl-sec tfoot').innerHTML=`<tr><td></td><td class="l">Medido (aflorante)</td><td></td><td></td><td>355.050 m³</td><td>994.140 t</td></tr><tr><td></td><td class="l">Indicado (extrapolado menos aflorante)</td><td></td><td></td><td>182.700 m³</td><td>511.560 t</td></tr>`;
+
+/* esquema da seção */
+{
+let x='';const sy=110,B=850,k=1.25,A=B-272*k,dip=Math.tan(21*Math.PI/180);
+const yt=v=>sy+(A-v)*dip, yb=v=>sy+(B-v)*dip;
+const C=[A,yb(A)];
+x+=`<rect x="20" y="${sy}" width="960" height="300" style="fill:var(--panel)"/>`;
+x+=`<path d="M20 ${sy-6} C120 ${sy-14} 220 ${sy+2} 330 ${sy-4} S560 ${sy-10} 700 ${sy-2} S900 ${sy-8} 980 ${sy-4} L980 ${sy} L20 ${sy} Z" style="fill:var(--rule-2)"/>`;
+const step=10*k;let band='';
+for(let i=0;i<10;i++){const x0=A-step*i,x1=A-step*(i+1);band+=`<polygon points="${x0},${yt(x0)} ${x1},${yt(x1)} ${x1},${yb(x1)} ${x0},${yb(x0)}" style="fill:color-mix(in srgb,var(--mark) ${i%2?14:24}%,var(--raise));stroke:var(--rule)" stroke-width="1"/>`}
+x+=band;
+x+=`<polygon points="${A},${sy} ${B},${sy} ${C[0]},${C[1]}" style="fill:color-mix(in srgb,var(--mark) 42%,var(--raise));stroke:var(--mark)" stroke-width="2"/>`;
+const w=330*k*0.62;
+x+=`<rect x="${B-w}" y="${sy}" width="${w}" height="8" style="fill:var(--mark)"/>`;
+const xe=A-step*10-40;
+x+=`<line x1="${B}" y1="${sy}" x2="${xe}" y2="${yb(xe)}" style="stroke:var(--ink)" stroke-width="2" stroke-dasharray="8 6"/>`;
+x+=`<line x1="${A}" y1="${sy}" x2="${A-step*10}" y2="${yt(A-step*10)}" style="stroke:var(--ink-3)" stroke-width="1.5"/>`;
+const L=(x0,y0,t,a='start',sz=19,wt=600,f='var(--ink)')=>`<text x="${x0}" y="${y0}" text-anchor="${a}" font-size="${sz}" font-weight="${wt}" style="fill:${f}">${t}</text>`;
+const ln=(x1,y1,x2,y2)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:var(--ink-3)" stroke-width="1.2"/>`;
+x+=L(30,sy-14,'NW','start',17,600,'var(--ink-3)')+L(970,sy-14,'SE','end',17,600,'var(--ink-3)');
+/* cota de 272 m acima da superfície */
+x+=`<line x1="${A}" y1="${sy-26}" x2="${B}" y2="${sy-26}" style="stroke:var(--ink-3)" stroke-width="1"/>`+ln(A,sy-34,A,sy-18)+ln(B,sy-34,B,sy-18)+L((A+B)/2,sy-34,'272 m','middle',15,500,'var(--ink-3)');
+x+=L(960,44,'Faixa de 4,5 m vista nas trincheiras: medido e indicado','end',16,600,'var(--mark)')+ln(900,50,880,sy-2);
+x+=L(940,214,'Triângulo: 5,99 Mt','end',19,700)+L(940,236,'inclui o medido e o indicado','end',15,500,'var(--ink-2)')+ln(735,206,650,170);
+x+=L(250,58,'+ 437 mil t a cada 10 m','middle',17,700)+L(250,80,'4,37 Mt em 100 m de camada','middle',15,500,'var(--ink-2)')+ln(300,90,420,150);
+x+=L(xe-8,yb(xe)+6,'base da camada, mergulho 21°','end',15,500,'var(--ink-3)');
+x+=L(980,410,'Total: 5,99 + 4,37 = 10,36 Mt','end',18,700,'var(--mark)');
+$('#section-svg').innerHTML=x;
+}
+
+/* pontos da área sul */
+const DPC=[['DP1','Topo de colina','Extremo norte da área. Vista para a mina vizinha ao sul e muro antigo de blocos de minério.'],['DP2','Corte de estrada','Rocha de ferro alterada; hematita e cubos de magnetita e martita.'],['DP3','Blocos no pasto','Blocos de minério espalhados, alguns magnéticos, onde o solo escurece.'],['DP4','Topo do morro escuro','Rocha rica em ferro; camada leste-oeste com mergulho de 19° para sul.'],['DP5','Solo claro','Poucos blocos laminados; confirma o contraste com o solo escuro.']];
+$('#dp-cards').innerHTML=DPC.map(c=>`<article><span class="tag"><i style="background:var(--raise);border:1.5px solid var(--ink);transform:rotate(45deg) scale(.8)"></i>${c[0]}</span><h3>${c[1]}</h3><p>${c[2]}</p></article>`).join('');
+
+/* SGS */
+const SGS=[['03','Rocha da área sul',87.9,1.55,1.85,'0,147'],['04','Rocha da área sul',74.6,0.79,2.51,'0,178']];
+$('#tbl-sgs tbody').innerHTML=SGS.map(r=>`<tr><td>${r[0]}</td><td class="l">${r[1]}</td><td>${nf(r[2],1)}</td><td class="hl">${nf(r[2]*0.6994,1)}</td><td>${nf(r[3],2)}</td><td>${nf(r[4],2)}</td><td>${r[5]}</td></tr>`).join('');
+$('#bars-poly').innerHTML=[['Polígono 2','7,6 ha',1142430],['Polígono 3','6,2 ha',934725],['Polígono 5','5,3 ha',793530],['Polígono 4','3,4 ha',515040],['Polígono 1','1,2 ha',178560]].map(r=>bar(r[0],r[1],[[r[2],'var(--ore)']],1142430,r[2]>=1e6?nf(r[2]/1e6,2)+' Mt':nf(r[2]/1e3)+' mil t')).join('');
+
+/* mercado */
+$('#bars-state').innerHTML=[['Minas Gerais','59,8%',280.1,'var(--mark)'],['Pará','36,9%',172.8,'var(--ink-3)'],['Mato Grosso do Sul','3,2%',14.9,'var(--ink-3)']].map(r=>bar(r[0],r[1],[[r[2],r[3]]],280.1,nf(r[2],1)+' Mt')).join('');
+$('#bars-price').innerHTML=[[2023,77.29],[2024,73.29],[2025,67.00]].map(r=>bar(r[0],'',[[r[1],'var(--mark)']],77.29,'US$ '+nf(r[1],2))).join('');
+
+/* distâncias */
+const DIST=[['Desterro de Entre Rios',7],['Passa Tempo',13],['São Tiago',25],['Resende Costa',30],['Entre Rios de Minas',35],['Oliveira',45],['São João del-Rei',50],['Congonhas',60],['Conselheiro Lafaiete',65],['Belo Horizonte',100]];
+$('#dist').innerHTML=DIST.map(d=>`<li><span class="n">${d[0]}</span><span class="b"><i style="width:${d[1]/100*100}%"></i></span><span class="v">≈ ${d[1]} km</span></li>`).join('');
+
+/* galerias */
+const gal=(id,L)=>{$(id).innerHTML=L.map(x=>`<figure${x[5]?' class="wide"':''}><button type="button" aria-label="Ampliar: ${x[1]}"><img src="img/${x[0]}.jpg" alt="${x[1]}" loading="lazy" width="${x[3]}" height="${x[4]}"></button><figcaption><b>${x[1]}</b>${x[2]}</figcaption></figure>`).join('')};
+gal('#gallery-n',[['t3','Paredes da trincheira 3','Blocos e camadas de minério',1100,516,1],['t2','Parede alta da trincheira 2','60,1% Fe',917,421],['t1','Trincheira 1','60,3% e 66,9% Fe',540,402],['t3-mao','Minério friável escuro','Trincheira 3',1100,826],['t4','Blocos de minério no talude','Trincheira 4',1100,987]]);
+gal('#gallery-s',[['vista-dp5','Bloco de minério no pasto','Ponto DP5, com a mina vizinha ao fundo',904,574,1],['solo','Contraste entre solo claro e escuro','Entre os pontos DP3 e DP5',900,573],['magnetita','Cubos de magnetita e martita','Ponto DP2',493,398],['ima','Teste de magnetismo com ímã','Ponto DP4',1100,825],['estrada','Estrada de acesso cortada em rocha de ferro','Ponto DP2',508,483]]);
+$('#mines').innerHTML=[['mina-mml','Mina MML, vizinha do projeto, que produz a partir de rochas semelhantes.'],['mina-prosper','Mina da Prosper, em plena atividade, vizinha do projeto.']].map(m=>`<figure><button type="button" aria-label="Ampliar foto"><img src="img/${m[0]}.jpg" alt="${m[1]}" loading="lazy" width="900" height="500"></button><figcaption>${m[1]}</figcaption></figure>`).join('');
+
+/* ampliar fotos */
+const lb=$('#lb');
+document.querySelectorAll('.repfig button.pic,.gallery button,.photo-row button,.pano button,.mines button').forEach(b=>b.addEventListener('click',()=>{
+  const im=b.querySelector('img'),cap=b.closest('figure').querySelector('figcaption');
+  $('#lb-img').src=im.src;$('#lb-img').alt=im.alt;$('#lb-cap').textContent=cap?cap.textContent:im.alt;
+  try{lb.showModal()}catch(err){lb.setAttribute('open','')}
+}));
+$('#lb-close').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body></html>

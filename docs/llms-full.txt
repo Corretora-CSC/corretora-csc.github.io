@@ -14,7 +14,7 @@ Gold, iron ore and manganese deposits and a farm in the Minas Gerais Cerrado, wi
 
 ## The assets
 
-1. [Serra Pelada Project](https://corretora-csc.github.io/en/serra-pelada/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: On request
+1. [Curionópolis Project](https://corretora-csc.github.io/en/curionopolis/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: On request
 2. [Cavalcante Project](https://corretora-csc.github.io/en/cavalcante/): High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region · Final exploration report · Price: On request
 3. [Trairão I Project](https://corretora-csc.github.io/en/trairao/): Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield · Exploration permit · Price: On request
 4. [Sofia Project](https://corretora-csc.github.io/en/sofia/): Iron ore · Itabirite · Belo Vale, Minas Gerais · Iron Quadrangle · Mining concession · Price: US$ 80M
@@ -26,9 +26,9 @@ Gold, iron ore and manganese deposits and a farm in the Minas Gerais Cerrado, wi
 
 ## How it works
 
-1. Choose the asset: Tell CSC which asset interests you and your buyer profile.
-2. Sign the NDA: The non-disclosure agreement protects owner and buyer.
-3. Receive the dossier: Owner, ANM mining process records, boundaries, lab reports and documents.
+1. Choose the asset: See the key data, map and price of each asset.
+2. Open the dossier: Enter your email and see the full dossier right away, with photos, maps, lab reports and studies.
+3. Move forward: Send CSC a message. Owner, ANM records and documents follow the non-disclosure agreement.
 4. Visit and make an offer: Site visit and formal offer, with CSC's support.
 
 ## About CSC
@@ -50,14 +50,14 @@ _Informational material, not a binding offer. Technical data come from the owner
 
 ---
 
-# Serra Pelada Project
+# Curionópolis Project
 
 Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province
 
 **Status:** Final report approved
 **Price:** On request
 
-Area in the Serra Pelada district with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Old placer tailings also hold gold, palladium and platinum, and there is quartzite with 99% silica.
+Area in Curionópolis, in the Carajás Mineral Province, with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Tailings from old placer workings also hold gold, palladium and platinum, and there is quartzite with 99% silica.
 
 ## Key data
 
@@ -73,7 +73,7 @@ Area in the Serra Pelada district with a final exploration report approved by Br
 - Primary gold in five orebodies defined by 85 drill holes: 33 tonnes of contained gold.
 - Tailings and alluvium from the old workings: 1.25 million tonnes at 0.4 g/t, with 502 kg of gold, 186 kg of palladium and 112 kg of platinum.
 - 17.1 million tonnes of quartzite with 99.14% silica, a feedstock for silicon metal.
-- In the Carajás Mineral Province, next to the historic Serra Pelada deposit.
+- In the Carajás Mineral Province, a region of historic gold mining.
 
 ## Location
 
@@ -89,7 +89,7 @@ Curionópolis and Marabá, Pará · Carajás Mineral Province. Approximate locat
 
 Owner identity, process numbers, coordinates and full documents are shared after the non-disclosure agreement.
 
-URL: https://corretora-csc.github.io/en/serra-pelada/
+URL: https://corretora-csc.github.io/en/curionopolis/
 
 _Informational material, not a binding offer. Technical data come from the owners and from public records and must be verified by the buyer._
 
@@ -474,7 +474,7 @@ Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados t
 
 ## Os ativos
 
-1. [Projeto Serra Pelada](https://corretora-csc.github.io/pt/serra-pelada/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: Sob consulta
+1. [Projeto Curionópolis](https://corretora-csc.github.io/pt/curionopolis/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: Sob consulta
 2. [Projeto Cavalcante](https://corretora-csc.github.io/pt/cavalcante/): Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros · Relatório final de pesquisa · Preço: Sob consulta
 3. [Projeto Trairão I](https://corretora-csc.github.io/pt/trairao/): Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas · Autorização de pesquisa · Preço: Sob consulta
 4. [Projeto Sofia](https://corretora-csc.github.io/pt/sofia/): Minério de ferro · Itabirito · Belo Vale, MG · Quadrilátero Ferrífero · Concessão de lavra · Preço: US$ 80 mi
@@ -486,9 +486,9 @@ Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados t
 
 ## Como funciona
 
-1. Escolha o ativo: Fale com a CSC sobre o ativo que interessa e o perfil do comprador.
-2. Assine o NDA: O acordo de confidencialidade protege titular e comprador.
-3. Receba o dossiê: Titular, processos na ANM, poligonal, laudos e documentos.
+1. Escolha o ativo: Veja os dados principais, o mapa e o preço de cada ativo.
+2. Abra o dossiê: Informe seu e-mail e veja na hora o dossiê completo, com fotos, mapas, laudos e estudos.
+3. Avance na negociação: Mande uma mensagem à CSC. Titular, processos e documentos vêm após o acordo de confidencialidade.
 4. Visite e proponha: Visita técnica à área e proposta formal, com apoio da CSC.
 
 ## Sobre a CSC
@@ -510,14 +510,14 @@ _Material informativo, sem caráter de oferta vinculante. Os dados técnicos vê
 
 ---
 
-# Projeto Serra Pelada
+# Projeto Curionópolis
 
 Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás
 
 **Situação:** Relatório final aprovado
 **Preço:** Sob consulta
 
-Área no distrito de Serra Pelada com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos dos antigos garimpos e quartzito com 99% de sílica.
+Área em Curionópolis, na Província Mineral de Carajás, com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos de antigos garimpos e quartzito com 99% de sílica.
 
 ## Dados principais
 
@@ -533,7 +533,7 @@ Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Proví
 - Ouro primário em cinco corpos mineralizados, definidos por 85 furos de sondagem: 33 toneladas de ouro contido.
 - Rejeitos e aluviões dos antigos garimpos com 1,25 milhão de toneladas a 0,4 g/t: 502 kg de ouro, 186 kg de paládio e 112 kg de platina.
 - 17,1 milhões de toneladas de quartzito com 99,14% de sílica, matéria-prima para silício metálico.
-- Na Província Mineral de Carajás, ao lado da histórica jazida de Serra Pelada.
+- Na Província Mineral de Carajás, região de garimpo histórico de ouro.
 
 ## Localização
 
@@ -549,7 +549,7 @@ Curionópolis e Marabá, PA · Província Mineral de Carajás. Localização apr
 
 Titular, números de processo, coordenadas e documentos completos são enviados após o acordo de confidencialidade.
 
-URL: https://corretora-csc.github.io/pt/serra-pelada/
+URL: https://corretora-csc.github.io/pt/curionopolis/
 
 _Material informativo, sem caráter de oferta vinculante. Os dados técnicos vêm dos titulares e de registros públicos e devem ser verificados pelo comprador._
 

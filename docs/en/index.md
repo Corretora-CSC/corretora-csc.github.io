@@ -4,7 +4,7 @@ Gold, iron ore and manganese deposits and a farm in the Minas Gerais Cerrado, wi
 
 ## The assets
 
-1. [Serra Pelada Project](https://corretora-csc.github.io/en/serra-pelada/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: On request
+1. [Curionópolis Project](https://corretora-csc.github.io/en/curionopolis/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: On request
 2. [Cavalcante Project](https://corretora-csc.github.io/en/cavalcante/): High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region · Final exploration report · Price: On request
 3. [Trairão I Project](https://corretora-csc.github.io/en/trairao/): Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield · Exploration permit · Price: On request
 4. [Sofia Project](https://corretora-csc.github.io/en/sofia/): Iron ore · Itabirite · Belo Vale, Minas Gerais · Iron Quadrangle · Mining concession · Price: US$ 80M
@@ -16,9 +16,9 @@ Gold, iron ore and manganese deposits and a farm in the Minas Gerais Cerrado, wi
 
 ## How it works
 
-1. Choose the asset: Tell CSC which asset interests you and your buyer profile.
-2. Sign the NDA: The non-disclosure agreement protects owner and buyer.
-3. Receive the dossier: Owner, ANM mining process records, boundaries, lab reports and documents.
+1. Choose the asset: See the key data, map and price of each asset.
+2. Open the dossier: Enter your email and see the full dossier right away, with photos, maps, lab reports and studies.
+3. Move forward: Send CSC a message. Owner, ANM records and documents follow the non-disclosure agreement.
 4. Visit and make an offer: Site visit and formal offer, with CSC's support.
 
 ## About CSC

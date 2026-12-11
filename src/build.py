@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera o site estático da CSC em 6 idiomas.
+"""Gera o site estático da CSC em 7 idiomas, mais os dossiês (em português) de src/dossies.
 Uso: python3 src/build.py [saida] [--preview]   (saída padrão: docs/, publicada pelo GitHub Pages)
 Só usa a biblioteca padrão do Python.
 --preview: links terminam em index.html (para hospedagens que não abrem pastas)."""
@@ -20,7 +20,7 @@ AS = {a["slug"]: a for a in D.ASSETS}
 esc = lambda s: html.escape(str(s), quote=True)
 
 # ---------------------------------------------------------------- números
-SEP = {"pt": (".", ","), "es": (".", ","), "en": (",", "."), "ar": (",", "."), "zh": (",", "."), "ja": (",", ".")}
+SEP = {"pt": (".", ","), "es": (".", ","), "de": (".", ","), "en": (",", "."), "ar": (",", "."), "zh": (",", "."), "ja": (",", ".")}
 
 def num(v, dec, lg):
     th, dc = SEP[lg]
@@ -35,7 +35,7 @@ def mnum(m, lg):
 def unit(u, lg):
     return L[lg].UNITS.get(u, u)
 
-RANGE = {"pt": "{a} a {b}", "es": "{a} a {b}", "en": "{a} to {b}", "ar": "{a} إلى {b}", "zh": "{a}～{b}", "ja": "{a}～{b}"}
+RANGE = {"pt": "{a} a {b}", "es": "{a} a {b}", "de": "{a} bis {b}", "en": "{a} to {b}", "ar": "{a} إلى {b}", "zh": "{a}～{b}", "ja": "{a}～{b}"}
 
 def fact_value(spec, lg):
     """devolve (valor, unidade, extra)"""
@@ -67,6 +67,8 @@ def money_full(m, cur, lg):
         return f"{'R$' if cur == 'brl' else 'US$'} {n} {'millón' if m == 1 else 'millones'}"
     if lg == "en":
         return f"{'R$' if cur == 'brl' else 'US$'} {n} million"
+    if lg == "de":
+        return f"{n} {'Million' if m == 1 else 'Millionen'} {'Reais' if cur == 'brl' else 'US-Dollar'}"
     if lg == "ar":
         return f"{n} مليون {'ريال برازيلي' if cur == 'brl' else 'دولار أمريكي'}"
     w = num(round(round(m, 1) * 100), 0, lg)
@@ -84,6 +86,8 @@ def money_short(m, cur, lg):
         return f"{sym} {n} M"
     if lg == "en":
         return f"{sym} {n}M"
+    if lg == "de":
+        return f"{n} Mio. {sym}"
     if lg == "ar":
         return f"{n} مليون {'ريال' if cur == 'brl' else 'دولار'}"
     w = num(round(round(m, 1) * 100), 0, lg)
@@ -92,7 +96,7 @@ def money_short(m, cur, lg):
     if lg == "ja":
         return f"{w}万{'レアル' if cur == 'brl' else 'ドル'}"
 
-APPROX = {"pt": "≈ {}", "en": "≈ {}", "es": "≈ {}", "ar": "≈ {}", "zh": "约{}", "ja": "約{}"}
+APPROX = {"pt": "≈ {}", "en": "≈ {}", "es": "≈ {}", "de": "≈ {}", "ar": "≈ {}", "zh": "约{}", "ja": "約{}"}
 
 def price_parts(a, lg):
     """(principal, linha em dólar ou '', nota) ou None"""
@@ -137,6 +141,7 @@ ICON = {
  "phone": '<svg class="ui" aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 3.5h3.6l1.8 4.6-2.4 1.6a11 11 0 0 0 5.8 5.8l1.6-2.4 4.6 1.8v3.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3.5 5.7a2 2 0 0 1 2-2.2z"/></g></svg>',
  "mail": '<svg class="ui" aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></g></svg>',
  "lock": '<svg class="ui" aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></g></svg>',
+ "doc": '<svg class="ui" aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></g></svg>',
  "globe": '<svg class="ui" aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></svg>',
 }
 SUBST_ICON = {
@@ -156,7 +161,7 @@ def tiles(a, lg="en"):
     out = []
     for s in a["tiles"]:
         if s == "REE":
-            out.append(f'<span class="tile wide"><i>57-71</i><b>{"ETR" if lg in ("pt", "es") else "REE"}</b></span>')
+            out.append(f'<span class="tile wide"><i>57-71</i><b>{"ETR" if lg in ("pt", "es") else "SEE" if lg == "de" else "REE"}</b></span>')
         else:
             out.append(f'<span class="tile"><i>{D.ELEMENTS[s]}</i><b>{s}</b></span>')
     return f'<div class="tiles" aria-hidden="true">{"".join(out)}</div>' if out else ""
@@ -180,7 +185,7 @@ def map_svg(lg, depth, current=None):
     mg = [a for a in D.ASSETS if a["state"] == "MG"]
     mg.sort(key=lambda a: -a["lat"])
     badge = {a["slug"]: (376, 214 + i * 27) for i, a in enumerate(mg)}
-    side = {"trairao": "start", "serra-pelada": "start", "cavalcante": "end"}
+    side = {"trairao": "start", "curionopolis": "start", "cavalcante": "end"}
     parts = []
     for a in D.ASSETS:
         x, y = proj(a["lon"], a["lat"])
@@ -196,7 +201,7 @@ def map_svg(lg, depth, current=None):
         else:
             sd = side[a["slug"]]
             lx = x + 16 if sd == "start" else x - 16
-            short = re.sub(r"^(Projeto|Project|Proyecto|مشروع)\s+|\s+Project$|项目$|・プロジェクト$", "", name)
+            short = re.sub(r"^(Projeto|Project|Proyecto|Projekt|مشروع)\s+|\s+Project$|项目$|・プロジェクト$", "", name)
             inner += (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="11"/><text class="no" x="{x:.1f}" y="{y+4.3:.1f}">{a["num"]}</text>'
                       f'<text class="lb" x="{lx:.1f}" y="{y+4.6:.1f}" text-anchor="{sd}">{esc(short)}</text>')
         parts.append(f'<a href="{href}" class="{cls}">{inner}</a>')
@@ -312,6 +317,7 @@ def footer(lg, depth):
 <p style="margin:0">{esc(ui['disclaimer'])}</p>
 </div></footer>
 <script src="{'../' * depth}assets/site.js" defer></script>
+<script src="{'../' * depth}assets/forms.js" defer></script>
 </body></html>
 """
 
@@ -441,6 +447,7 @@ def page_asset(lg, a):
         pbody = f'<p class="v">{esc(ui["on_request"])}</p>'
     subj = ui["mail_subject"].format(name=t["name"]) + " (CSC)"
     hp = rel(home_path(lg), depth)
+    dossie_href = rel(dossie_path(a["slug"]), depth) + f"?l={lg}"
     alt = f'<p class="alt" lang="pt-BR">{esc(L["pt"].A[a["slug"]]["name"])}</p>' if lg not in ("pt",) and L["pt"].A[a["slug"]]["name"] != t["name"] else ""
     hl = "".join(f"<li>{esc(h)}</li>" for h in t["hl"])
     others = "".join(
@@ -458,7 +465,7 @@ def page_asset(lg, a):
 </div>
 <aside class="pbox" aria-label="{esc(ui['price'])}">
 <p class="k">{esc(ui['price'])}</p>{pbody}
-<div class="btns"><a class="btn dark" href="mailto:{D.CONTACT['email']}?subject={urllib.parse.quote(subj)}">{ICON['mail']}{esc(ui['request'])}</a><a class="btn line" href="tel:{D.CONTACT['phone_tel']}">{ICON['phone']}{esc(ui['call'])}</a></div>
+<div class="btns"><a class="btn dark wide" href="{dossie_href}" data-dossier="{dossie_href}">{ICON['doc']}{esc(ui['dossier_btn'])}</a><a class="btn line" href="#negociar">{ICON['mail']}{esc(ui['negotiate_btn'])}</a><a class="btn line" href="tel:{D.CONTACT['phone_tel']}">{ICON['phone']}{esc(ui['call'])}</a></div>{f'<p class="dl">{esc(ui["dossier_lang_note"])}</p>' if ui["dossier_lang_note"] else ""}
 <p class="nda">{ICON['lock']}<span>{esc(ui['nda_note'])}</span></p>
 </aside>
 </div></section>
@@ -473,16 +480,45 @@ def page_asset(lg, a):
 <section class="sec" id="como-funciona" aria-labelledby="next-h"><div class="wrap">
 <h2 id="next-h" style="margin-bottom:18px">{esc(ui['next_h2'])}</h2>{steps_html(lg)}
 </div></section>
-<section class="sec" aria-labelledby="others-h" style="padding-top:0"><div class="wrap">
+{neg_html(lg, a)}
+<section class="sec" aria-labelledby="others-h"><div class="wrap">
 <h2 id="others-h">{esc(ui['others_h2'])}</h2><ul class="others">{others}</ul>
 </div></section>
-{contact_html(lg, subj)}"""
+{contact_html(lg, subj)}
+{lead_html(lg, a)}"""
     return head(lg, title, desc, path, alts, depth, ld, og_type="product") + header(lg, depth, alts_rel, False) + body + footer(lg, depth)
+
+def dossie_path(slug):
+    return f"dossie/{slug}/"
+
+def form_attrs(lg, a):
+    return f'data-asset="{esc(L["pt"].A[a["slug"]]["name"])}" data-lang="{lg}"'
+
+def lead_html(lg, a):
+    ui = L[lg].UI
+    note = f'<p class="dl">{esc(ui["dossier_lang_note"])}</p>' if ui["dossier_lang_note"] else ""
+    return f"""<dialog class="lead" id="lead" aria-labelledby="lead-h"><form class="lf" {form_attrs(lg, a)} novalidate>
+<button type="button" class="x" data-close aria-label="{esc(ui['close'])}">&times;</button>
+<h2 id="lead-h">{esc(ui['lead_title'])}</h2><p>{esc(ui['lead_text'])}</p>
+<label class="f">{esc(ui['email_label'])}<input type="email" name="email" required autocomplete="email" inputmode="email" dir="ltr"></label>
+<label class="ck"><input type="checkbox" name="ok" required><span>{esc(ui['consent'])}</span></label>
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="err" hidden>{esc(ui['email_invalid'])}</p>
+<button type="submit" class="btn dark" data-busy="{esc(ui['sending'])}">{ICON['doc']}{esc(ui['lead_submit'])}</button>{note}
+</form></dialog>"""
+
+def neg_html(lg, a):
+    ui = L[lg].UI
+    return f"""<section class="sec neg" id="negociar" aria-labelledby="neg-h"><div class="wrap two">
+<div><h2 id="neg-h">{esc(ui['neg_h2'])}</h2><p>{esc(ui['neg_p'])}</p><p class="nda">{ICON['lock']}<span>{esc(ui['nda_note'])}</span></p></div>
+{neg_form(lg, a)}
+</div></section>"""
 
 CHOOSER_TXT = {
     "pt": "Jazidas minerais e imóveis rurais à venda no Brasil",
     "en": "Mining assets and rural land for sale in Brazil",
     "es": "Yacimientos minerales y tierras rurales en venta en Brasil",
+    "de": "Bergbauprojekte und Agrarflächen in Brasilien zu verkaufen",
     "ar": "أصول تعدينية وأراضٍ ريفية للبيع في البرازيل",
     "zh": "巴西矿产与农村土地出售",
     "ja": "ブラジルの鉱床・農地の売却案件",
@@ -496,7 +532,7 @@ def page_root():
     li = "".join(
         f'<li><a href="{rel(home_path(x), 0)}" hreflang="{D.HREFLANG[x]}" lang="{D.HREFLANG[x]}" dir="{"rtl" if x in D.RTL else "ltr"}" data-l="{x}"><b>{D.NATIVE[x]}</b><span>{esc(CHOOSER_TXT[x])}</span></a></li>'
         for x in D.LANGS)
-    h = head("en", "CSC · " + CHOOSER_TXT["en"] + " · " + CHOOSER_TXT["pt"], "CSC: " + CHOOSER_TXT["pt"] + ". " + CHOOSER_TXT["en"] + ". Português, English, Español, العربية, 中文, 日本語.", "", alts, 0, ld, md=False)
+    h = head("en", "CSC · " + CHOOSER_TXT["en"] + " · " + CHOOSER_TXT["pt"], "CSC: " + CHOOSER_TXT["pt"] + ". " + CHOOSER_TXT["en"] + ". Português, English, Español, Deutsch, العربية, 中文, 日本語.", "", alts, 0, ld, md=False)
     h = h.replace('<html lang="en" dir="ltr">', '<html lang="en" dir="ltr">')
     return h + f"""<body><main class="chooser"><div class="box">
 <a class="brand big" href="./">{LOGO_SVG}</a>
@@ -559,7 +595,8 @@ def llms_txt():
            "- Prices in BRL are shown with an estimated USD value (rate R$ 5.68 per US$ on 2026-12-07, rounded up). Assets without a price are 'on request'.",
            "- Owner identity, ANM process numbers, coordinates and full documents are shared only after a non-disclosure agreement (NDA).",
            "- Technical data come from the owners and from public records and must be verified by the buyer (due diligence).",
-           "- The site is available in Portuguese, English, Spanish, Arabic, Chinese (Simplified) and Japanese.", "",
+           "- The site is available in Portuguese, English, Spanish, German, Arabic, Chinese (Simplified) and Japanese.",
+           "- Each asset page offers the full dossier (in Portuguese), which opens after the visitor leaves an email, and a form to write to CSC and move the negotiation forward.", "",
            "## Assets (English)", ""]
     for a in D.ASSETS:
         t = en.A[a["slug"]]
@@ -636,8 +673,8 @@ ROBOTS_AGENTS = ["Googlebot", "Bingbot", "DuckDuckBot", "Applebot", "Applebot-Ex
 def robots():
     r = ["# CSC · todos os buscadores e agentes de IA são bem-vindos", ""]
     for ag in ROBOTS_AGENTS:
-        r += [f"User-agent: {ag}", "Allow: /", ""]
-    r += ["User-agent: *", "Allow: /", "", f"Sitemap: {BASE}/sitemap.xml", ""]
+        r += [f"User-agent: {ag}", "Allow: /", "Disallow: /dossie/", ""]
+    r += ["User-agent: *", "Allow: /", "Disallow: /dossie/", "", f"Sitemap: {BASE}/sitemap.xml", ""]
     return "\n".join(r)
 
 HEADERS = """/*
@@ -667,6 +704,158 @@ try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent=b.dataset.
 document.addEventListener('click',e=>{document.querySelectorAll('details.lang[open]').forEach(d=>{if(!d.contains(e.target))d.removeAttribute('open');});});
 })();
 """
+
+# ---------------------------------------------------------------- formulários (FormSubmit) e dossiês
+FORMS_JS = r"""(()=>{
+const EP="https://formsubmit.co/ajax/%TO%",CC="%CC%",KEY="csc_lead",H=document.documentElement;
+const okMail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+const getL=()=>{try{return localStorage.getItem(KEY)}catch(e){return null}},setL=v=>{try{localStorage.setItem(KEY,v)}catch(e){}};
+function send(d){
+  d._cc=CC;d._template="table";d._captcha="false";d["Página"]=location.href.split("?")[0];
+  const q=fetch(EP,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(d),keepalive:true})
+    .then(r=>r.json()).then(j=>j&&(j.success===true||j.success==="true")).catch(()=>false);
+  return Promise.race([q,new Promise(r=>setTimeout(()=>r(false),5000))]);
+}
+function busy(b,on){if(!b)return;if(on){b.dataset.t=b.innerHTML;b.disabled=true;b.textContent=b.dataset.busy||"…";}else{b.disabled=false;if(b.dataset.t)b.innerHTML=b.dataset.t;}}
+const dlg=document.getElementById("lead");
+document.querySelectorAll("[data-dossier]").forEach(a=>a.addEventListener("click",e=>{
+  if(getL()||!dlg||typeof dlg.showModal!=="function")return;
+  e.preventDefault();dlg.dataset.go=a.getAttribute("href");dlg.showModal();
+  const i=dlg.querySelector("input[type=email]");if(i)i.focus();
+}));
+if(dlg){dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest("[data-close]"))dlg.close();});}
+document.querySelectorAll("form.lf").forEach(f=>f.addEventListener("submit",async e=>{
+  e.preventDefault();const em=f.email.value.trim(),err=f.querySelector(".err"),ck=f.ok;
+  const be=!okMail(em),bc=ck&&!ck.checked;f.email.classList.toggle("bad",be);if(err)err.hidden=!be;
+  if(ck)ck.closest("label").classList.toggle("bad",bc);if(be||bc)return;
+  if(f._honey&&f._honey.value)return;
+  const b=f.querySelector("[type=submit]");busy(b,true);
+  await send({_subject:"CSC site: dossiê aberto, "+f.dataset.asset,"Tipo":"Abriu o dossiê","Ativo":f.dataset.asset,email:em,"Idioma":f.dataset.lang});
+  setL(em);busy(b,false);
+  const go=dlg&&dlg.contains(f)?dlg.dataset.go:"";
+  if(go){location.href=go;}else{H.classList.remove("csc-locked");window.scrollTo(0,0);}
+}));
+document.querySelectorAll("form.nf").forEach(f=>{
+  const sv=getL();if(sv&&!f.email.value)f.email.value=sv;
+  f.addEventListener("submit",async e=>{
+    e.preventDefault();const st=f.querySelector(".st"),err=f.querySelector(".err"),em=f.email.value.trim();
+    let bad=false;["nome","mensagem"].forEach(n=>{const x=f[n],v=!x.value.trim();x.classList.toggle("bad",v);bad=bad||v;});
+    const be=!okMail(em);f.email.classList.toggle("bad",be);if(err)err.hidden=!be;if(bad||be)return;
+    if(f._honey&&f._honey.value)return;
+    const b=f.querySelector("[type=submit]");busy(b,true);
+    const ok=await send({_subject:"CSC site: negociação, "+f.dataset.asset,"Tipo":"Quer avançar na negociação","Ativo":f.dataset.asset,
+      "Nome":f.nome.value.trim(),email:em,"Telefone":f.telefone.value.trim(),"Empresa":f.empresa.value.trim(),"Mensagem":f.mensagem.value.trim(),"Idioma":f.dataset.lang});
+    busy(b,false);st.textContent=ok?f.dataset.ok:f.dataset.err;st.className="st "+(ok?"ok":"no");
+    if(ok){f.reset();f.email.value=em;setL(em);}
+  });
+});
+const back=document.querySelector(".csc-back");
+if(back){const l=new URLSearchParams(location.search).get("l");if(l&&/^(%LANGS%)$/.test(l))back.href=back.dataset.base+l+"/"+back.dataset.slug+"/"+back.dataset.sfx;}
+})();
+"""
+
+def forms_js():
+    return (FORMS_JS.replace("%TO%", D.FORM_TO).replace("%CC%", D.FORM_CC)
+            .replace("%LANGS%", "|".join(D.LANGS)))
+
+DOSSIE_CSS = """/* elementos da CSC dentro dos dossiês (português) */
+html.csc-locked{overflow:hidden}
+html.csc-locked body>*:not(#csc-gate){visibility:hidden}
+#csc-gate{display:none}
+html.csc-locked #csc-gate{display:grid;visibility:visible;position:fixed;inset:0;z-index:2147483000;place-items:center;padding:20px;background:#0e2443;overflow:auto}
+.csc-card{background:#fbfaf7;color:#1c1c1a;border-radius:12px;max-width:460px;width:100%;padding:28px 26px;font:16px/1.55 "Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.csc-card svg.logo{height:40px;width:auto;display:block;margin-bottom:18px}
+.csc-card svg.logo .l,.csc-strip svg.logo .l{fill:#143A6E}
+.csc-card h2{font:400 1.6rem/1.2 "Young Serif",Georgia,serif;margin:0 0 8px;color:#1c1c1a}
+.csc-card p{margin:0 0 12px;color:#4b4b47}
+.csc-card .csc-en{font-size:.88rem;color:#6f6f68}
+.csc-strip{background:#f1f0ea;border-bottom:1px solid #d5d4cb;font:600 14px/1.3 "Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#1c1c1a}
+.csc-strip .in{max-width:1200px;margin:0 auto;padding:8px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.csc-strip svg.logo{height:24px;width:auto;display:block}
+.csc-strip .t{color:#4b4b47;font-weight:500}
+.csc-strip a{color:#143A6E;text-decoration:none}
+.csc-strip .sp{flex:1}
+.csc-strip .go{background:#143A6E;color:#fff;border-radius:999px;padding:7px 14px}
+.csc-neg{background:#143A6E;color:#fff;padding:56px 20px;font:16px/1.55 "Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.csc-neg .in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
+.csc-neg h2{font:400 clamp(1.6rem,3vw,2.2rem)/1.15 "Young Serif",Georgia,serif;margin:0 0 12px;color:#fff}
+.csc-neg p{color:#c9d4e6;margin:0 0 12px}
+.csc-neg form{background:#fbfaf7;color:#1c1c1a;border-radius:12px;padding:22px}
+@media (max-width:760px){.csc-neg .in{grid-template-columns:minmax(0,1fr)}}
+.csc-f label.f{display:block;font-size:.86rem;font-weight:600;color:#4b4b47;margin:0 0 12px}
+.csc-f input:not([type=checkbox]),.csc-f textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;font:16px/1.4 inherit;font-family:inherit;color:#1c1c1a;background:#fff;border:1px solid #c9c8be;border-radius:8px;padding:11px 12px}
+.csc-f input:focus,.csc-f textarea:focus{outline:2px solid #93561f;outline-offset:1px}
+.csc-f .bad{border-color:#b3261e!important;color:#b3261e}
+.csc-f .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+@media (max-width:520px){.csc-f .row2{grid-template-columns:minmax(0,1fr)}}
+.csc-f label.ck{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:#4b4b47;margin:0 0 14px}
+.csc-f label.ck input{margin-top:4px;width:18px;height:18px;flex:none}
+.csc-f .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.csc-f .err{color:#b3261e;font-size:.86rem;margin:0 0 10px}
+.csc-f button[type=submit]{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:999px;background:#143A6E;color:#fff;font:600 .98rem inherit;font-family:inherit;min-height:48px;padding:0 22px;cursor:pointer}
+.csc-f button[type=submit] svg{width:18px;height:18px}
+.csc-f button[disabled]{opacity:.7;cursor:wait}
+.csc-f .st{margin:12px 0 0;font-size:.92rem}.csc-f .st.ok{color:#1d6b3a}.csc-f .st.no{color:#b3261e}
+.csc-card .back{display:block;margin-top:16px;font-size:.88rem;color:#143A6E}
+"""
+
+def neg_form(lg, a, cls="nf"):
+    ui = L[lg].UI
+    return f"""<form class="{cls}" {form_attrs(lg, a)} data-ok="{esc(ui['neg_ok'])}" data-err="{esc(ui['neg_err'])}" novalidate>
+<div class="row2"><label class="f">{esc(ui['f_name'])}<input name="nome" required autocomplete="name"></label>
+<label class="f">{esc(ui['f_email'])}<input type="email" name="email" required autocomplete="email" inputmode="email" dir="ltr"></label></div>
+<div class="row2"><label class="f">{esc(ui['f_phone'])}<input type="tel" name="telefone" autocomplete="tel" dir="ltr"></label>
+<label class="f">{esc(ui['f_company'])}<input name="empresa" autocomplete="organization"></label></div>
+<label class="f">{esc(ui['f_msg'])}<textarea name="mensagem" rows="5" required placeholder="{esc(ui['f_msg_ph'])}"></textarea></label>
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="err" hidden>{esc(ui['email_invalid'])}</p>
+<button type="submit" class="btn dark" data-busy="{esc(ui['sending'])}">{ICON['mail']}{esc(ui['neg_submit'])}</button>
+<p class="st" role="status" aria-live="polite"></p>
+</form>"""
+
+def dossie_page(a):
+    """Injeta na página do dossiê: noindex, faixa da CSC, bloqueio por e-mail e formulário de negociação."""
+    slug = a["slug"]
+    src = (SRC / "dossies" / slug / "index.html").read_text(encoding="utf-8")
+    pt = L["pt"].UI
+    name = L["pt"].A[slug]["name"]
+    sfx = "index.html" if PREVIEW else ""
+    head_add = ('<meta name="robots" content="noindex,nofollow">\n'
+                '<link rel="stylesheet" href="../../assets/dossie.css">\n'
+                '<script>(function(){var h=document.documentElement;try{if(!localStorage.getItem("csc_lead"))h.classList.add("csc-locked")}catch(e){h.classList.add("csc-locked")}})();</script>\n')
+    strip = (f'<div class="csc-strip"><div class="in">{LOGO_SVG}<span class="t">Dossiê do ativo · {esc(name)}</span><span class="sp"></span>'
+             f'<a class="csc-back" href="../../pt/{slug}/{sfx}" data-base="../../" data-slug="{slug}" data-sfx="{sfx}">Voltar ao site</a>'
+             f'<a class="go" href="#csc-negociar">{esc(pt["negotiate_btn"])}</a></div></div>\n')
+    neg = (f'<section class="csc-neg" id="csc-negociar" aria-labelledby="csc-neg-h"><div class="in">'
+           f'<div><h2 id="csc-neg-h">{esc(pt["neg_h2"])}</h2><p>{esc(pt["neg_p"])}</p><p>{esc(pt["nda_note"])}</p></div>'
+           f'{neg_form("pt", a, "nf csc-f")}</div></section>\n')
+    gate = (f'<div id="csc-gate" role="dialog" aria-modal="true" aria-labelledby="csc-gate-h"><form class="lf csc-f csc-card" {form_attrs("pt", a)} novalidate>'
+            f'{LOGO_SVG}<h2 id="csc-gate-h">{esc(pt["lead_title"])}</h2><p>{esc(pt["lead_text"])}</p>'
+            f'<p class="csc-en" lang="en">Enter your email to open the full dossier (in Portuguese).</p>'
+            f'<label class="f">{esc(pt["email_label"])} · Email<input type="email" name="email" required autocomplete="email" inputmode="email"></label>'
+            f'<label class="ck"><input type="checkbox" name="ok" required><span>{esc(pt["consent"])}</span></label>'
+            f'<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
+            f'<p class="err" hidden>{esc(pt["email_invalid"])}</p>'
+            f'<button type="submit" data-busy="{esc(pt["sending"])}">{ICON["doc"]}{esc(pt["lead_submit"])} · Open</button>'
+            f'<a class="back csc-back" href="../../pt/{slug}/{sfx}" data-base="../../" data-slug="{slug}" data-sfx="{sfx}">Voltar ao site</a></form></div>\n'
+            f'<script src="../../assets/forms.js" defer></script>\n')
+    assert src.count("</head>") == 1 and src.count("</body>") == 1, slug
+    src = src.replace("</head>", head_add + "</head>", 1)
+    src = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + strip, src, count=1)
+    src = src.replace("</body>", neg + gate + "</body>", 1)
+    return src
+
+def dossies(out):
+    base = SRC / "dossies"
+    for a in D.ASSETS:
+        d = base / a["slug"]
+        if not (d / "index.html").exists():
+            continue
+        dst = out / "dossie" / a["slug"]
+        dst.mkdir(parents=True, exist_ok=True)
+        (dst / "index.html").write_text(dossie_page(a), encoding="utf-8")
+        if (d / "img").is_dir():
+            shutil.copytree(d / "img", dst / "img", dirs_exist_ok=True)
 
 # ---------------------------------------------------------------- imagens
 def images(out):
@@ -699,6 +888,9 @@ def main():
             write(f"{asset_path(lg, a['slug'])}index.md", md_asset(lg, a))
     write("assets/style.css", (SRC / "style.css").read_text(encoding="utf-8"))
     write("assets/site.js", SITE_JS)
+    write("assets/forms.js", forms_js())
+    write("assets/dossie.css", DOSSIE_CSS)
+    dossies(OUT)
     write("favicon.svg", FAVICON)
     write("robots.txt", robots())
     write("sitemap.xml", sitemap())

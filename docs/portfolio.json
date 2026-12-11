@@ -20,13 +20,14 @@
   "pt-BR",
   "en",
   "es",
+  "de",
   "ar",
   "zh-Hans",
   "ja"
  ],
  "assets": [
   {
-   "id": "serra-pelada",
+   "id": "curionopolis",
    "number": 1,
    "substance": "au",
    "state": "PA",
@@ -37,17 +38,19 @@
     "Si"
    ],
    "name": {
-    "pt": "Projeto Serra Pelada",
-    "en": "Serra Pelada Project",
-    "es": "Proyecto Serra Pelada",
-    "ar": "مشروع سيرا بيلادا",
-    "zh": "塞拉佩拉达项目",
-    "ja": "セーハ・ペラーダ・プロジェクト"
+    "pt": "Projeto Curionópolis",
+    "en": "Curionópolis Project",
+    "es": "Proyecto Curionópolis",
+    "de": "Projekt Curionópolis",
+    "ar": "مشروع كوريونوبوليس",
+    "zh": "库里奥诺波利斯项目",
+    "ja": "クリオノポリス・プロジェクト"
    },
    "category": {
     "pt": "Ouro · Paládio · Platina · Silício",
     "en": "Gold · Palladium · Platinum · Silica",
     "es": "Oro · Paladio · Platino · Sílice",
+    "de": "Gold · Palladium · Platin · Quarz",
     "ar": "ذهب · بلاديوم · بلاتين · سيليكا",
     "zh": "金 · 钯 · 铂 · 硅石",
     "ja": "金 · パラジウム · 白金 · シリカ"
@@ -56,6 +59,7 @@
     "pt": "Curionópolis e Marabá, PA · Província Mineral de Carajás",
     "en": "Curionópolis and Marabá, Pará · Carajás Mineral Province",
     "es": "Curionópolis y Marabá, Pará · Provincia Mineral de Carajás",
+    "de": "Curionópolis und Marabá, Pará · Mineralprovinz Carajás",
     "ar": "كوريونوبوليس ومارابا، ولاية بارا · إقليم كاراجاس المعدني",
     "zh": "帕拉州库里奥诺波利斯和马拉巴 · 卡拉加斯矿业省",
     "ja": "パラー州クリオノポリス、マラバ · カラジャス鉱業地域"
@@ -64,13 +68,14 @@
     "pt": "Relatório final aprovado",
     "en": "Final report approved",
     "es": "Informe final aprobado",
+    "de": "Abschlussbericht genehmigt",
     "ar": "التقرير النهائي معتمد",
     "zh": "最终勘探报告已获批",
     "ja": "最終報告書承認済み"
    },
    "summary": {
-    "en": "Area in the Serra Pelada district with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Old placer tailings also hold gold, palladium and platinum, and there is quartzite with 99% silica.",
-    "pt": "Área no distrito de Serra Pelada com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos dos antigos garimpos e quartzito com 99% de sílica."
+    "en": "Area in Curionópolis, in the Carajás Mineral Province, with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Tailings from old placer workings also hold gold, palladium and platinum, and there is quartzite with 99% silica.",
+    "pt": "Área em Curionópolis, na Província Mineral de Carajás, com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos de antigos garimpos e quartzito com 99% de sílica."
    },
    "facts_en": [
     {
@@ -99,12 +104,13 @@
     }
    ],
    "urls": {
-    "pt": "https://corretora-csc.github.io/pt/serra-pelada/",
-    "en": "https://corretora-csc.github.io/en/serra-pelada/",
-    "es": "https://corretora-csc.github.io/es/serra-pelada/",
-    "ar": "https://corretora-csc.github.io/ar/serra-pelada/",
-    "zh": "https://corretora-csc.github.io/zh/serra-pelada/",
-    "ja": "https://corretora-csc.github.io/ja/serra-pelada/"
+    "pt": "https://corretora-csc.github.io/pt/curionopolis/",
+    "en": "https://corretora-csc.github.io/en/curionopolis/",
+    "es": "https://corretora-csc.github.io/es/curionopolis/",
+    "de": "https://corretora-csc.github.io/de/curionopolis/",
+    "ar": "https://corretora-csc.github.io/ar/curionopolis/",
+    "zh": "https://corretora-csc.github.io/zh/curionopolis/",
+    "ja": "https://corretora-csc.github.io/ja/curionopolis/"
    },
    "price": null
   },
@@ -120,6 +126,7 @@
     "pt": "Projeto Cavalcante",
     "en": "Cavalcante Project",
     "es": "Proyecto Cavalcante",
+    "de": "Projekt Cavalcante",
     "ar": "مشروع كافالكانتي",
     "zh": "卡瓦尔坎蒂项目",
     "ja": "カヴァルカンテ・プロジェクト"
@@ -128,6 +135,7 @@
     "pt": "Ouro de alto teor",
     "en": "High-grade gold",
     "es": "Oro de alta ley",
+    "de": "Hochgradiges Gold",
     "ar": "ذهب عالي التركيز",
     "zh": "高品位金矿",
     "ja": "高品位金"
@@ -136,6 +144,7 @@
     "pt": "Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros",
     "en": "Cavalcante, Goiás · Chapada dos Veadeiros region",
     "es": "Cavalcante, Goiás · región de la Chapada dos Veadeiros",
+    "de": "Cavalcante, Goiás · Region Chapada dos Veadeiros",
     "ar": "كافالكانتي، ولاية غوياس · منطقة شابادا دوس فيياديروس",
     "zh": "戈亚斯州卡瓦尔坎蒂 · 维阿代鲁斯高原地区",
     "ja": "ゴイアス州カヴァルカンテ · シャパーダ・ドス・ヴェアデイロス地域"
@@ -144,6 +153,7 @@
     "pt": "Relatório final de pesquisa",
     "en": "Final exploration report",
     "es": "Informe final de exploración",
+    "de": "Explorationsabschlussbericht",
     "ar": "تقرير الاستكشاف النهائي",
     "zh": "最终勘探报告",
     "ja": "最終探鉱報告書"
@@ -183,6 +193,7 @@
     "pt": "https://corretora-csc.github.io/pt/cavalcante/",
     "en": "https://corretora-csc.github.io/en/cavalcante/",
     "es": "https://corretora-csc.github.io/es/cavalcante/",
+    "de": "https://corretora-csc.github.io/de/cavalcante/",
     "ar": "https://corretora-csc.github.io/ar/cavalcante/",
     "zh": "https://corretora-csc.github.io/zh/cavalcante/",
     "ja": "https://corretora-csc.github.io/ja/cavalcante/"
@@ -203,6 +214,7 @@
     "pt": "Projeto Trairão I",
     "en": "Trairão I Project",
     "es": "Proyecto Trairão I",
+    "de": "Projekt Trairão I",
     "ar": "مشروع ترايراو 1",
     "zh": "特赖朗一号项目",
     "ja": "トライラオンI・プロジェクト"
@@ -211,6 +223,7 @@
     "pt": "Ouro · Cobalto · Terras raras",
     "en": "Gold · Cobalt · Rare earths",
     "es": "Oro · Cobalto · Tierras raras",
+    "de": "Gold · Kobalt · Seltene Erden",
     "ar": "ذهب · كوبالت · عناصر أرضية نادرة",
     "zh": "金 · 钴 · 稀土",
     "ja": "金 · コバルト · レアアース"
@@ -219,6 +232,7 @@
     "pt": "Amajari, RR · Escudo das Guianas",
     "en": "Amajari, Roraima · Guiana Shield",
     "es": "Amajari, Roraima · Escudo Guayanés",
+    "de": "Amajari, Roraima · Guayana-Schild",
     "ar": "أماجاري، ولاية رورايما · درع غيانا",
     "zh": "罗赖马州阿马雅里 · 圭亚那地盾",
     "ja": "ロライマ州アマジャリ · ギアナ楯状地"
@@ -227,6 +241,7 @@
     "pt": "Autorização de pesquisa",
     "en": "Exploration permit",
     "es": "Autorización de exploración",
+    "de": "Explorationserlaubnis",
     "ar": "ترخيص استكشاف",
     "zh": "勘探许可",
     "ja": "探鉱許可"
@@ -265,6 +280,7 @@
     "pt": "https://corretora-csc.github.io/pt/trairao/",
     "en": "https://corretora-csc.github.io/en/trairao/",
     "es": "https://corretora-csc.github.io/es/trairao/",
+    "de": "https://corretora-csc.github.io/de/trairao/",
     "ar": "https://corretora-csc.github.io/ar/trairao/",
     "zh": "https://corretora-csc.github.io/zh/trairao/",
     "ja": "https://corretora-csc.github.io/ja/trairao/"
@@ -283,6 +299,7 @@
     "pt": "Projeto Sofia",
     "en": "Sofia Project",
     "es": "Proyecto Sofia",
+    "de": "Projekt Sofia",
     "ar": "مشروع صوفيا",
     "zh": "索菲亚项目",
     "ja": "ソフィア・プロジェクト"
@@ -291,6 +308,7 @@
     "pt": "Minério de ferro · Itabirito",
     "en": "Iron ore · Itabirite",
     "es": "Mineral de hierro · Itabirita",
+    "de": "Eisenerz · Itabirit",
     "ar": "خام الحديد · إيتابيريت",
     "zh": "铁矿 · 铁英岩",
     "ja": "鉄鉱石 · イタビライト"
@@ -299,6 +317,7 @@
     "pt": "Belo Vale, MG · Quadrilátero Ferrífero",
     "en": "Belo Vale, Minas Gerais · Iron Quadrangle",
     "es": "Belo Vale, Minas Gerais · Cuadrilátero Ferrífero",
+    "de": "Belo Vale, Minas Gerais · Eisernes Viereck",
     "ar": "بيلو فالي، ولاية ميناس جيرايس · المربع الحديدي",
     "zh": "米纳斯吉拉斯州贝洛瓦莱 · 铁四角",
     "ja": "ミナスジェライス州ベロ・ヴァーレ · 鉄の四角地帯"
@@ -307,6 +326,7 @@
     "pt": "Concessão de lavra",
     "en": "Mining concession",
     "es": "Concesión de explotación",
+    "de": "Abbaukonzession",
     "ar": "امتياز تعدين",
     "zh": "采矿特许权",
     "ja": "採掘権"
@@ -345,6 +365,7 @@
     "pt": "https://corretora-csc.github.io/pt/sofia/",
     "en": "https://corretora-csc.github.io/en/sofia/",
     "es": "https://corretora-csc.github.io/es/sofia/",
+    "de": "https://corretora-csc.github.io/de/sofia/",
     "ar": "https://corretora-csc.github.io/ar/sofia/",
     "zh": "https://corretora-csc.github.io/zh/sofia/",
     "ja": "https://corretora-csc.github.io/ja/sofia/"
@@ -366,6 +387,7 @@
     "pt": "Mineração de Magnetita no Quadrilátero",
     "en": "Iron Quadrangle Magnetite Mine",
     "es": "Minera de Magnetita en el Cuadrilátero",
+    "de": "Magnetitmine im Eisernen Viereck",
     "ar": "منجم الماغنتيت في المربع الحديدي",
     "zh": "铁四角磁铁矿山",
     "ja": "鉄の四角地帯の磁鉄鉱山"
@@ -374,6 +396,7 @@
     "pt": "Minério de ferro · Magnetita",
     "en": "Iron ore · Magnetite",
     "es": "Mineral de hierro · Magnetita",
+    "de": "Eisenerz · Magnetit",
     "ar": "خام الحديد · ماغنتيت",
     "zh": "铁矿 · 磁铁矿",
     "ja": "鉄鉱石 · 磁鉄鉱"
@@ -382,6 +405,7 @@
     "pt": "Quadrilátero Ferrífero, MG",
     "en": "Iron Quadrangle, Minas Gerais",
     "es": "Cuadrilátero Ferrífero, Minas Gerais",
+    "de": "Eisernes Viereck, Minas Gerais",
     "ar": "المربع الحديدي، ولاية ميناس جيرايس",
     "zh": "米纳斯吉拉斯州铁四角",
     "ja": "ミナスジェライス州 · 鉄の四角地帯"
@@ -390,6 +414,7 @@
     "pt": "Em operação",
     "en": "Operating",
     "es": "En operación",
+    "de": "In Betrieb",
     "ar": "قيد التشغيل",
     "zh": "在产",
     "ja": "操業中"
@@ -428,6 +453,7 @@
     "pt": "https://corretora-csc.github.io/pt/magnetita/",
     "en": "https://corretora-csc.github.io/en/magnetita/",
     "es": "https://corretora-csc.github.io/es/magnetita/",
+    "de": "https://corretora-csc.github.io/de/magnetita/",
     "ar": "https://corretora-csc.github.io/ar/magnetita/",
     "zh": "https://corretora-csc.github.io/zh/magnetita/",
     "ja": "https://corretora-csc.github.io/ja/magnetita/"
@@ -450,6 +476,7 @@
     "pt": "Projeto São Jorge",
     "en": "São Jorge Project",
     "es": "Proyecto São Jorge",
+    "de": "Projekt São Jorge",
     "ar": "مشروع ساو جورجي",
     "zh": "圣若热项目",
     "ja": "サン・ジョルジ・プロジェクト"
@@ -458,6 +485,7 @@
     "pt": "Minério de ferro · Hematita",
     "en": "Iron ore · Hematite",
     "es": "Mineral de hierro · Hematita",
+    "de": "Eisenerz · Hämatit",
     "ar": "خام الحديد · هيماتيت",
     "zh": "铁矿 · 赤铁矿",
     "ja": "鉄鉱石 · 赤鉄鉱"
@@ -466,6 +494,7 @@
     "pt": "Passa Tempo e Desterro de Entre Rios, MG · sudoeste do Quadrilátero",
     "en": "Passa Tempo and Desterro de Entre Rios, Minas Gerais · SW of the Iron Quadrangle",
     "es": "Passa Tempo y Desterro de Entre Rios, Minas Gerais · suroeste del Cuadrilátero",
+    "de": "Passa Tempo und Desterro de Entre Rios, Minas Gerais · südwestlich des Eisernen Vierecks",
     "ar": "باسا تيمبو وديستيرو دي إنتري ريوس، ولاية ميناس جيرايس · جنوب غرب المربع الحديدي",
     "zh": "米纳斯吉拉斯州帕萨滕普和德斯特罗-迪恩特里里奥斯 · 铁四角西南",
     "ja": "ミナスジェライス州パッサ・テンポ、デステーホ・ジ・エントレ・リオス · 鉄の四角地帯南西"
@@ -474,6 +503,7 @@
     "pt": "Recurso estimado",
     "en": "Estimated resource",
     "es": "Recurso estimado",
+    "de": "Geschätzte Ressource",
     "ar": "موارد تقديرية",
     "zh": "估算资源量",
     "ja": "推定資源量"
@@ -512,6 +542,7 @@
     "pt": "https://corretora-csc.github.io/pt/sao-jorge/",
     "en": "https://corretora-csc.github.io/en/sao-jorge/",
     "es": "https://corretora-csc.github.io/es/sao-jorge/",
+    "de": "https://corretora-csc.github.io/de/sao-jorge/",
     "ar": "https://corretora-csc.github.io/ar/sao-jorge/",
     "zh": "https://corretora-csc.github.io/zh/sao-jorge/",
     "ja": "https://corretora-csc.github.io/ja/sao-jorge/"
@@ -530,6 +561,7 @@
     "pt": "Mina das Flores",
     "en": "Mina das Flores",
     "es": "Mina das Flores",
+    "de": "Mina das Flores",
     "ar": "منجم داس فلوريس",
     "zh": "弗洛雷斯锰矿",
     "ja": "フローレス鉱山"
@@ -538,6 +570,7 @@
     "pt": "Minério de manganês",
     "en": "Manganese ore",
     "es": "Mineral de manganeso",
+    "de": "Manganerz",
     "ar": "خام المنغنيز",
     "zh": "锰矿",
     "ja": "マンガン鉱"
@@ -546,6 +579,7 @@
     "pt": "Ritápolis, MG · Campo das Vertentes",
     "en": "Ritápolis, Minas Gerais · Campo das Vertentes",
     "es": "Ritápolis, Minas Gerais · Campo das Vertentes",
+    "de": "Ritápolis, Minas Gerais · Campo das Vertentes",
     "ar": "ريتابوليس، ولاية ميناس جيرايس · كامبو داس فيرتينتيس",
     "zh": "米纳斯吉拉斯州里塔波利斯 · 坎波达斯韦尔滕蒂斯",
     "ja": "ミナスジェライス州リタポリス · カンポ・ダス・ヴェルテンテス"
@@ -554,6 +588,7 @@
     "pt": "Concessão de lavra",
     "en": "Mining concession",
     "es": "Concesión de explotación",
+    "de": "Abbaukonzession",
     "ar": "امتياز تعدين",
     "zh": "采矿特许权",
     "ja": "採掘権"
@@ -592,6 +627,7 @@
     "pt": "https://corretora-csc.github.io/pt/mina-das-flores/",
     "en": "https://corretora-csc.github.io/en/mina-das-flores/",
     "es": "https://corretora-csc.github.io/es/mina-das-flores/",
+    "de": "https://corretora-csc.github.io/de/mina-das-flores/",
     "ar": "https://corretora-csc.github.io/ar/mina-das-flores/",
     "zh": "https://corretora-csc.github.io/zh/mina-das-flores/",
     "ja": "https://corretora-csc.github.io/ja/mina-das-flores/"
@@ -610,6 +646,7 @@
     "pt": "Projeto Manganês Queluzito",
     "en": "Queluzito Manganese Project",
     "es": "Proyecto Manganeso Queluzito",
+    "de": "Manganprojekt Queluzito",
     "ar": "مشروع منغنيز كيلوزيتو",
     "zh": "克卢济托锰矿项目",
     "ja": "ケルジート・マンガン・プロジェクト"
@@ -618,6 +655,7 @@
     "pt": "Minério de manganês",
     "en": "Manganese ore",
     "es": "Mineral de manganeso",
+    "de": "Manganerz",
     "ar": "خام المنغنيز",
     "zh": "锰矿",
     "ja": "マンガン鉱"
@@ -626,6 +664,7 @@
     "pt": "Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete",
     "en": "Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district",
     "es": "Queluzito, Minas Gerais · distrito manganesífero de Conselheiro Lafaiete",
+    "de": "Queluzito, Minas Gerais · Manganbezirk Conselheiro Lafaiete",
     "ar": "كيلوزيتو، ولاية ميناس جيرايس · منطقة المنغنيز في كونسيليرو لافاييتي",
     "zh": "米纳斯吉拉斯州克卢济托 · 孔塞列鲁拉斐特锰矿区",
     "ja": "ミナスジェライス州ケルジート · コンセリェイロ・ラファイエッテのマンガン地区"
@@ -634,6 +673,7 @@
     "pt": "Pesquisa aprovada",
     "en": "Exploration approved",
     "es": "Exploración aprobada",
+    "de": "Exploration genehmigt",
     "ar": "الاستكشاف معتمد",
     "zh": "勘探已获批",
     "ja": "探鉱承認済み"
@@ -672,6 +712,7 @@
     "pt": "https://corretora-csc.github.io/pt/queluzito/",
     "en": "https://corretora-csc.github.io/en/queluzito/",
     "es": "https://corretora-csc.github.io/es/queluzito/",
+    "de": "https://corretora-csc.github.io/de/queluzito/",
     "ar": "https://corretora-csc.github.io/ar/queluzito/",
     "zh": "https://corretora-csc.github.io/zh/queluzito/",
     "ja": "https://corretora-csc.github.io/ja/queluzito/"
@@ -688,6 +729,7 @@
     "pt": "Fazenda Três Marias",
     "en": "Três Marias Farm",
     "es": "Hacienda Três Marias",
+    "de": "Farm Três Marias",
     "ar": "مزرعة تريس ماريّاس",
     "zh": "特雷斯马里亚斯农场",
     "ja": "トレスマリアス農場"
@@ -696,6 +738,7 @@
     "pt": "Imóvel rural · Cerrado",
     "en": "Rural property · Cerrado",
     "es": "Propiedad rural · Cerrado",
+    "de": "Agrarfläche · Cerrado",
     "ar": "عقار ريفي · السيرادو",
     "zh": "农村地产 · 塞拉多",
     "ja": "農地 · セラード"
@@ -704,6 +747,7 @@
     "pt": "Três Marias, MG · Bacia do São Francisco",
     "en": "Três Marias, Minas Gerais · São Francisco basin",
     "es": "Três Marias, Minas Gerais · cuenca del São Francisco",
+    "de": "Três Marias, Minas Gerais · Einzugsgebiet des São Francisco",
     "ar": "تريس ماريّاس، ولاية ميناس جيرايس · حوض نهر ساو فرانسيسكو",
     "zh": "米纳斯吉拉斯州特雷斯马里亚斯 · 圣弗朗西斯科河流域",
     "ja": "ミナスジェライス州トレスマリアス · サンフランシスコ川流域"
@@ -712,6 +756,7 @@
     "pt": "Imóvel rural",
     "en": "Rural property",
     "es": "Propiedad rural",
+    "de": "Agrarfläche",
     "ar": "عقار ريفي",
     "zh": "农村地产",
     "ja": "農地"
@@ -750,6 +795,7 @@
     "pt": "https://corretora-csc.github.io/pt/fazenda-tres-marias/",
     "en": "https://corretora-csc.github.io/en/fazenda-tres-marias/",
     "es": "https://corretora-csc.github.io/es/fazenda-tres-marias/",
+    "de": "https://corretora-csc.github.io/de/fazenda-tres-marias/",
     "ar": "https://corretora-csc.github.io/ar/fazenda-tres-marias/",
     "zh": "https://corretora-csc.github.io/zh/fazenda-tres-marias/",
     "ja": "https://corretora-csc.github.io/ja/fazenda-tres-marias/"

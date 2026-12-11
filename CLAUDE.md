@@ -20,7 +20,9 @@ A lista de termos proibidos fica fora do repositório, de propósito:
 Numa sessão sem a pasta local, copie a lista do projeto para um arquivo temporário fora do repositório e passe o caminho: `python3 src/tools/check_sigilo.py /tmp/sigilo.txt`. Nunca salve essa lista dentro do repositório.
 
 ## Conteúdo
-- Seis idiomas sempre sincronizados: pt, en, es, ar (RTL), zh (simplificado), ja.
+- Sete idiomas sempre sincronizados: pt, en, es, de, ar (RTL), zh (simplificado), ja.
+- Dossiês completos ficam em `src/dossies/<slug>/` (só português) e saem em `docs/dossie/<slug>/`, com noindex, bloqueio por e-mail e formulário de negociação. O bloqueio só registra o contato; qualquer pessoa com o link vê o arquivo, então o dossiê segue as mesmas regras de sigilo do resto do site.
+- Formulários enviam pelo FormSubmit para `FORM_TO`, com cópia para `FORM_CC` (`src/data.py`).
 - Valores em reais vêm com o dólar estimado (`FX` em `src/data.py`), arredondado para cima com uma casa decimal.
 - Marca "CSC" ou "Corretora CSC"; Sandoval Carvalho só como contato.
 - Sem travessão em nenhum texto do site.

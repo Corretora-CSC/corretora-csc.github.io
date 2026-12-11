@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projeto Curionópolis</title>
+<meta name="description" content="Projeto Curionópolis: área de 628,5 ha em Curionópolis (PA), na província mineral de Carajás, com reserva de ouro primário, ouro, paládio e platina em rejeitos e quartzito de alta pureza.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Young+Serif&display=swap">
+<style>
+/* Layout: prancha geológica, o mesmo sistema do Projeto Sofia, do Trairão I e da Fazenda Três Marias.
+   Ideia: a planta do processo desenhada como uma folha de levantamento, com os corpos de ouro, os rejeitos e o quartzito.
+   Cor: cinza de laterita com o ouro velho como acento; azul só para água e rejeitos; lilás para o quartzito.
+   Tipo: Young Serif nos títulos, Public Sans no texto, IBM Plex Mono em rótulos e números de referência.
+   Layout: colunas assimétricas, fichas com fios finos, contato em faixa escura no fim. */
+:root{
+  --paper:#e8e8e3; --panel:#dcdcd6; --raise:#f4f4f0;
+  --ink:#1c1c1a; --ink-2:#4b4b47; --ink-3:#696964; --rule:#c8c8c1; --rule-2:#d7d7d0;
+  --mark:#8c5c06; --gold:#d9a31e; --body:#a8320f; --water:#2f78a8; --creek:#1b8f6a; --qz:#8a5cc2;
+  --shadow:0 1px 2px rgba(27,28,30,.08),0 8px 24px rgba(27,28,30,.08);
+  --f-display:"Young Serif","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --f-body:"Public Sans","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --step--1:.8125rem; --step-0:1rem; --step-1:1.125rem; --step-2:1.375rem; --step-3:clamp(1.75rem,3.4vw,2.6rem); --step-4:clamp(2.75rem,7.2vw,5.75rem);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#131311; --panel:#1c1c19; --raise:#23231f;
+  --ink:#e8e8e4; --ink-2:#b0b0a8; --ink-3:#8a8a83; --rule:#33332e; --rule-2:#282824;
+  --mark:#e3b04b; --gold:#e8b93a; --body:#e2673a; --water:#62b2e0; --creek:#45c497; --qz:#b08ae0;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#131311; --panel:#1c1c19; --raise:#23231f;
+  --ink:#e8e8e4; --ink-2:#b0b0a8; --ink-3:#8a8a83; --rule:#33332e; --rule-2:#282824;
+  --mark:#e3b04b; --gold:#e8b93a; --body:#e2673a; --water:#62b2e0; --creek:#45c497; --qz:#b08ae0;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:var(--step-0);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--mark);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1220px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+.num{font-variant-numeric:tabular-nums}
+
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px}
+.brand{font-family:var(--f-display);font-size:1.05rem;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand i{width:10px;height:10px;background:var(--mark);transform:rotate(45deg);display:inline-block}
+.bar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{font-size:.8125rem;text-decoration:none;color:var(--ink-2);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.bar nav a:hover{color:var(--ink);background:var(--panel)}
+@media (max-width:900px){.bar nav{display:none}}
+
+.sec{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--rule)}
+.eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);margin:0 0 14px}
+.eyebrow::before{content:"";width:8px;height:8px;background:var(--mark);transform:rotate(45deg);flex:none}
+h1,h2,h3{text-wrap:balance;margin:0}
+h2{font-family:var(--f-display);font-weight:400;font-size:var(--step-3);line-height:1.08;letter-spacing:-.01em}
+h3{font-size:var(--step-0);font-weight:600}
+.lede{max-width:66ch;color:var(--ink-2);font-size:var(--step-1);margin:16px 0 0}
+.sec-head{margin-bottom:clamp(28px,4vw,44px)}
+.note{font-size:.8125rem;color:var(--ink-3);margin:12px 0 0;max-width:72ch}
+.sub{margin-top:clamp(40px,6vw,64px)}
+.sub>h3{font-family:var(--f-display);font-weight:400;font-size:var(--step-2);margin-bottom:6px}
+.sub>p.intro{color:var(--ink-2);margin:0 0 20px;max-width:66ch}
+
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 .9375rem/1 var(--f-body);padding:13px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--ink);cursor:pointer;transition:background .15s,color .15s;min-height:44px}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{background:var(--mark);border-color:var(--mark);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--panel)}
+.chip{font:500 .8125rem/1 var(--f-body);color:var(--ink-2);border:1px solid var(--rule);background:var(--raise);display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;min-height:36px}
+.chip i{width:12px;height:12px;border-radius:3px;flex:none;opacity:.35}
+.chip[aria-pressed="true"]{color:var(--ink);border-color:var(--ink-3)}
+.chip[aria-pressed="true"] i{opacity:1}
+
+/* hero */
+.hero{padding-block:clamp(28px,5vw,56px) clamp(48px,7vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-family:var(--f-display);font-weight:400;font-size:var(--step-4);line-height:.94;letter-spacing:-.02em;margin:6px 0 0}
+.hero h1 span{display:block;color:var(--mark)}
+.hero .lead{font-size:var(--step-1);color:var(--ink-2);max-width:48ch;margin:22px 0 0}
+.coords{font-family:var(--f-mono);font-size:.78rem;color:var(--ink-3);letter-spacing:.03em;margin:0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:28px 0 0;border-top:1px solid var(--rule)}
+.facts div{padding:14px 0 12px;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.facts div:nth-child(odd){padding-right:16px;border-right:1px solid var(--rule)}
+.facts div:nth-child(even){padding-left:16px}
+.facts dt{font-size:.8125rem;color:var(--ink-3)}
+.facts dd{margin:0;font-weight:600;font-size:clamp(1.4rem,2.4vw,1.9rem);letter-spacing:-.01em;line-height:1.15;font-variant-numeric:tabular-nums}
+.facts dd small{font-size:.55em;font-weight:500;color:var(--ink-2);margin-left:2px}
+.facts dd.word{font-size:clamp(1.05rem,1.7vw,1.3rem)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+
+.plan{position:relative;border:1px solid var(--rule);background:linear-gradient(180deg,var(--raise),var(--panel));border-radius:4px;margin:0;display:flex;flex-direction:column}
+.plan .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:14px 16px 0}
+.plan .head span{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.plan .svgbox{position:relative;height:clamp(460px,56vw,660px)}
+.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.plan .layers{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 14px}
+.plan .tick{position:absolute;width:14px;height:14px;border-color:var(--ink-3);border-style:solid;opacity:.6;pointer-events:none}
+.plan .t1{top:10px;left:10px;border-width:1px 0 0 1px}.plan .t2{top:10px;right:10px;border-width:1px 1px 0 0}
+.plan .t3{bottom:10px;left:10px;border-width:0 0 1px 1px}.plan .t4{bottom:10px;right:10px;border-width:0 1px 1px 0}
+.plan text{font-family:var(--f-body)}
+.lay{transition:opacity .25s}
+.lay.off{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion: reduce){.lay{transition:none}}
+
+/* listas, fichas */
+.loc-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,48px)}
+.dist{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.dist li{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr) 76px;align-items:center;gap:12px;padding:7px 0;border-bottom:1px solid var(--rule-2);font-size:.9375rem}
+.dist .b{height:10px;background:var(--rule-2);border-radius:0 4px 4px 0;position:relative}
+.dist .b i{position:absolute;inset:0 auto 0 0;background:var(--water);border-radius:0 4px 4px 0}
+.dist .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.coordbox{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:18px 18px 16px;display:grid;gap:14px;align-content:start}
+.coordbox dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0}
+.coordbox dt{font-size:.8125rem;color:var(--ink-3)}
+.coordbox dd{margin:0;font-family:var(--f-mono);font-size:.875rem;word-break:break-word}
+.near{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.near div{border-top:2px solid var(--mark);padding-top:8px}
+.near b{display:block;font-size:1.4rem;font-weight:600;line-height:1.2;white-space:nowrap}
+.near span{font-size:.8125rem;color:var(--ink-2)}
+.finds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px);border-top:1px solid var(--rule);margin-top:clamp(28px,4vw,40px)}
+.finds div{padding:14px 0;border-bottom:1px solid var(--rule);display:grid;gap:4px;align-content:start}
+.finds b{font-size:1.02rem}
+.finds span{color:var(--ink-2);font-size:.9375rem}
+
+/* números grandes */
+.res{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,48px);align-items:start}
+.bigfig{display:grid;gap:4px;border-top:1px solid var(--rule);padding-top:16px}
+.bigfig b{font-family:var(--f-display);font-weight:400;font-size:clamp(3rem,7vw,5rem);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.bigfig b small{font-family:var(--f-body);font-size:.3em;font-weight:600;letter-spacing:0;margin-left:6px;color:var(--ink-2)}
+.bigfig span{color:var(--ink-2)}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 0;border-top:1px solid var(--rule)}
+.minis div{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.minis div+div{padding-left:12px;border-left:1px solid var(--rule)}
+.minis dt{font-size:.78rem;color:var(--ink-3)}
+.minis dd{margin:0;font-weight:600;font-size:1.25rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.facts-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.facts-list li{padding:10px 0;border-bottom:1px solid var(--rule-2);color:var(--ink-2);font-size:.9375rem}
+.facts-list b{color:var(--ink);font-weight:600}
+
+/* barras em HTML */
+.bars{display:grid;gap:14px}
+.brow{display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr) 92px;gap:12px;align-items:center}
+.brow .n{font-size:.9375rem}
+.brow .n small{display:block;font-size:.78rem;color:var(--ink-3)}
+.brow .t{height:26px;background:var(--rule-2);border-radius:0 4px 4px 0;display:flex;overflow:hidden}
+.brow .t i{height:100%;display:block}
+.brow .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.legend-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.8125rem;color:var(--ink-2);margin:0 0 12px}
+.legend-row span{display:inline-flex;align-items:center;gap:6px}
+.legend-row i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.panelbox{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:clamp(16px,2.4vw,24px)}
+.panelbox h3{margin-bottom:14px}
+
+.prods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,28px)}
+.prod{border-top:2px solid var(--ink);padding-top:14px;display:grid;gap:6px;align-content:start;min-width:0}
+.prod .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.prod b{font-family:var(--f-display);font-weight:400;font-size:clamp(1.9rem,3.6vw,2.6rem);line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.prod b small{font-family:var(--f-body);font-size:.36em;font-weight:600;color:var(--ink-2);margin-left:4px}
+.prod p{margin:0;color:var(--ink-2);font-size:.9375rem}
+
+.strat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px)}
+.strat article{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:6px;align-content:start}
+.strat p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.strat .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.strat .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+
+.geoq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.geoq figure{margin:0;display:grid;gap:6px;min-width:0}
+.geoq img{width:100%;aspect-ratio:7/10;object-fit:cover;object-position:top left;border:1px solid var(--rule);border-radius:4px;display:block;background:var(--raise)}
+.geoq figcaption{font-size:.8125rem;color:var(--ink-2)}
+.geoq figcaption b{color:var(--ink)}
+
+.photo-row{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-top:clamp(24px,3vw,32px)}
+.photo-row figure{margin:0;display:grid;gap:6px;min-width:0}
+.photo-row img{width:100%;height:clamp(160px,22vw,260px);object-fit:cover;border-radius:4px;border:1px solid var(--rule);display:block}
+.photo-row figcaption{font-size:.8125rem;color:var(--ink-2)}
+
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.gallery figure{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.gallery button{all:unset;cursor:zoom-in;display:block;aspect-ratio:1/1;overflow:hidden;border-radius:4px;border:1px solid var(--rule);background:var(--panel)}
+.gallery button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.gallery button:hover img{transform:scale(1.04)}
+.gallery figcaption{display:grid;gap:2px;font-size:.8125rem;color:var(--ink-2)}
+.gallery figcaption b{color:var(--ink);font-weight:600;font-size:.875rem;line-height:1.3}
+.gallery .wide{grid-column:span 2;grid-row:span 2}
+.gallery .wide button{aspect-ratio:auto;height:100%;min-height:260px}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(94vw,1100px);max-height:92vh;color:#e8e8e4}
+dialog.lb::backdrop{background:rgba(10,10,9,.84)}
+dialog.lb img{display:block;max-width:100%;max-height:80vh;margin:auto;border-radius:4px}
+dialog.lb p{margin:10px 0 0;font-size:.9375rem;text-align:center}
+dialog.lb button{position:absolute;top:8px;right:8px;font:600 .875rem/1 var(--f-body);background:rgba(20,20,18,.7);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:12px 14px;cursor:pointer}
+
+/* negócio */
+.deal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.mandate{border:1px solid var(--ink);border-radius:4px;padding:clamp(18px,3vw,28px);display:grid;gap:12px;background:var(--raise)}
+.mandate .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.mandate b.big{font-family:var(--f-display);font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;letter-spacing:-.02em}
+.mandate p{margin:0;color:var(--ink-2)}
+.mandate ul{margin:4px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.mandate li{padding:9px 0;border-bottom:1px solid var(--rule-2);font-size:.9375rem;display:flex;gap:10px;align-items:baseline}
+.mandate li:last-child{border-bottom:0}
+.mandate li::before{content:"";width:7px;height:7px;background:var(--mark);transform:rotate(45deg);flex:none;position:relative;top:-1px}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule);display:grid}
+.timeline li{position:relative;padding:0 0 18px 22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 14px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;background:var(--raise);border:2px solid var(--ink-3);transform:rotate(45deg)}
+.timeline li.now::before{background:var(--mark);border-color:var(--mark)}
+.timeline time{font-family:var(--f-mono);font-size:.8125rem;color:var(--ink-3);padding-top:2px}
+.timeline span{color:var(--ink-2);font-size:.9375rem}
+.timeline b{color:var(--ink);font-weight:600}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px);margin-top:clamp(28px,4vw,40px)}
+.terms article{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:6px;align-content:start}
+.terms p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.terms .n{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;color:var(--ink-3)}
+.callout-note{margin-top:clamp(24px,3vw,32px);border-left:3px solid var(--mark);padding:10px 0 10px 16px;color:var(--ink-2);font-size:.9375rem;max-width:80ch}
+
+/* ficha */
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
+.spec dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);border-top:1px solid var(--rule)}
+.spec dt,.spec dd{padding:11px 0;border-bottom:1px solid var(--rule);margin:0;font-size:.9375rem}
+.spec dt{color:var(--ink-3);padding-right:12px}
+.spec dd{font-weight:500;font-variant-numeric:tabular-nums}
+.sources{margin-top:clamp(28px,4vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;font-size:.875rem;color:var(--ink-2)}
+.sources h3{font-size:.75rem;font-family:var(--f-mono);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:8px}
+.sources ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.sources p{margin:0 0 8px}
+
+.close{background:var(--ink);color:var(--paper);padding-block:clamp(48px,7vw,80px)}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.close h2{color:var(--paper)}
+.close p{color:color-mix(in srgb,var(--paper) 72%,var(--ink));max-width:56ch;margin:12px 0 0}
+.close .contact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:18px 0 0;font-size:.9375rem}
+.close .contact dt{color:color-mix(in srgb,var(--paper) 60%,var(--ink))}
+.close .contact dd{margin:0;font-family:var(--f-mono);word-break:break-word}
+.close .btn.primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.close .btn.primary:hover{background:var(--mark);border-color:var(--mark);color:#fff}
+.close .btn.ghost{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 50%,var(--ink))}
+.close .btn.ghost:hover{background:color-mix(in srgb,var(--paper) 10%,var(--ink))}
+footer{padding-block:24px;font-size:.8125rem;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.tip{position:fixed;z-index:50;pointer-events:none;background:var(--raise);color:var(--ink);border:1px solid var(--rule);border-radius:6px;box-shadow:var(--shadow);padding:8px 10px;font-size:.8125rem;line-height:1.35;min-width:120px;max-width:280px;transform:translate(-50%,calc(-100% - 12px))}
+.tip strong{display:block;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.tip span{color:var(--ink-2);display:block}
+
+@media (max-width:980px){
+  .hero .wrap,.loc-grid,.res,.deal{grid-template-columns:minmax(0,1fr)}
+  .prods,.geoq{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:680px){
+  .strat,.spec,.sources,.terms,.finds{grid-template-columns:minmax(0,1fr)}
+  .close .wrap{grid-template-columns:minmax(0,1fr)}
+  .dist li{grid-template-columns:minmax(0,1fr) 70px;grid-template-areas:"n v" "b b";gap:6px 12px}
+  .dist .n{grid-area:n}.dist .v{grid-area:v}.dist .b{grid-area:b}
+  .brow{grid-template-columns:minmax(0,1fr) 84px;grid-template-areas:"n v" "t t";gap:6px 12px}
+  .brow .n{grid-area:n}.brow .v{grid-area:v}.brow .t{grid-area:t}
+  .facts dd{font-size:1.35rem}
+  .minis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .minis div:nth-child(3){grid-column:1/-1;border-left:0;padding-left:0}
+  .timeline li{grid-template-columns:minmax(0,1fr)}
+  .photo-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .photo-row figure:first-child{grid-column:1/-1}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery .wide{grid-column:span 2;grid-row:auto}
+  .plan .svgbox{height:min(118vw,560px)}
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary:hover{color:#1c1c1a}}
+:root[data-theme="dark"] .btn.primary:hover{color:#1c1c1a}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><i aria-hidden="true"></i>Projeto Curionópolis</a>
+    <nav aria-label="Seções">
+      <a href="#localizacao">Localização</a>
+      <a href="#ouro">Ouro primário</a>
+      <a href="#rejeitos">Rejeitos</a>
+      <a href="#silicio">Silício</a>
+      <a href="#geologia">Geologia</a>
+      <a href="#fotos">Fotos</a>
+      <a href="#vizinhanca">Vizinhança</a>
+      <a href="#negocio">Negócio</a>
+      <a href="#ficha">Ficha técnica</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="coords">Curionópolis e Marabá, PA · Província Mineral de Carajás</p>
+      <h1>Projeto <span>Curionópolis</span></h1>
+      <p class="lead">Área de 628,5 hectares em Curionópolis, na Província Mineral de Carajás. O relatório final de pesquisa, aprovado pela ANM para ouro, apresenta 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos dos antigos garimpos e 17 milhões de toneladas de quartzito com 99% de sílica.</p>
+      <dl class="facts">
+        <div><dt>área do processo na ANM</dt><dd>628,5 <small>ha</small></dd></div>
+        <div><dt>ouro contido no minério primário</dt><dd>33,0 <small>t Au</small></dd></div>
+        <div><dt>teor médio do ouro primário</dt><dd>2,4 <small>g/t</small></dd></div>
+        <div><dt>quartzito com 99,14% de SiO₂</dt><dd>17,1 <small>Mt</small></dd></div>
+        <div><dt>ouro, paládio e platina nos rejeitos</dt><dd>799 <small>kg</small></dd></div>
+        <div><dt>fase do processo na ANM</dt><dd class="word">Direito de requerer a lavra</dd></div>
+      </dl>
+      <div class="ctas">
+        <a class="btn primary" href="#ouro">Ver o ouro primário</a>
+        <a class="btn ghost" href="#contato">Falar com a corretora</a>
+      </div>
+    </div>
+    <figure class="plan" id="plan" aria-label="Planta da área com os corpos de ouro, os rejeitos, o quartzito e as anomalias de ouro no solo">
+      <div class="head"><span>Planta da área · redesenhada do relatório final</span><span id="plan-hint">Passe o cursor nos corpos</span></div>
+      <div class="svgbox">
+        <svg id="plan-svg" viewBox="-160 -260 3760 5380" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Polígono em L de 628,5 hectares. No bloco norte, três corpos de ouro primário ao longo de uma falha, o rejeito do Sereno e a Grota Rica, e a zona de quartzito no noroeste. Corpo 4 no degrau e corpo 5 na faixa oeste."></svg>
+        <span class="tick t1"></span><span class="tick t2"></span><span class="tick t3"></span><span class="tick t4"></span>
+      </div>
+      <div class="layers" role="group" aria-label="Camadas da planta">
+        <button type="button" class="chip" data-l="corpos" aria-pressed="true"><i style="background:var(--body)"></i>Corpos de ouro</button>
+        <button type="button" class="chip" data-l="anom" aria-pressed="true"><i style="background:var(--gold)"></i>Ouro no solo</button>
+        <button type="button" class="chip" data-l="rejeitos" aria-pressed="true"><i style="background:var(--water)"></i>Rejeitos</button>
+        <button type="button" class="chip" data-l="qz" aria-pressed="true"><i style="background:var(--qz)"></i>Quartzito</button>
+        <button type="button" class="chip" data-l="furos" aria-pressed="false"><i style="background:var(--ink)"></i>Furos de sonda</button>
+        <button type="button" class="chip" data-l="estrada" aria-pressed="true"><i style="background:var(--ink-3)"></i>Estrada</button>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="localizacao">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Localização</p>
+      <h2>Em Curionópolis, coração de Carajás</h2>
+      <p class="lede">A área fica em Curionópolis, com a porção norte em Marabá, a poucos quilômetros da antiga cava que fez a maior corrida do ouro do país. Está na bacia do rio Sereno, na província mineral de Carajás, e é cortada por estrada.</p>
+    </div>
+    <div class="loc-grid">
+      <div>
+        <h3 style="margin-bottom:12px">Distância em linha reta até a sede de cada município</h3>
+        <ul class="dist" id="dist"></ul>
+        <p class="note">Distâncias do centro da área até a sede municipal, arredondadas a 5 km. Por estrada são maiores.</p>
+      </div>
+      <div class="coordbox">
+        <h3>Onde fica</h3>
+        <dl>
+          <dt>Municípios</dt><dd>Curionópolis e Marabá, PA</dd>
+          <dt>Região</dt><dd>Província Mineral de Carajás, bacia do rio Sereno</dd>
+          <dt>Forma</dt><dd>L de 3,4 km leste-oeste por 4,9 km norte-sul</dd>
+          <dt>Acesso</dt><dd>Estrada atravessa a área, ao sul do bloco norte</dd>
+          <dt>Coordenadas</dt><dd>enviadas após acordo de confidencialidade</dd>
+        </dl>
+        <div class="near">
+          <div><b>≈ 20 km</b><span>da sede de Curionópolis, em linha reta</span></div>
+          <div><b>≈ 30 km</b><span>de Parauapebas, em linha reta</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ouro">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Ouro primário</p>
+      <h2>33 toneladas de ouro em cinco corpos</h2>
+      <p class="lede">A reserva de ouro em rocha foi estimada com 85 furos de sonda de 50&nbsp;m cada. Os furos foram agrupados em cinco corpos: C1, C2 e C3 juntos no bloco norte, ao longo de uma falha de empurrão, C4 no degrau do L e C5 na faixa oeste. Todos coincidem com as anomalias de ouro da geoquímica de solo.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b>33,0<small>t Au</small></b><span>ouro contido, cerca de 1,06 milhão de onças</span></div>
+        <dl class="minis">
+          <div><dt>minério primário</dt><dd>13,7 Mt</dd></div>
+          <div><dt>teor médio</dt><dd>2,4 g/t</dd></div>
+          <div><dt>medido</dt><dd>94%</dd></div>
+        </dl>
+        <ul class="facts-list" style="margin-top:20px">
+          <li><b>Medido: 31,1 t de ouro</b> nos corpos C1 a C5. <b>Indicado: 1,9 t</b>, em C1 a C3.</li>
+          <li><b>Rocha hospedeira:</b> os corpos 1 a 4 estão em metabasalto; o corpo 5, em metassiltito.</li>
+          <li><b>Na Área 1</b> (corpos 1 a 3) o levantamento também marcou uma anomalia de condutividade.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Ouro contido por corpo, em toneladas</h3>
+        <div class="legend-row"><span><i style="background:var(--body)"></i>Medido</span><span><i style="background:color-mix(in srgb,var(--body) 40%,var(--raise))"></i>Indicado</span></div>
+        <div class="bars" id="bars-au"></div>
+        <p class="note">Categorias e tonelagens do relatório final de pesquisa. 13,75 Mt a 2,4 g/t equivalem a 33,0 t, o mesmo total da soma por corpo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="rejeitos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Rejeitos</p>
+      <h2>Ouro, paládio e platina nos rejeitos dos garimpos</h2>
+      <p class="lede">Os rejeitos acumulados nas drenagens da área foram sondados com 39 furos. No igarapé Sereno e na Grota Rica o ouro vem acompanhado de paládio e platina, em material raso, com 6 a 8 m de espessura média.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b>1,25<small>Mt</small></b><span>de rejeito a 0,4 g/t de ouro</span></div>
+        <dl class="minis">
+          <div><dt>ouro</dt><dd>502 kg</dd></div>
+          <div><dt>paládio</dt><dd>186 kg</dd></div>
+          <div><dt>platina</dt><dd>112 kg</dd></div>
+        </dl>
+        <ul class="facts-list" style="margin-top:20px">
+          <li><b>Igarapé Sereno:</b> 294 a 1.291 ppb de ouro nos furos, média de 344 ppb. Área de 10,3&nbsp;ha, 6,2&nbsp;m de espessura média.</li>
+          <li><b>Grota Rica:</b> 121 a 1.032 ppb de ouro, média de 378 ppb. Área de 1,7&nbsp;ha, 8,2&nbsp;m de espessura média. Sondagem vertical NQ, 2.888&nbsp;m perfurados.</li>
+          <li><b>Grota do Arroz:</b> também sondada, com resultado insatisfatório.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Metais nos rejeitos, em quilos</h3>
+        <div class="legend-row"><span><i style="background:var(--water)"></i>Igarapé Sereno</span><span><i style="background:var(--creek)"></i>Grota Rica</span></div>
+        <div class="bars" id="bars-rej"></div>
+        <p class="note">Paládio e platina foram indicados à ANM em 2017. Em 2026 a agência pediu ao titular a descrição desses trabalhos e a tabela de reservas das quatro substâncias.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="silicio">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Silício</p>
+      <h2>17 milhões de toneladas de quartzito de alta pureza</h2>
+      <p class="lede">No noroeste da área afloram metarenitos e quartzitos com 99,14% de SiO₂. Pelo teor e pela dureza, o relatório indica o material como matéria-prima para a indústria de silício.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b>17,1<small>Mt</small></b><span>de quartzito com 99,14% de SiO₂</span></div>
+        <dl class="minis">
+          <div><dt>medida</dt><dd>10,0 Mt</dd></div>
+          <div><dt>indicada</dt><dd>7,1 Mt</dd></div>
+          <div><dt>SiO₂</dt><dd>99,14%</dd></div>
+        </dl>
+      </div>
+      <div class="panelbox">
+        <h3>Reserva de quartzito, em milhões de toneladas</h3>
+        <div class="legend-row"><span><i style="background:var(--qz)"></i>Medida</span><span><i style="background:color-mix(in srgb,var(--qz) 40%,var(--raise))"></i>Indicada</span></div>
+        <div class="bars" id="bars-qz"></div>
+        <p class="note">O relatório final cita conversas com um produtor de silício metálico do Pará para arrendamento ou venda do quartzito. O silício foi comunicado à ANM em 2018 e está entre as substâncias que a agência pediu para analisar.</p>
+      </div>
+    </div>
+    <div class="photo-row">
+      <figure><img src="img/quartzito-caminhonete.jpg" alt="Paredão de quartzito claro com uma caminhonete à frente" loading="lazy"><figcaption>Paredão de quartzito, com caminhonete para escala.</figcaption></figure>
+      <figure><img src="img/quartzito-frente.jpg" alt="Frente de rocha de quartzito" loading="lazy"><figcaption>Frente de quartzito.</figcaption></figure>
+      <figure><img src="img/quartzito-fragmentos.jpg" alt="Chão coberto de fragmentos brancos de quartzito" loading="lazy"><figcaption>Fragmentos de quartzito no chão.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="geologia">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Geologia e pesquisa</p>
+      <h2>Metabasalto, quartzitos e a falha que guia o ouro</h2>
+      <p class="lede">A pesquisa combinou geoquímica de solo em malha sobre toda a área, mapeamento geológico e sondagem. Os mapas são de 2018, com base geológica do Serviço Geológico do Brasil. No bloco norte, as anomalias de ouro acompanham uma falha de empurrão de direção nordeste.</p>
+    </div>
+    <div class="strat">
+      <article><span class="k"><i class="sw" style="background:var(--body)"></i>Leste do bloco norte e degrau</span><h3>Metabasalto</h3><p>Hospeda os corpos de ouro C1 a C4, no leste do bloco norte e no degrau do L.</p></article>
+      <article><span class="k"><i class="sw" style="background:var(--qz)"></i>Noroeste do bloco norte</span><h3>Quartzito silicoso com conglomerado</h3><p>A rocha da reserva de silício, com 99,14% de SiO₂.</p></article>
+      <article><span class="k"><i class="sw" style="background:var(--water)"></i>Centro e oeste</span><h3>Quartzito carbonático</h3><p>Entre o metabasalto e o quartzito silicoso, cortado por uma zona de fratura de direção norte-sul.</p></article>
+      <article><span class="k"><i class="sw" style="background:var(--ink-3)"></i>Faixa oeste</span><h3>Metassiltitos e conglomerado</h3><p>Metassiltito vermelho, metassiltito com quartzo e conglomerado polimítico. Hospedam o corpo C5.</p></article>
+    </div>
+    <div class="sub">
+      <h3>Geoquímica de solo</h3>
+      <p class="intro">Mapas de isoteores do relatório final. Vermelho indica os teores mais altos. Arsênio e cobre acompanham o ouro no bloco norte.</p>
+      <div class="geoq">
+        <figure><img src="img/geoq-au.jpg" alt="Mapa de ouro no solo" loading="lazy"><figcaption><b>Ouro</b> · até 2,23 ppm</figcaption></figure>
+        <figure><img src="img/geoq-as.jpg" alt="Mapa de arsênio no solo" loading="lazy"><figcaption><b>Arsênio</b> · até 7,1 ppm</figcaption></figure>
+        <figure><img src="img/geoq-cu.jpg" alt="Mapa de cobre no solo" loading="lazy"><figcaption><b>Cobre</b> · até 123 ppm</figcaption></figure>
+        <figure><img src="img/geoq-ni.jpg" alt="Mapa de níquel no solo" loading="lazy"><figcaption><b>Níquel</b> · até 58 ppm</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fotos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Fotos</p>
+      <h2>Do campo ao relatório</h2>
+      <p class="lede">Fotos de campo e figuras do relatório de pesquisa. Toque numa foto para ampliar.</p>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<section class="sec" id="vizinhanca">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Vizinhança</p>
+      <h2>Ao lado da jazida da maior corrida do ouro do Brasil</h2>
+      <p class="lede">A área faz divisa com processos do antigo distrito garimpeiro. No entorno, os mapas de direitos minerários marcam ocorrências de ouro, paládio e platina (Marlon, Banana e outras) e de cromo e platinoides (Luanga). Os números abaixo são da jazida histórica vizinha, não da área à venda.</p>
+    </div>
+    <div class="prods">
+      <article class="prod"><span class="k">Produção garimpeira</span><b>2<small>Moz</small></b><p>Estimativa de ouro produzido nos anos 1980, com platina e paládio, numa cava de 400 × 300 m.</p></article>
+      <article class="prod"><span class="k">Garimpeiros</span><b>70<small>mil</small></b><p>No auge da corrida, iniciada com a descoberta em 1979.</p></article>
+      <article class="prod"><span class="k">Furo FD-0032</span><b>4.709<small>g/t</small></b><p>43 m com ouro, mais 204 g/t de platina e 1.174 g/t de paládio, em furo da CVRD, hoje Vale.</p></article>
+      <article class="prod"><span class="k">Sondagem da CVRD</span><b>200<small>+ furos</small></b><p>Feitos de 1980 a 1998. A mineralização segue sob a cava, entre 150 e 350 m de profundidade.</p></article>
+    </div>
+    <div class="finds">
+      <div><b>Controle estrutural</b><span>A zona rica da jazida ocupa a charneira de uma dobra que mergulha suavemente para sudoeste, num sistema hidrotermal posterior à deformação regional.</span></div>
+      <div><b>Ouro com platinoides</b><span>Na jazida, ouro e platinoides ocorrem como metais e ligas, com oxidação até cerca de 300 m. A mesma associação aparece nos rejeitos desta área.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="negocio">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Negócio</p>
+      <h2>Apresentação pela CSC</h2>
+      <p class="lede">A CSC apresenta o Projeto Curionópolis. A identificação do processo, a poligonal oficial e as condições comerciais são enviadas diretamente aos interessados, depois do acordo de confidencialidade.</p>
+    </div>
+    <div class="deal">
+      <div class="mandate">
+        <span class="k">Corretora</span>
+        <b class="big">CSC</b>
+        <p>Condições comerciais tratadas em reunião com a corretora.</p>
+        <span class="k" style="margin-top:6px">O dossiê inclui</span>
+        <ul>
+          <li>Número do processo, poligonal oficial e arquivo para Google Earth</li>
+          <li>Relatório final de pesquisa e pareceres da ANM</li>
+          <li>Mapas de sondagem, geoquímica e geologia</li>
+          <li>Títulos, despachos e publicações no Diário Oficial</li>
+          <li>Fotos de campo</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-bottom:14px">Histórico do processo</h3>
+        <ol class="timeline">
+          <li><time>2007</time><span><b>Permissão de lavra garimpeira</b> de ouro sobre a mesma área, por cinco anos.</span></li>
+          <li><time>2009</time><span><b>Licença de instalação estadual</b> para a infraestrutura de extração e beneficiamento de ouro.</span></li>
+          <li><time>2011</time><span><b>Alvará de pesquisa</b> de ouro, prorrogado em 2015 por mais três anos.</span></li>
+          <li><time>2014 a 2018</time><span><b>Sondagem, geoquímica e mapeamento.</b> Relatório parcial com paládio e platina (2017) e comunicação do silício (2018).</span></li>
+          <li><time>2018</time><span><b>Relatório final de pesquisa</b> para ouro, paládio, platina e silício.</span></li>
+          <li><time>2020</time><span><b>ANM aprova o relatório final para ouro.</b> O processo passa à fase de direito de requerer a lavra.</span></li>
+          <li class="now"><time>2026</time><span><b>ANM pede complementação</b> para incluir paládio, platina e silício, com estudo de viabilidade das quatro substâncias. Exigência publicada em fevereiro.</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="terms">
+      <article><span class="n">01</span><h3>Acordo de confidencialidade</h3><p>Primeiro passo para receber a identificação do processo, a localização exata e o dossiê.</p></article>
+      <article><span class="n">02</span><h3>Reunião com a corretora</h3><p>Condições comerciais e esclarecimento de dúvidas sobre a documentação.</p></article>
+      <article><span class="n">03</span><h3>Visita técnica</h3><p>Recomendada na estação seca, de junho a outubro.</p></article>
+      <article><span class="n">04</span><h3>Próximos passos na ANM</h3><p>Atender à exigência de 2026, requerer a concessão de lavra com o plano de aproveitamento econômico e obter o licenciamento ambiental da lavra.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ficha">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Ficha técnica</p>
+      <h2>Dados do projeto</h2>
+    </div>
+    <div class="spec">
+      <dl>
+        <dt>Denominação</dt><dd>Projeto Curionópolis</dd>
+        <dt>Substância aprovada</dt><dd>Ouro</dd>
+        <dt>Outras substâncias</dt><dd>Paládio, platina e silício (quartzito)</dd>
+        <dt>Fase na ANM</dt><dd>Direito de requerer a lavra</dd>
+        <dt>Municípios</dt><dd>Curionópolis e Marabá, PA</dd>
+        <dt>Área</dt><dd>628,5 ha</dd>
+        <dt>Forma</dt><dd>L, 3,4 km por 4,9 km</dd>
+        <dt>Região</dt><dd>Província Mineral de Carajás, bacia do rio Sereno</dd>
+        <dt>Distâncias</dt><dd>≈ 20 km de Curionópolis e 30 km de Parauapebas, em linha reta</dd>
+        <dt>Licenciamento</dt><dd>Licença ambiental de lavra a obter</dd>
+      </dl>
+      <dl>
+        <dt>Ouro primário</dt><dd>13,75 Mt a 2,4 g/t</dd>
+        <dt>Ouro contido</dt><dd>33,0 t (medido 31,1 t · indicado 1,9 t)</dd>
+        <dt>Corpos</dt><dd>5 (C1 a C5)</dd>
+        <dt>Sondagem</dt><dd>85 furos de 50 m no primário; 39 furos nos rejeitos</dd>
+        <dt>Rejeitos</dt><dd>1,25 Mt a 0,4 g/t</dd>
+        <dt>Metais nos rejeitos</dt><dd>502 kg Au · 186 kg Pd · 112 kg Pt</dd>
+        <dt>Quartzito</dt><dd>17,1 Mt com 99,14% de SiO₂</dd>
+        <dt>Geoquímica</dt><dd>Malha de solo em toda a área (Au, As, Cu, Ni)</dd>
+        <dt>Relatório final</dt><dd>2018, aprovado para ouro em 2020</dd>
+        <dt>Corretora</dt><dd>CSC</dd>
+      </dl>
+    </div>
+    <div class="sources">
+      <div>
+        <h3>Fontes</h3>
+        <ul>
+          <li>Área e poligonal: alvará de pesquisa e permissão de lavra garimpeira da área.</li>
+          <li>Reservas, sondagem e rejeitos: relatório final de pesquisa (2018) e parecer técnico da ANM de janeiro de 2026.</li>
+          <li>Mapas de corpos, geoquímica e geologia: figuras do relatório final (maio de 2018), redesenhadas sobre a poligonal oficial.</li>
+          <li>Fase do processo: Diário Oficial da União de 3 de fevereiro de 2026.</li>
+          <li>Jazida vizinha: material de apresentação do distrito garimpeiro vizinho (2008).</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sobre os números</h3>
+        <p>As reservas são as declaradas no relatório final de pesquisa, nas categorias medida e indicada. A ANM aprovou o relatório para ouro em 2020 e, em 2026, pediu complementação para incluir paládio, platina e silício. Não há relatório no padrão JORC ou NI 43-101.</p>
+        <p>Onças calculadas a partir das toneladas (1 kg = 32,15 onças troy). Na planta, os corpos, as anomalias, os rejeitos e o quartzito foram redesenhados das figuras do relatório, com erro de posição de algumas dezenas de metros, em coordenadas locais.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Fale com a corretora</h2>
+      <p>Para assinar o acordo de confidencialidade, receber o dossiê ou agendar uma reunião.</p>
+      <dl class="contact">
+        <dt>Corretor</dt><dd>Sandoval Carvalho, corretor de substâncias minerais</dd>
+        <dt>Telefone</dt><dd id="ct-phone">(31) 99236-5122</dd>
+        <dt>E-mail</dt><dd id="ct-mail">sandovalcarvalho10@gmail.com</dd>
+        <dt>Empresa</dt><dd>CSC · CNPJ 32.750.851/0001-48 · Congonhas, MG</dd>
+      </dl>
+    </div>
+    <div class="ctas" style="margin-top:0">
+      <button class="btn primary" type="button" id="copy-phone">Copiar telefone</button>
+      <button class="btn ghost" type="button" id="copy-mail">Copiar e-mail</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Projeto Curionópolis · Curionópolis e Marabá, PA</span><span>Material de apresentação. Dados técnicos do relatório final de pesquisa e de documentos da ANM.</span></div></footer>
+
+<div class="tip" id="tip" hidden></div>
+<dialog class="lb" id="lb"><button type="button" id="lb-close">Fechar</button><img id="lb-img" alt=""><p id="lb-cap"></p></dialog>
+
+<script id="plan-data" type="application/json">{"poly":[[3383,3493],[3387,4917],[12,4925],[0,1],[279,0],[285,2602],[841,2600],[843,3499]],"c123":[[[2115,4482],[2127,4469],[2096,4438],[2127,4406],[2158,4406],[2196,4293],[2190,4224],[2215,4199],[2265,4099],[2252,4036],[2215,4061],[2183,4030],[2221,3992],[2252,4023],[2290,3992],[2321,4023],[2321,4042],[2396,4042],[2434,3992],[2490,3992],[2584,3891],[2590,3847],[2628,3797],[2634,3741],[2621,3728],[2590,3753],[2559,3722],[2590,3691],[2621,3716],[2628,3703],[2628,3584],[2621,3578],[2590,3603],[2559,3571],[2590,3540],[2621,3559],[2621,3515],[2284,3508],[2208,3527],[2152,3527],[2140,3540],[2171,3578],[2133,3615],[2115,3596],[2096,3596],[2008,3772],[1977,3804],[1946,3804],[1858,3697],[1827,3684],[1789,3647],[1808,3628],[1808,3603],[1752,3552],[1777,3521],[1602,3521],[1620,3559],[1589,3590],[1577,3578],[1558,3584],[1564,3634],[1589,3628],[1620,3659],[1602,3697],[1739,3703],[1789,3722],[1827,3760],[1839,3816],[1871,3866],[1871,3910],[1952,4004],[1989,3998],[2040,4048],[2102,4048],[2102,4030],[2140,3992],[2171,4023],[2171,4073],[2152,4099],[2158,4149],[2140,4199],[2158,4237],[2127,4268],[2090,4237],[2083,4218],[2052,4224],[2058,4243],[2027,4274],[1996,4243],[2008,4224],[1971,4212],[1958,4224],[1964,4369],[2027,4406],[2096,4475]]],"c4":[[[813,3270],[838,3245],[838,3226],[807,3195],[788,3213],[763,3213],[738,3188],[769,3157],[807,3182],[838,3151],[838,3119],[801,3094],[782,3113],[744,3113],[701,3132],[682,3163],[707,3163],[732,3195],[707,3220],[669,3220],[675,3270],[713,3264],[751,3301],[751,3282],[776,3257],[801,3282],[782,3308],[788,3320],[838,3333]]],"c5":[[[81,2021],[31,2033],[12,2058],[62,2152],[81,2171],[131,2203],[150,2203],[175,2178],[175,2096]]],"anom":[[[160,2150],[160,2117],[116,2055],[40,2028],[18,2052],[19,2241],[73,2247]],[[819,3296],[805,3005],[751,3021],[665,3120],[666,3233],[732,3305],[775,3312]],[[1820,3546],[1766,3541],[1712,3569],[1614,3533],[1517,3543],[1496,3624],[1508,3646],[1605,3647],[1682,3730],[1779,3686],[1778,3641],[1820,3569]],[[1806,3956],[1784,3936],[1815,3898],[1848,3929],[1827,3965],[1871,3961],[2013,4048],[2046,4045],[2109,3993],[2151,3920],[2194,3916],[2261,4000],[2304,3995],[2326,4016],[2368,3988],[2390,4009],[2476,4000],[2539,3948],[2549,3890],[2580,3853],[2568,3820],[2620,3758],[2636,3554],[2486,3524],[2165,3557],[2089,3542],[2005,3652],[1855,3712],[1781,3788],[1761,3881],[1783,3902],[1784,3981]],[[2238,4459],[2235,4322],[2179,4202],[2200,4177],[2188,4144],[2112,4106],[2080,4144],[2026,4138],[1918,4184],[1901,4403],[1956,4466],[2088,4544],[2153,4548]]],"silicio":[[[1595,4805],[1533,4729],[1418,4630],[1367,4696],[1331,4663],[1357,4581],[1303,4434],[1291,4213],[1334,4156],[1377,4153],[1448,4211],[1448,4246],[1474,4262],[1526,4205],[1550,4106],[1533,4072],[1550,4044],[1548,3939],[1390,3729],[1389,3694],[1232,3546],[1171,3524],[893,3533],[832,3493],[832,3458],[797,3434],[528,3391],[354,3402],[285,3486],[268,3610],[383,3867],[541,4025],[655,4088],[742,4100],[909,4221],[831,4315],[788,4327],[710,4395],[623,4508],[625,4766],[573,4823],[354,4830],[301,4807],[275,4826],[213,4786],[108,4785],[47,4816],[47,4887],[547,4870],[714,4903],[1116,4883],[1142,4908],[1247,4901],[1290,4835],[1334,4903],[1578,4895]]],"sereno":[[[1506,3577],[1506,3601],[1529,3625],[1521,3640],[1544,3688],[1552,3759],[1598,3846],[1605,3830],[1582,3798],[1590,3782],[1575,3751],[1575,3656],[1522,3569],[1514,3577],[1491,3554],[1506,3530],[1499,3522],[1484,3538],[1468,3538]],[[1613,3965],[1651,3981],[1720,4060],[1774,4180],[1813,4220],[1851,4236],[2013,4259],[2152,4372],[2167,4356],[2206,4364],[2252,4315],[2314,4396],[2330,4436],[2315,4524],[2331,4540],[2331,4565],[2370,4597],[2408,4605],[2463,4678],[2464,4758],[2519,4856],[2527,4896],[2636,4905],[2644,4888],[2612,4831],[2611,4775],[2572,4742],[2549,4742],[2510,4702],[2517,4678],[2502,4645],[2501,4557],[2485,4524],[2493,4516],[2477,4500],[2477,4460],[2298,4291],[2236,4283],[2183,4340],[2152,4340],[2105,4291],[2005,4227],[1866,4196],[1697,3996],[1697,3973],[1690,3981],[1636,3925],[1636,3877],[1598,3846]]],"grota":[[1889,4188],[1866,4156],[1874,4124],[1881,3964],[1858,3901],[1881,3869],[1877,3838],[1923,3806],[1930,3774],[1926,3742],[1942,3711],[1933,3553],[1956,3490],[1933,3427]],"furos":[[2129,4539],[2222,4536],[2024,4439],[2131,4436],[2230,4436],[1936,4345],[2027,4343],[2129,4343],[2221,4340],[2382,4278],[2629,4269],[1923,4244],[2483,4254],[2028,4242],[2129,4241],[2222,4237],[2397,4227],[2629,4219],[2025,4163],[2125,4160],[2438,4051],[2140,4051],[1990,4048],[2290,4046],[1842,4032],[2221,4025],[2588,3959],[1839,3877],[2140,3880],[2288,3877],[2436,3875],[2629,3872],[1989,3871],[1682,3759],[1789,3759],[1591,3730],[2137,3731],[1990,3723],[2673,3720],[2287,3726],[2586,3721],[2438,3713],[1504,3660],[1820,3655],[1589,3659],[1692,3656],[2138,3579],[2284,3577],[2436,3567],[2590,3571],[1510,3558],[1592,3557],[1792,3555],[1890,3552],[1691,3556],[846,3384],[583,3384],[776,3363],[707,3349],[704,3295],[774,3281],[848,3280],[846,3187],[703,3190],[773,3188],[841,3055],[201,2372],[209,2316],[158,2126],[5,2079],[5,2023],[52,2019]],"estrada":[[[-305,2987],[320,3056],[945,3131],[1164,3137],[1289,3056],[1570,3106],[2195,3243],[2820,3381],[3445,3550],[3695,3624]],[[1289,3056],[1570,2750],[2195,2200],[2695,1824],[3070,1574],[3445,1437],[3695,1368]]]}</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const clamp=(v,a,b)=>v<a?a:v>b?b:v;
+const nf=(v,d=0)=>Number(v).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+
+/* copiar contato */
+function copyBtn(btn,text,srcSel,label,done){
+  btn.addEventListener('click',()=>{
+    const ok=()=>{btn.textContent=done;setTimeout(()=>btn.textContent=label,2200)};
+    const fb=()=>{const r=document.createRange();r.selectNodeContents($(srcSel));const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Texto selecionado, use Ctrl+C';setTimeout(()=>btn.textContent=label,3000)};
+    try{navigator.clipboard.writeText(text).then(ok,fb)}catch(e){fb()}
+  });
+}
+copyBtn($('#copy-mail'),'sandovalcarvalho10@gmail.com','#ct-mail','Copiar e-mail','E-mail copiado');
+copyBtn($('#copy-phone'),'(31) 99236-5122','#ct-phone','Copiar telefone','Telefone copiado');
+
+/* dica flutuante */
+const tip=$('#tip');
+function showTip(x,y,strong,subs){tip.textContent='';const s=document.createElement('strong');s.textContent=strong;tip.appendChild(s);(subs||[]).forEach(t=>{const p=document.createElement('span');p.textContent=t;tip.appendChild(p)});tip.style.left=clamp(x,150,innerWidth-150)+'px';tip.style.top=y+'px';tip.hidden=false}
+function hideTip(){tip.hidden=true}
+
+/* planta */
+const D=JSON.parse($('#plan-data').textContent);
+const H=4925;
+const P=pts=>pts.map(p=>p[0]+','+(H-p[1])).join(' ');
+const poly=(pts,attrs)=>`<polygon points="${P(pts)}" ${attrs}/>`;
+const line=(pts,attrs)=>`<polyline points="${P(pts)}" fill="none" ${attrs}/>`;
+const NS='vector-effect="non-scaling-stroke"';
+const INFO={
+  c123:['Corpos C1, C2 e C3','28,65 t de ouro (26,74 medido, 1,91 indicado)'],
+  c4:['Corpo C4','2,95 t de ouro, medido'],
+  c5:['Corpo C5','1,43 t de ouro, medido'],
+  sereno:['Rejeito do igarapé Sereno','407 kg Au · 148 kg Pd · 98 kg Pt'],
+  grota:['Rejeito da Grota Rica','95 kg Au · 38 kg Pd · 13 kg Pt'],
+  qz:['Quartzito silicoso','Reserva de 17,1 Mt com 99,14% de SiO₂'],
+  anom:['Ouro no solo','Classe mais alta: 0,08 a 2,23 ppm']
+};
+let s='';
+s+=`<defs><pattern id="hq" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="60" stroke="var(--qz)" stroke-width="14" opacity=".55"/></pattern></defs>`;
+s+=poly(D.poly,`fill="var(--raise)" stroke="none"`);
+s+=`<g class="lay" data-g="qz">${D.silicio.map(c=>poly(c,`fill="color-mix(in srgb,var(--qz) 22%,transparent)" stroke="var(--qz)" stroke-width="1" ${NS} data-k="qz"`)+poly(c,`fill="url(#hq)" stroke="none" pointer-events="none"`)).join('')}</g>`;
+s+=`<g class="lay" data-g="anom">${D.anom.map(c=>poly(c,`fill="color-mix(in srgb,var(--gold) 55%,transparent)" stroke="none" data-k="anom"`)).join('')}</g>`;
+s+=`<g class="lay" data-g="estrada">${D.estrada.map(l=>line(l,`stroke="var(--ink-3)" stroke-width="2" stroke-dasharray="7 5" ${NS}`)).join('')}</g>`;
+s+=`<g class="lay" data-g="rejeitos">${D.sereno.map(c=>poly(c,`fill="var(--water)" stroke="var(--water)" stroke-width="1" ${NS} data-k="sereno"`)).join('')}${line(D.grota,`stroke="var(--creek)" stroke-width="5" stroke-linecap="round" ${NS} data-k="grota"`)}${line(D.grota,`stroke="transparent" stroke-width="90" data-k="grota"`)}</g>`;
+s+=`<g class="lay" data-g="corpos">${['c123','c4','c5'].map(k=>D[k].map(c=>poly(c,`fill="var(--body)" stroke="var(--paper)" stroke-width="1" ${NS} data-k="${k}" tabindex="0"`)).join('')).join('')}</g>`;
+s+=`<g class="lay off" data-g="furos">${D.furos.map(p=>`<circle cx="${p[0]}" cy="${H-p[1]}" r="16" fill="var(--ink)" opacity=".8"/>`).join('')}</g>`;
+s+=poly(D.poly,`fill="none" stroke="var(--ink)" stroke-width="1.6" ${NS}`);
+/* rótulos */
+const T=(x,y,t,a='start',sz=120,w=600,fill='var(--ink)')=>`<text x="${x}" y="${H-y}" text-anchor="${a}" font-size="${sz}" font-weight="${w}" fill="${fill}" paint-order="stroke" stroke="var(--raise)" stroke-width="22" stroke-linejoin="round">${t}</text>`;
+s+=`<g class="lay" data-g="corpos" pointer-events="none">${T(2690,3880,'C1 + C2 + C3')}${T(900,3180,'C4')}${T(230,2085,'C5')}</g>`;
+s+=`<g class="lay" data-g="rejeitos" pointer-events="none">${T(2420,4760,'Sereno','start',105,500,'var(--water)')}${T(1930,3300,'Grota Rica','middle',105,500,'var(--creek)')}</g>`;
+s+=`<g class="lay" data-g="qz" pointer-events="none">${T(760,4560,'Quartzito','middle',110,600,'var(--qz)')}</g>`;
+/* legenda interna, escala e norte no vazio do L */
+const LX=1150,LY=1700; let ly=LY;
+const key=(c,t,hatch)=>{const r=`<rect x="${LX}" y="${H-ly-70}" width="90" height="70" rx="10" fill="${c}"/>`+(hatch?`<rect x="${LX}" y="${H-ly-70}" width="90" height="70" rx="10" fill="url(#hq)"/>`:'')+`<text x="${LX+130}" y="${H-ly-12}" font-size="96" fill="var(--ink-2)">${t}</text>`;ly-=140;return r};
+s+=`<g pointer-events="none">${key('var(--body)','Corpos de ouro primário')}${key('color-mix(in srgb,var(--gold) 55%,transparent)','Ouro no solo, classe mais alta')}${key('var(--water)','Rejeitos de garimpo')}${key('color-mix(in srgb,var(--qz) 22%,transparent)','Quartzito silicoso',true)}`;
+s+=`<line x1="${LX}" x2="${LX+90}" y1="${H-ly-35}" y2="${H-ly-35}" stroke="var(--ink-3)" stroke-width="2" stroke-dasharray="7 5" ${NS}/><text x="${LX+130}" y="${H-ly-12}" font-size="96" fill="var(--ink-2)">Estrada</text></g>`;
+const SX=2150,SY=180;
+s+=`<g pointer-events="none"><rect x="${SX}" y="${H-SY-30}" width="500" height="30" fill="var(--ink)"/><rect x="${SX+500}" y="${H-SY-30}" width="500" height="30" fill="var(--raise)" stroke="var(--ink)" stroke-width="1" ${NS}/><text x="${SX}" y="${H-SY+90}" font-size="92" fill="var(--ink-2)" text-anchor="middle">0</text><text x="${SX+500}" y="${H-SY+90}" font-size="92" fill="var(--ink-2)" text-anchor="middle">500</text><text x="${SX+1000}" y="${H-SY+90}" font-size="92" fill="var(--ink-2)" text-anchor="middle">1.000 m</text></g>`;
+s+=`<g pointer-events="none" transform="translate(3250,${H-2700})"><path d="M0 -150 L55 40 L0 10 L-55 40 Z" fill="var(--ink)"/><text y="-185" font-size="100" font-weight="600" text-anchor="middle" fill="var(--ink)">N</text></g>`;
+const svg=$('#plan-svg'); svg.innerHTML=s;
+svg.addEventListener('pointermove',e=>{const k=e.target.dataset&&e.target.dataset.k;if(k&&INFO[k]){showTip(e.clientX,e.clientY,INFO[k][0],[INFO[k][1]])}else hideTip()});
+svg.addEventListener('pointerleave',hideTip);
+svg.addEventListener('focusin',e=>{const k=e.target.dataset.k;if(k&&INFO[k]){const r=e.target.getBoundingClientRect();showTip(r.left+r.width/2,r.top,INFO[k][0],[INFO[k][1]])}});
+svg.addEventListener('focusout',hideTip);
+document.querySelectorAll('.layers .chip').forEach(b=>b.addEventListener('click',()=>{
+  const on=b.getAttribute('aria-pressed')!=='true'; b.setAttribute('aria-pressed',on);
+  svg.querySelectorAll(`[data-g="${b.dataset.l}"]`).forEach(g=>g.classList.toggle('off',!on));
+}));
+if(matchMedia('(hover:none)').matches) $('#plan-hint').textContent='Toque nos corpos';
+
+/* distâncias */
+const DIST=[['Curionópolis',20,1],['Parauapebas',30],['Eldorado do Carajás',40],['Canaã dos Carajás',65],['Marabá',90]];
+$('#dist').innerHTML=DIST.map(d=>`<li${d[2]?' class="hl"':''}><span class="n">${d[0]}</span><span class="b"><i style="width:${d[1]/90*100}%"></i></span><span class="v">≈ ${d[1]} km</span></li>`).join('');
+
+/* barras */
+const bar=(name,sub,segs,max,val)=>`<div class="brow"><span class="n">${name}${sub?`<small>${sub}</small>`:''}</span><span class="t">${segs.map(s=>`<i style="width:${s[0]/max*100}%;background:${s[1]}"></i>`).join('')}</span><span class="v">${val}</span></div>`;
+const MED='var(--body)',IND='color-mix(in srgb,var(--body) 40%,var(--raise))';
+$('#bars-au').innerHTML=[
+  bar('C1 + C2 + C3','bloco norte',[[26.74,MED],[1.91,IND]],28.65,'28,65 t'),
+  bar('C4','degrau do L',[[2.95,MED]],28.65,'2,95 t'),
+  bar('C5','faixa oeste',[[1.43,MED]],28.65,'1,43 t')
+].join('');
+const SR='var(--water)',GR='var(--creek)';
+$('#bars-rej').innerHTML=[
+  bar('Ouro','Au',[[407.06,SR],[94.54,GR]],501.6,'501,6 kg'),
+  bar('Paládio','Pd',[[148.16,SR],[37.81,GR]],501.6,'186,0 kg'),
+  bar('Platina','Pt',[[98.44,SR],[13.21,GR]],501.6,'111,7 kg')
+].join('');
+$('#bars-qz').innerHTML=bar('Quartzito','99,14% de SiO₂',[[10.04,'var(--qz)'],[7.05,'color-mix(in srgb,var(--qz) 40%,var(--raise))']],17.09,'17,1 Mt');
+
+/* galeria */
+const G=[
+  ['sondagem','Sondagem nos rejeitos','Sonda e compressor na Grota Rica; furos verticais NQ de 5 a 15 m.',1],
+  ['isoteores-grota-rica','Isoteores de ouro na Grota Rica','Teores por furo ao longo do córrego, de 213 a 16.548 ppb no mapa.'],
+  ['rochas-rejeito','Fragmentos do rejeito','Metassiltito, quartzo, filito, hematita e caulinita da Grota Rica.'],
+  ['rochas-regiao','Rochas da região','Caulim, filito com quartzo, metarenito e metassiltito.'],
+  ['quartzito-talude','Frente com talude','Quartzito com blocos soltos na base.']
+];
+$('#gallery').innerHTML=G.map((g,i)=>`<figure class="${g[3]?'wide':''}"><button type="button" data-i="${i}" aria-label="Ampliar: ${g[1]}"><img src="img/${g[0]}.jpg" alt="${g[1]}" loading="lazy"></button><figcaption><b>${g[1]}</b>${g[2]}</figcaption></figure>`).join('');
+const lb=$('#lb');
+$('#gallery').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const g=G[+b.dataset.i];$('#lb-img').src='img/'+g[0]+'.jpg';$('#lb-img').alt=g[1];$('#lb-cap').textContent=g[1]+'. '+g[2];try{lb.showModal()}catch(err){lb.setAttribute('open','')}});
+$('#lb-close').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body></html>

@@ -2,77 +2,102 @@
 
 User-agent: Googlebot
 Allow: /
+Disallow: /dossie/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /dossie/
 
 User-agent: DuckDuckBot
 Allow: /
+Disallow: /dossie/
 
 User-agent: Applebot
 Allow: /
+Disallow: /dossie/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /dossie/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /dossie/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /dossie/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /dossie/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /dossie/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /dossie/
 
 User-agent: Claude-User
 Allow: /
+Disallow: /dossie/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /dossie/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /dossie/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /dossie/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /dossie/
 
 User-agent: CCBot
 Allow: /
+Disallow: /dossie/
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Disallow: /dossie/
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /dossie/
 
 User-agent: Bytespider
 Allow: /
+Disallow: /dossie/
 
 User-agent: Baiduspider
 Allow: /
+Disallow: /dossie/
 
 User-agent: YandexBot
 Allow: /
+Disallow: /dossie/
 
 User-agent: YisouSpider
 Allow: /
+Disallow: /dossie/
 
 User-agent: Sogou web spider
 Allow: /
+Disallow: /dossie/
 
 User-agent: MistralAI-User
 Allow: /
+Disallow: /dossie/
 
 User-agent: *
 Allow: /
+Disallow: /dossie/
 
 Sitemap: https://corretora-csc.github.io/sitemap.xml

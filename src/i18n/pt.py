@@ -41,7 +41,7 @@ UI = {
     "about_pts": [
         ("Sigilo", "Identificação do ativo só após o acordo de confidencialidade."),
         ("Documentação", "Dados técnicos reunidos dos relatórios, laudos e registros públicos."),
-        ("Alcance", "Site em seis idiomas para compradores de todo o mundo."),
+        ("Alcance", "Site em sete idiomas para compradores de todo o mundo."),
     ],
     "contact_h2": "Fale com a CSC",
     "contact_p": "Para assinar o acordo de confidencialidade, receber o dossiê de um ativo ou agendar uma visita.",
@@ -72,18 +72,18 @@ UI = {
 }
 
 A = {
-    "serra-pelada": {
-        "name": "Projeto Serra Pelada",
+    "curionopolis": {
+        "name": "Projeto Curionópolis",
         "cat": "Ouro · Paládio · Platina · Silício",
         "loc": "Curionópolis e Marabá, PA · Província Mineral de Carajás",
         "loc_short": "Pará",
         "status": "Relatório final aprovado",
-        "lead": "Área no distrito de Serra Pelada com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos dos antigos garimpos e quartzito com 99% de sílica.",
+        "lead": "Área em Curionópolis, na Província Mineral de Carajás, com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos de antigos garimpos e quartzito com 99% de sílica.",
         "hl": [
             "Ouro primário em cinco corpos mineralizados, definidos por 85 furos de sondagem: 33 toneladas de ouro contido.",
             "Rejeitos e aluviões dos antigos garimpos com 1,25 milhão de toneladas a 0,4 g/t: 502 kg de ouro, 186 kg de paládio e 112 kg de platina.",
             "17,1 milhões de toneladas de quartzito com 99,14% de sílica, matéria-prima para silício metálico.",
-            "Na Província Mineral de Carajás, ao lado da histórica jazida de Serra Pelada.",
+            "Na Província Mineral de Carajás, região de garimpo histórico de ouro.",
         ],
         "facts": ["área do processo na ANM", "ouro no minério primário", "teor médio do ouro primário",
                   "ouro primário em onças", "quartzito com 99,14% de SiO₂", "Au, Pd e Pt nos rejeitos"],
@@ -218,3 +218,36 @@ A = {
                   "perímetro", "até a sede de Três Marias", "até o Rio São Francisco"],
     },
 }
+
+# Fluxo do dossiê e da negociação
+UI.update({
+    "how_p": "O dossiê completo abre com o seu e-mail. Os dados que identificam o titular ficam com a CSC até o acordo de confidencialidade.",
+    "steps": [
+        ("Escolha o ativo", "Veja os dados principais, o mapa e o preço de cada ativo."),
+        ("Abra o dossiê", "Informe seu e-mail e veja na hora o dossiê completo, com fotos, mapas, laudos e estudos."),
+        ("Avance na negociação", "Mande uma mensagem à CSC. Titular, processos e documentos vêm após o acordo de confidencialidade."),
+        ("Visite e proponha", "Visita técnica à área e proposta formal, com apoio da CSC."),
+    ],
+    "dossier_btn": "Ver dossiê completo",
+    "dossier_lang_note": "",
+    "lead_title": "Veja o dossiê completo",
+    "lead_text": "Informe seu e-mail e o dossiê abre na hora, com fotos, mapas, laudos e estudos do ativo.",
+    "email_label": "Seu e-mail",
+    "email_invalid": "Informe um e-mail válido.",
+    "consent": "Aceito que a CSC use meu e-mail para falar sobre este ativo.",
+    "lead_submit": "Abrir dossiê",
+    "close": "Fechar",
+    "negotiate_btn": "Avançar na negociação",
+    "neg_h2": "Avançar na negociação",
+    "neg_p": "Mande uma mensagem para a CSC. Respondemos por e-mail e, para seguir, enviamos o acordo de confidencialidade.",
+    "f_name": "Nome",
+    "f_email": "E-mail",
+    "f_phone": "Telefone (opcional)",
+    "f_company": "Empresa (opcional)",
+    "f_msg": "Mensagem",
+    "f_msg_ph": "Conte seu interesse no ativo e o perfil do comprador.",
+    "neg_submit": "Enviar mensagem",
+    "sending": "Enviando…",
+    "neg_ok": "Mensagem enviada. A CSC vai responder pelo e-mail informado.",
+    "neg_err": "Não foi possível enviar agora. Escreva para sandovalcarvalho10@gmail.com.",
+})

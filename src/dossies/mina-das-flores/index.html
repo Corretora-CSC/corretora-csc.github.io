@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mina das Flores</title>
+<meta name="description" content="Mina das Flores: concessão de lavra de manganês com 307,5 ha em Ritápolis (MG), título de mina manifestada registrado em 1936, que pertenceu ao grupo Vale de 2005 a 2025.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Young+Serif&display=swap">
+<style>
+
+/* Layout: prancha geológica, o mesmo sistema do Projeto Sofia, do Trairão I, da Fazenda Três Marias, do Curionópolis e do Cavalcante.
+   Ideia: a folha de campo da visita técnica, com os pontos marcados pelo GPS das fotos e o quadro de situação regional.
+   Cor: cinza claro com o violeta do manganês como acento; grafite para o minério, ferrugem para os taludes, amarelo do lacre para as amostras.
+   Tipo: Young Serif nos títulos, Public Sans no texto, IBM Plex Mono em rótulos e números de referência.
+   Layout: colunas assimétricas, fichas com fios finos, linha do tempo dos titulares, galeria de campo, contato em faixa escura no fim. */
+:root{
+  --paper:#eae8e1; --panel:#dedcd3; --raise:#f6f5f0;
+  --ink:#1c1c1a; --ink-2:#4b4b47; --ink-3:#696964; --rule:#c8c8c1; --rule-2:#d7d7d0;
+  --mark:#6f3b8e; --pit:#b4552a; --ore:#2f2d36; --seal:#e0ad00; --water:#2f78a8;
+  --shadow:0 1px 2px rgba(27,28,30,.08),0 8px 24px rgba(27,28,30,.08);
+  --f-display:"Young Serif","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --f-body:"Public Sans","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --step--1:.8125rem; --step-0:1rem; --step-1:1.125rem; --step-2:1.375rem; --step-3:clamp(1.75rem,3.4vw,2.6rem); --step-4:clamp(2.75rem,7.2vw,5.75rem);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#131311; --panel:#1c1c19; --raise:#23231f;
+  --ink:#e8e8e4; --ink-2:#b0b0a8; --ink-3:#8a8a83; --rule:#33332e; --rule-2:#282824;
+  --mark:#c49be0; --pit:#e07a48; --ore:#a9a6b8; --seal:#f0c234; --water:#62b2e0;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#131311; --panel:#1c1c19; --raise:#23231f;
+  --ink:#e8e8e4; --ink-2:#b0b0a8; --ink-3:#8a8a83; --rule:#33332e; --rule-2:#282824;
+  --mark:#c49be0; --pit:#e07a48; --ore:#a9a6b8; --seal:#f0c234; --water:#62b2e0;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35); color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:var(--step-0);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--mark);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1220px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+.num{font-variant-numeric:tabular-nums}
+
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px}
+.brand{font-family:var(--f-display);font-size:1.05rem;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand i{width:10px;height:10px;background:var(--mark);transform:rotate(45deg);display:inline-block}
+.bar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{font-size:.8125rem;text-decoration:none;color:var(--ink-2);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.bar nav a:hover{color:var(--ink);background:var(--panel)}
+@media (max-width:900px){.bar nav{display:none}}
+
+.sec{padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--rule)}
+.eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);margin:0 0 14px}
+.eyebrow::before{content:"";width:8px;height:8px;background:var(--mark);transform:rotate(45deg);flex:none}
+h1,h2,h3{text-wrap:balance;margin:0}
+h2{font-family:var(--f-display);font-weight:400;font-size:var(--step-3);line-height:1.08;letter-spacing:-.01em}
+h3{font-size:var(--step-0);font-weight:600}
+.lede{max-width:66ch;color:var(--ink-2);font-size:var(--step-1);margin:16px 0 0}
+.sec-head{margin-bottom:clamp(28px,4vw,44px)}
+.note{font-size:.8125rem;color:var(--ink-3);margin:12px 0 0;max-width:72ch}
+.sub{margin-top:clamp(40px,6vw,64px)}
+.sub>h3{font-family:var(--f-display);font-weight:400;font-size:var(--step-2);margin-bottom:6px}
+.sub>p.intro{color:var(--ink-2);margin:0 0 20px;max-width:66ch}
+
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 .9375rem/1 var(--f-body);padding:13px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--ink);cursor:pointer;transition:background .15s,color .15s;min-height:44px}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{background:var(--mark);border-color:var(--mark);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--panel)}
+.chip{font:500 .8125rem/1 var(--f-body);color:var(--ink-2);border:1px solid var(--rule);background:var(--raise);display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;min-height:36px}
+.chip i{width:12px;height:12px;border-radius:3px;flex:none;opacity:.35}
+.chip[aria-pressed="true"]{color:var(--ink);border-color:var(--ink-3)}
+.chip[aria-pressed="true"] i{opacity:1}
+
+/* hero */
+.hero{padding-block:clamp(28px,5vw,56px) clamp(48px,7vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-family:var(--f-display);font-weight:400;font-size:var(--step-4);line-height:.94;letter-spacing:-.02em;margin:6px 0 0}
+.hero h1 span{display:block;color:var(--mark)}
+.hero .lead{font-size:var(--step-1);color:var(--ink-2);max-width:48ch;margin:22px 0 0}
+.coords{font-family:var(--f-mono);font-size:.78rem;color:var(--ink-3);letter-spacing:.03em;margin:0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:28px 0 0;border-top:1px solid var(--rule)}
+.facts div{padding:14px 0 12px;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.facts div:nth-child(odd){padding-right:16px;border-right:1px solid var(--rule)}
+.facts div:nth-child(even){padding-left:16px}
+.facts dt{font-size:.8125rem;color:var(--ink-3)}
+.facts dd{margin:0;font-weight:600;font-size:clamp(1.4rem,2.4vw,1.9rem);letter-spacing:-.01em;line-height:1.15;font-variant-numeric:tabular-nums}
+.facts dd small{font-size:.55em;font-weight:500;color:var(--ink-2);margin-left:2px}
+.facts dd.word{font-size:clamp(1.05rem,1.7vw,1.3rem)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+
+.plan{position:relative;border:1px solid var(--rule);background:linear-gradient(180deg,var(--raise),var(--panel));border-radius:4px;margin:0;display:flex;flex-direction:column}
+.plan .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:14px 16px 0}
+.plan .head span{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.plan .svgbox{position:relative;height:clamp(460px,56vw,660px)}
+.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.plan .layers{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 14px}
+.plan .tick{position:absolute;width:14px;height:14px;border-color:var(--ink-3);border-style:solid;opacity:.6;pointer-events:none}
+.plan .t1{top:10px;left:10px;border-width:1px 0 0 1px}.plan .t2{top:10px;right:10px;border-width:1px 1px 0 0}
+.plan .t3{bottom:10px;left:10px;border-width:0 0 1px 1px}.plan .t4{bottom:10px;right:10px;border-width:0 1px 1px 0}
+.plan text{font-family:var(--f-body)}
+.lay{transition:opacity .25s}
+.lay.off{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion: reduce){.lay{transition:none}}
+
+/* listas, fichas */
+.loc-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,48px)}
+.dist{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.dist li{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr) 76px;align-items:center;gap:12px;padding:7px 0;border-bottom:1px solid var(--rule-2);font-size:.9375rem}
+.dist .b{height:10px;background:var(--rule-2);border-radius:0 4px 4px 0;position:relative}
+.dist .b i{position:absolute;inset:0 auto 0 0;background:var(--water);border-radius:0 4px 4px 0}
+.dist .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.coordbox{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:18px 18px 16px;display:grid;gap:14px;align-content:start}
+.coordbox dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0}
+.coordbox dt{font-size:.8125rem;color:var(--ink-3)}
+.coordbox dd{margin:0;font-family:var(--f-mono);font-size:.875rem;word-break:break-word}
+.near{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.near div{border-top:2px solid var(--mark);padding-top:8px}
+.near b{display:block;font-size:1.4rem;font-weight:600;line-height:1.2;white-space:nowrap}
+.near span{font-size:.8125rem;color:var(--ink-2)}
+.finds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px);border-top:1px solid var(--rule);margin-top:clamp(28px,4vw,40px)}
+.finds div{padding:14px 0;border-bottom:1px solid var(--rule);display:grid;gap:4px;align-content:start}
+.finds b{font-size:1.02rem}
+.finds span{color:var(--ink-2);font-size:.9375rem}
+
+/* números grandes */
+.res{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,48px);align-items:start}
+.bigfig{display:grid;gap:4px;border-top:1px solid var(--rule);padding-top:16px}
+.bigfig b{font-family:var(--f-display);font-weight:400;font-size:clamp(3rem,7vw,5rem);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.bigfig b small{font-family:var(--f-body);font-size:.3em;font-weight:600;letter-spacing:0;margin-left:6px;color:var(--ink-2)}
+.bigfig span{color:var(--ink-2)}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 0;border-top:1px solid var(--rule)}
+.minis div{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);display:flex;flex-direction:column-reverse;gap:2px;min-width:0}
+.minis div+div{padding-left:12px;border-left:1px solid var(--rule)}
+.minis dt{font-size:.78rem;color:var(--ink-3)}
+.minis dd{margin:0;font-weight:600;font-size:1.25rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.facts-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.facts-list li{padding:10px 0;border-bottom:1px solid var(--rule-2);color:var(--ink-2);font-size:.9375rem}
+.facts-list b{color:var(--ink);font-weight:600}
+
+/* barras em HTML */
+.bars{display:grid;gap:14px}
+.brow{display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr) 92px;gap:12px;align-items:center}
+.brow .n{font-size:.9375rem}
+.brow .n small{display:block;font-size:.78rem;color:var(--ink-3)}
+.brow .t{height:26px;background:var(--rule-2);border-radius:0 4px 4px 0;display:flex;overflow:hidden}
+.brow .t i{height:100%;display:block}
+.brow .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.legend-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.8125rem;color:var(--ink-2);margin:0 0 12px}
+.legend-row span{display:inline-flex;align-items:center;gap:6px}
+.legend-row i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.panelbox{border:1px solid var(--rule);border-radius:4px;background:var(--raise);padding:clamp(16px,2.4vw,24px)}
+.panelbox h3{margin-bottom:14px}
+
+.prods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,28px)}
+.prod{border-top:2px solid var(--ink);padding-top:14px;display:grid;gap:6px;align-content:start;min-width:0}
+.prod .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.prod b{font-family:var(--f-display);font-weight:400;font-size:clamp(1.9rem,3.6vw,2.6rem);line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.prod b small{font-family:var(--f-body);font-size:.36em;font-weight:600;color:var(--ink-2);margin-left:4px}
+.prod p{margin:0;color:var(--ink-2);font-size:.9375rem}
+
+.strat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px)}
+.strat article{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:6px;align-content:start}
+.strat p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.strat .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.strat .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+
+.geoq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.geoq figure{margin:0;display:grid;gap:6px;min-width:0}
+.geoq img{width:100%;aspect-ratio:7/10;object-fit:cover;object-position:top left;border:1px solid var(--rule);border-radius:4px;display:block;background:var(--raise)}
+.geoq figcaption{font-size:.8125rem;color:var(--ink-2)}
+.geoq figcaption b{color:var(--ink)}
+
+.photo-row{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-top:clamp(24px,3vw,32px)}
+.photo-row figure{margin:0;display:grid;gap:6px;min-width:0}
+.photo-row img{width:100%;height:clamp(160px,22vw,260px);object-fit:cover;border-radius:4px;border:1px solid var(--rule);display:block}
+.photo-row figcaption{font-size:.8125rem;color:var(--ink-2)}
+
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.gallery figure{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.gallery button{all:unset;cursor:zoom-in;display:block;aspect-ratio:1/1;overflow:hidden;border-radius:4px;border:1px solid var(--rule);background:var(--panel)}
+.gallery button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.gallery button:hover img{transform:scale(1.04)}
+.gallery figcaption{display:grid;gap:2px;font-size:.8125rem;color:var(--ink-2)}
+.gallery figcaption b{color:var(--ink);font-weight:600;font-size:.875rem;line-height:1.3}
+.gallery .wide{grid-column:span 2;grid-row:span 2}
+.gallery .wide button{aspect-ratio:auto;height:100%;min-height:260px}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(94vw,1100px);max-height:92vh;color:#e8e8e4}
+dialog.lb::backdrop{background:rgba(10,10,9,.84)}
+dialog.lb img{display:block;max-width:100%;max-height:80vh;margin:auto;border-radius:4px}
+dialog.lb p{margin:10px 0 0;font-size:.9375rem;text-align:center}
+dialog.lb button{position:absolute;top:8px;right:8px;font:600 .875rem/1 var(--f-body);background:rgba(20,20,18,.7);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:12px 14px;cursor:pointer}
+
+/* negócio */
+.deal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.mandate{border:1px solid var(--ink);border-radius:4px;padding:clamp(18px,3vw,28px);display:grid;gap:12px;background:var(--raise)}
+.mandate .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.mandate b.big{font-family:var(--f-display);font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1;letter-spacing:-.02em}
+.mandate p{margin:0;color:var(--ink-2)}
+.mandate ul{margin:4px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.mandate li{padding:9px 0;border-bottom:1px solid var(--rule-2);font-size:.9375rem;display:flex;gap:10px;align-items:baseline}
+.mandate li:last-child{border-bottom:0}
+.mandate li::before{content:"";width:7px;height:7px;background:var(--mark);transform:rotate(45deg);flex:none;position:relative;top:-1px}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule);display:grid}
+.timeline li{position:relative;padding:0 0 18px 22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 14px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;background:var(--raise);border:2px solid var(--ink-3);transform:rotate(45deg)}
+.timeline li.now::before{background:var(--mark);border-color:var(--mark)}
+.timeline time{font-family:var(--f-mono);font-size:.8125rem;color:var(--ink-3);padding-top:2px}
+.timeline span{color:var(--ink-2);font-size:.9375rem}
+.timeline b{color:var(--ink);font-weight:600}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px);margin-top:clamp(28px,4vw,40px)}
+.terms article{border-top:2px solid var(--ink);padding-top:12px;display:grid;gap:6px;align-content:start}
+.terms p{margin:0;color:var(--ink-2);font-size:.9375rem}
+.terms .n{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;color:var(--ink-3)}
+.callout-note{margin-top:clamp(24px,3vw,32px);border-left:3px solid var(--mark);padding:10px 0 10px 16px;color:var(--ink-2);font-size:.9375rem;max-width:80ch}
+
+/* ficha */
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
+.spec dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);border-top:1px solid var(--rule)}
+.spec dt,.spec dd{padding:11px 0;border-bottom:1px solid var(--rule);margin:0;font-size:.9375rem}
+.spec dt{color:var(--ink-3);padding-right:12px}
+.spec dd{font-weight:500;font-variant-numeric:tabular-nums}
+.sources{margin-top:clamp(28px,4vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;font-size:.875rem;color:var(--ink-2)}
+.sources h3{font-size:.75rem;font-family:var(--f-mono);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:8px}
+.sources ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.sources p{margin:0 0 8px}
+
+.close{background:var(--ink);color:var(--paper);padding-block:clamp(48px,7vw,80px)}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.close h2{color:var(--paper)}
+.close p{color:color-mix(in srgb,var(--paper) 72%,var(--ink));max-width:56ch;margin:12px 0 0}
+.close .contact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:18px 0 0;font-size:.9375rem}
+.close .contact dt{color:color-mix(in srgb,var(--paper) 60%,var(--ink))}
+.close .contact dd{margin:0;font-family:var(--f-mono);word-break:break-word}
+.close .btn.primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.close .btn.primary:hover{background:var(--mark);border-color:var(--mark);color:#fff}
+.close .btn.ghost{color:var(--paper);border-color:color-mix(in srgb,var(--paper) 50%,var(--ink))}
+.close .btn.ghost:hover{background:color-mix(in srgb,var(--paper) 10%,var(--ink))}
+footer{padding-block:24px;font-size:.8125rem;color:var(--ink-3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.tip{position:fixed;z-index:50;pointer-events:none;background:var(--raise);color:var(--ink);border:1px solid var(--rule);border-radius:6px;box-shadow:var(--shadow);padding:8px 10px;font-size:.8125rem;line-height:1.35;min-width:120px;max-width:280px;transform:translate(-50%,calc(-100% - 12px))}
+.tip strong{display:block;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.tip span{color:var(--ink-2);display:block}
+
+@media (max-width:980px){
+  .hero .wrap,.loc-grid,.res,.deal{grid-template-columns:minmax(0,1fr)}
+  .prods,.geoq{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:680px){
+  .strat,.spec,.sources,.terms,.finds{grid-template-columns:minmax(0,1fr)}
+  .close .wrap{grid-template-columns:minmax(0,1fr)}
+  .dist li{grid-template-columns:minmax(0,1fr) 70px;grid-template-areas:"n v" "b b";gap:6px 12px}
+  .dist .n{grid-area:n}.dist .v{grid-area:v}.dist .b{grid-area:b}
+  .brow{grid-template-columns:minmax(0,1fr) 84px;grid-template-areas:"n v" "t t";gap:6px 12px}
+  .brow .n{grid-area:n}.brow .v{grid-area:v}.brow .t{grid-area:t}
+  .facts dd{font-size:1.35rem}
+  .minis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .minis div:nth-child(3){grid-column:1/-1;border-left:0;padding-left:0}
+  .timeline li{grid-template-columns:minmax(0,1fr)}
+  .photo-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .photo-row figure:first-child{grid-column:1/-1}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery .wide{grid-column:span 2;grid-row:auto}
+  .plan .svgbox{height:min(118vw,560px)}
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary:hover{color:#1c1c1a}}
+:root[data-theme="dark"] .btn.primary:hover{color:#1c1c1a}
+.scroll{overflow-x:auto}
+table.rt{width:100%;border-collapse:collapse;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.rt th,.rt td{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+.rt th:nth-child(-n+2),.rt td:nth-child(-n+2){text-align:left}
+.rt thead th{font-size:.78rem;color:var(--ink-3);font-weight:500;border-bottom-color:var(--ink-3)}
+.rt tfoot td{font-weight:600;border-bottom:0}
+.rt .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px;vertical-align:0}
+
+.repfig{margin:0;display:grid;gap:8px;min-width:0;align-content:start}
+.repfig .pic{background:#fff;border:1px solid var(--rule);border-radius:4px;padding:10px;display:flex;align-items:center;justify-content:center}
+.repfig img{max-width:100%;height:auto;display:block}
+.repfig figcaption{font-size:.8125rem;color:var(--ink-2)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(24px,3vw,32px)}
+.pair .pic{height:clamp(240px,30vw,380px)}
+.pair img{max-height:100%;width:auto;object-fit:contain}
+.repfig button.pic{appearance:none;font:inherit;color:inherit;cursor:zoom-in;width:100%}
+.repfig button.pic:hover{border-color:var(--ink-3)}
+dialog.lb img{background:#fff}
+
+/* Mina das Flores: acréscimos ao sistema da prancha */
+.plan .svgbox{height:auto;aspect-ratio:3100/2420}
+.bigfig b.mn{color:var(--mark)}
+.bigfig b small.y{margin-left:10px}
+
+.pano{margin:0 0 clamp(24px,3vw,32px);display:grid;gap:8px}
+.pano button{all:unset;cursor:zoom-in;display:block;border-radius:4px;overflow:hidden;border:1px solid var(--rule)}
+.pano button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.pano img{width:100%;height:auto;display:block;aspect-ratio:1600/336;object-fit:cover}
+.pano figcaption{font-size:.8125rem;color:var(--ink-2)}
+
+.photo-row button{all:unset;cursor:zoom-in;display:block;border-radius:4px}
+.photo-row button:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+
+.pts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,22px);border-top:1px solid var(--rule);padding-top:16px}
+.pts article{display:grid;gap:6px;align-content:start;min-width:0}
+.pts .tag{display:flex;align-items:center;gap:8px;font-family:var(--f-mono);font-size:.75rem;color:var(--ink-3)}
+.pts .tag i{width:12px;height:12px;border-radius:50%;flex:none}
+.pts h3{font-size:1rem}
+.pts p{margin:0;color:var(--ink-2);font-size:.9375rem}
+
+.seals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,28px)}
+.seal{border-top:2px solid var(--ink);padding-top:14px;display:grid;gap:6px;align-content:start;min-width:0}
+.seal .k{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.seal b{font-family:var(--f-mono);font-weight:500;font-size:clamp(1.3rem,2.4vw,1.7rem);line-height:1.1;display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.seal b i{width:14px;height:14px;background:var(--seal);border-radius:2px;flex:none}
+.seal p{margin:0;color:var(--ink-2);font-size:.9375rem}
+
+.tenure{display:grid;gap:8px}
+.trow{display:grid;grid-template-columns:minmax(150px,240px) minmax(0,1fr);gap:12px;align-items:center;font-size:.875rem;color:var(--ink-2)}
+.trow b{display:block;color:var(--ink);font-weight:600;font-size:.9375rem;line-height:1.3}
+.ttrack{position:relative;height:24px;border-left:1px solid var(--rule);border-right:1px solid var(--rule);background:linear-gradient(var(--rule-2),var(--rule-2)) 0 50%/100% 1px no-repeat}
+.ttrack i{position:absolute;top:3px;bottom:3px;border-radius:2px;min-width:5px}
+.taxis .ttrack{height:18px;border:0;background:none;font-family:var(--f-mono);font-size:.72rem;color:var(--ink-3)}
+.taxis .ttrack span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.taxis .ttrack span:first-child{transform:none}
+.taxis .ttrack span:last-child{transform:translateX(-100%)}
+
+#bars-trade .brow{grid-template-columns:minmax(90px,150px) minmax(0,1fr) 120px}
+@media (max-width:980px){.pts{grid-template-columns:repeat(3,minmax(0,1fr))}.seals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:680px){
+  .pts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .seals{grid-template-columns:minmax(0,1fr)}
+  .trow{grid-template-columns:minmax(0,1fr);gap:4px}
+  .taxis span.lab{display:none}
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><i aria-hidden="true"></i>Mina das Flores</a>
+    <nav aria-label="Seções">
+      <a href="#localizacao">Localização</a>
+      <a href="#titulo">Título</a>
+      <a href="#campo">Visita de campo</a>
+      <a href="#geologia">Geologia</a>
+      <a href="#mercado">Mercado</a>
+      <a href="#negocio">Negócio</a>
+      <a href="#ficha">Ficha técnica</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="coords">Ritápolis, MG · Campo das Vertentes · manganês</p>
+      <h1>Mina das <span>Flores</span></h1>
+      <p class="lead">Concessão de lavra de manganês com 307,5 hectares no oeste de Ritápolis, a cerca de 20 km de São João del-Rei. O título é um manifesto de mina registrado em 1936, anterior ao Código de Minas, e ficou vinte anos com o grupo Vale, que o cedeu em 2025. No terreno há cavas em bancadas, pilhas de material desmontado e afloramentos de rocha escura.</p>
+      <dl class="facts">
+        <div><dt>área da concessão na ANM</dt><dd>307,5 <small>ha</small></dd></div>
+        <div><dt>registro do manifesto de mina</dt><dd>1936</dd></div>
+        <div><dt>fase do processo na ANM</dt><dd class="word">Concessão de lavra</dd></div>
+        <div><dt>substância do título</dt><dd class="word">Minério de manganês</dd></div>
+        <div><dt>titular de 2005 a 2025</dt><dd class="word">Grupo Vale</dd></div>
+        <div><dt>até as ferroligas de Barbacena, em linha reta</dt><dd>≈ 75 <small>km</small></dd></div>
+      </dl>
+      <div class="ctas">
+        <a class="btn primary" href="#campo">Ver a visita de campo</a>
+        <a class="btn ghost" href="#contato">Falar com a corretora</a>
+      </div>
+    </div>
+    <figure class="plan" id="plan" aria-label="Planta dos pontos visitados em junho de 2026, com quadro de situação regional">
+      <div class="head"><span>Pontos da visita de 17/06/2026 · GPS das fotos</span><span id="plan-hint">Passe o cursor nos pontos</span></div>
+      <div class="svgbox">
+        <svg id="plan-svg" viewBox="-1550 -380 3100 2420" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Cinco pontos visitados numa faixa de 1 km por 1,7 km. Ao norte, o mirante, a cava norte e o pátio com pilha. No centro, a cava em bancadas. No canto sudoeste, os afloramentos de rocha escura. Três amostras lacradas. Um quadro mostra a mina entre Ritápolis, São João del-Rei e Nazareno, com Barbacena e Conselheiro Lafaiete a leste."></svg>
+        <span class="tick t1"></span><span class="tick t2"></span><span class="tick t3"></span><span class="tick t4"></span>
+      </div>
+      <div class="layers" role="group" aria-label="Camadas da planta">
+        <button type="button" class="chip" data-l="cavas" aria-pressed="true"><i style="background:var(--pit)"></i>Cavas e pilhas</button>
+        <button type="button" class="chip" data-l="aflor" aria-pressed="true"><i style="background:var(--mark)"></i>Afloramentos</button>
+        <button type="button" class="chip" data-l="amostras" aria-pressed="true"><i style="background:var(--seal)"></i>Amostras</button>
+        <button type="button" class="chip" data-l="rota" aria-pressed="true"><i style="background:var(--ink-3)"></i>Ordem da visita</button>
+        <button type="button" class="chip" data-l="situ" aria-pressed="true"><i style="background:var(--water)"></i>Situação regional</button>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="localizacao">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Localização</p>
+      <h2>Entre Ritápolis e Nazareno, perto de São João del-Rei</h2>
+      <p class="lede">A mina fica no oeste do município de Ritápolis, perto da divisa com Nazareno, na microrregião de São João del-Rei. É uma região de morros com campo e mata, a cerca de 1.030 m de altitude, com acesso de carro até os afloramentos.</p>
+    </div>
+    <div class="loc-grid">
+      <div>
+        <h3 style="margin-bottom:12px">Distância em linha reta até a sede de cada município</h3>
+        <ul class="dist" id="dist"></ul>
+        <p class="note">Distâncias do centro dos pontos visitados até a sede municipal, arredondadas a 5 km. Por estrada são maiores.</p>
+      </div>
+      <div class="coordbox">
+        <h3>Onde fica</h3>
+        <dl>
+          <dt>Município</dt><dd>Ritápolis, MG</dd>
+          <dt>Região</dt><dd>Campo das Vertentes, microrregião de São João del-Rei</dd>
+          <dt>Altitude</dt><dd>1.020 a 1.040 m nos pontos visitados</dd>
+          <dt>Acesso</dt><dd>De carro até a crista dos afloramentos, como na visita de 2026</dd>
+          <dt>Coordenadas</dt><dd>enviadas após acordo de confidencialidade</dd>
+        </dl>
+        <div class="near">
+          <div><b>≈ 20 km</b><span>de São João del-Rei, em linha reta</span></div>
+          <div><b>≈ 75 km</b><span>das ferroligas de Barbacena, em linha reta</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="photo-row">
+      <figure><button type="button" aria-label="Ampliar foto"><img src="img/mirante.jpg" alt="Vista do alto para nordeste, com duas lagoas, eucaliptal e morros com campo" loading="lazy" width="1100" height="544"></button><figcaption>Do mirante, o ponto mais ao norte da visita: lagoas e eucaliptal a nordeste.</figcaption></figure>
+      <figure><button type="button" aria-label="Ampliar foto"><img src="img/cava-pilha.jpg" alt="Cava antiga vista do alto, com pilha de material escuro em primeiro plano e mata ao fundo" loading="lazy" width="1100" height="544"></button><figcaption>Cava em bancadas, com a pilha na borda.</figcaption></figure>
+      <figure><button type="button" aria-label="Ampliar foto"><img src="img/afloramento-lateral.jpg" alt="Bloco de rocha escura de vários metros ao lado de um arbusto, com o morro ao fundo" loading="lazy" width="1100" height="973"></button><figcaption>Crista dos afloramentos, ao sul.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="titulo">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Título minerário</p>
+      <h2>Uma mina manifestada em 1936, com concessão de lavra ativa</h2>
+      <p class="lede">O título é um manifesto de mina: o registro das minas que já estavam em lavra quando entrou em vigor o Código de Minas de 1934. O regulamento do Código de Mineração chama essas minas de manifestadas e as coloca ao lado das minas concedidas. Na ANM o processo está na fase de concessão de lavra, ativo e sem data de vencimento no cadastro.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b class="mn">1936</b><span>ano do registro do manifesto de mina, pedido em julho de 1935</span></div>
+        <dl class="minis">
+          <div><dt>área</dt><dd>307,53 ha</dd></div>
+          <div><dt>titulares desde 1935</dt><dd>5</dd></div>
+          <div><dt>último relatório anual</dt><dd>mar 2026</dd></div>
+        </dl>
+        <ul class="facts-list" style="margin-top:20px">
+          <li><b>Transferência recente:</b> a ANM deu anuência prévia à cessão total em outubro de 2025 e averbou a transferência ao titular atual em novembro de 2025.</li>
+          <li><b>Relatórios anuais de lavra</b> registrados desde 1977 no cadastro, os três últimos entregues em março de 2024, 2025 e 2026.</li>
+          <li><b>A saída da Vale do manganês em Minas:</b> em 2022 a Vale vendeu as ferroligas de Barbacena e Ouro Preto e a mina de Morro da Mina. Em 2025 cedeu esta concessão.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Titulares da concessão, de 1935 a 2026</h3>
+        <div class="legend-row"><span><i style="background:var(--ink-3)"></i>Mineradora privada</span><span><i style="background:var(--mark)"></i>Empresas do grupo Vale</span><span><i style="background:var(--seal)"></i>Titular atual</span></div>
+        <div class="tenure" id="tenure"></div>
+        <p class="note">Datas de início e fim de cada titular no Cadastro Mineiro da ANM. A cessão à Rio Doce Manganês foi protocolada em 2004 e aprovada em dezembro de 2005.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="campo">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Visita técnica · 17/06/2026</p>
+      <h2>Cavas em bancadas, pilhas e afloramentos</h2>
+      <p class="lede">Em 17 de junho de 2026 a área foi percorrida em cinco pontos, com fotos georreferenciadas. Os sinais de lavra antiga são claros: cavas abertas em bancadas, taludes de rocha escura, pilhas de material desmontado e pátios planos. Na crista ao sul afloram blocos maciços de rocha escura com vários metros. Três amostras foram coletadas com lacre numerado.</p>
+    </div>
+    <figure class="pano">
+      <button type="button" aria-label="Ampliar foto"><img src="img/panorama.jpg" alt="Panorama da cava norte com talude alaranjado à esquerda, paredes escuras ao fundo e pilha de material escuro no centro" loading="lazy" width="1600" height="336"></button>
+      <figcaption>Panorama da cava norte: talude alaranjado à esquerda, paredes escuras ao fundo e pilha de material no centro.</figcaption>
+    </figure>
+    <div class="pts" id="pts"></div>
+
+    <div class="sub">
+      <h3>Amostras lacradas</h3>
+      <p class="intro">Uma amostra em cada tipo de ponto: talude de cava, pilha e afloramento. Cada saco recebeu lacre plástico numerado no local, registrado em foto com o GPS.</p>
+      <div class="seals">
+        <article class="seal"><span class="k">Cava norte · 13h56</span><b><i></i>0000646</b><p>Material do talude escuro da cava norte.</p></article>
+        <article class="seal"><span class="k">Pátio e pilha · 14h42</span><b><i></i>0000645</b><p>Material da pilha ao lado do pátio.</p></article>
+        <article class="seal"><span class="k">Afloramentos · 15h32</span><b><i></i>0000644</b><p>Fragmento de rocha da área dos afloramentos, na crista sul.</p></article>
+        <article class="seal"><span class="k">Laudos</span><b style="font-family:var(--f-body);font-weight:600;font-size:1.15rem">Com a corretora</b><p>Os resultados de laboratório não fazem parte desta apresentação.</p></article>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>Fotos da visita</h3>
+      <p class="intro">Clique para ampliar. As marcas de GPS foram retiradas das fotos; a posição de cada uma vai no dossiê.</p>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="geologia">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Geologia regional</p>
+      <h2>Na faixa de manganês de Ibituruna, Nazareno e São João del-Rei</h2>
+      <p class="lede">O sudeste do Brasil tem faixas paralelas de manganês, de direção nordeste, ligadas a sequências vulcanossedimentares paleoproterozoicas. Uma delas vai de Ibituruna a Nazareno e São João del-Rei, onde fica a mina. Nessas faixas o minério vem da alteração de gonditos, rochas de quartzo e granada rica em manganês, que o intemperismo transforma em óxidos de manganês perto da superfície.</p>
+    </div>
+    <div class="res">
+      <figure class="repfig">
+        <button type="button" class="pic" aria-label="Ampliar foto"><img src="img/blocos-minerio.jpg" alt="Blocos de rocha escura e pesada com crostas claras e manchas alaranjadas, entre capim" loading="lazy" width="1100" height="973"></button>
+        <figcaption>Blocos soltos junto aos afloramentos da crista sul, com crostas claras e manchas de oxidação.</figcaption>
+      </figure>
+      <div class="finds" style="margin-top:0">
+        <div><b>Minério residual, raso</b><span>A alteração dos gonditos concentra o manganês nos metros de cima. Depósitos assim são lavrados a céu aberto, como mostram as cavas em bancadas da mina.</span></div>
+        <div><b>Litioforita</b><span>Óxido de manganês com alumínio e lítio descrito nas minas da região de Ibituruna e Nazareno, assim como em Morro da Mina.</span></div>
+        <div><b>Cobalto</b><span>Um estudo de 2025 registrou até 272 ppm de cobalto em amostras de minério da faixa de Ibituruna e Nazareno, ligado aos filomanganatos.</span></div>
+        <div><b>Morro da Mina, a 80 km</b><span>No distrito vizinho de Conselheiro Lafaiete, a mina de Morro da Mina tem capacidade de 163 mil t de minério por ano, toda destinada às ferroligas.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="mercado">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Mercado</p>
+      <h2>O Brasil importa mais manganês do que exporta</h2>
+      <p class="lede">O Brasil tem a quarta maior reserva de manganês do mundo, mas a produção caiu de 2023 a 2025 e o setor fechou 2025 com déficit comercial de US$ 445 milhões. Cerca de 90% do manganês consumido no mundo vai para a siderurgia, como minério ou na forma de ferroligas.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="bigfig"><b class="mn">445<small>US$ mi</small></b><span>déficit comercial do manganês em 2025, em valores FOB</span></div>
+        <dl class="minis">
+          <div><dt>reserva brasileira</dt><dd>227,6 Mt Mn</dd></div>
+          <div><dt>produção 2025</dt><dd>519 mil t Mn</dd></div>
+          <div><dt>investimento em MG</dt><dd>25,1%</dd></div>
+        </dl>
+        <ul class="facts-list" style="margin-top:20px">
+          <li><b>Minas Gerais</b> é o terceiro estado produtor de manganês e recebeu 25,1% dos investimentos do setor em 2025.</li>
+          <li><b>Ferroligas de Barbacena e Ouro Preto:</b> capacidade de 130 mil t por ano de silicomanganês e ferromanganês de alto e médio carbono. Barbacena fica a cerca de 75 km da mina.</li>
+        </ul>
+      </div>
+      <div class="panelbox">
+        <h3>Produção brasileira de manganês contido, em mil toneladas</h3>
+        <div class="bars" id="bars-prod"></div>
+        <h3 style="margin:26px 0 14px">Comércio exterior do manganês em 2025, em US$ milhões FOB</h3>
+        <div class="bars" id="bars-trade"></div>
+        <p class="note">Sumário Mineral Brasileiro 2026, da ANM. Comércio exterior do setor de manganês, com minérios, ligas e outros produtos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="negocio">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Negócio</p>
+      <h2>Apresentação pela CSC</h2>
+      <p class="lede">A CSC apresenta a Mina das Flores. A identificação do processo, o titular, a localização exata e as condições comerciais são enviados diretamente aos interessados, depois do acordo de confidencialidade.</p>
+    </div>
+    <div class="deal">
+      <div class="mandate">
+        <span class="k">Corretora</span>
+        <b class="big">CSC</b>
+        <p>Condições comerciais tratadas em reunião com a corretora.</p>
+        <span class="k" style="margin-top:6px">O dossiê inclui</span>
+        <ul>
+          <li>Número do processo e do título na ANM</li>
+          <li>Extrato do Cadastro Mineiro de julho de 2026, com todo o histórico desde 1935</li>
+          <li>28 fotos da visita de junho de 2026, com a posição de cada uma</li>
+          <li>Pontos da visita e das amostras para Google Earth</li>
+          <li>Registro das três amostras lacradas</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-bottom:14px">História do título</h3>
+        <ol class="timeline">
+          <li><time>jul 1935</time><span><b>Manifesto da mina</b> pedido ao governo federal, nos termos do Código de Minas de 1934.</span></li>
+          <li><time>fev 1936</time><span><b>Manifesto de mina registrado.</b> O título vale até hoje.</span></li>
+          <li><time>1977 a 2001</time><span><b>Relatórios anuais de lavra</b> registrados ano a ano no cadastro.</span></li>
+          <li><time>dez 2005</time><span><b>Cessão ao grupo Vale,</b> pela Rio Doce Manganês, depois Vale Manganês.</span></li>
+          <li><time>2012 e 2017</time><span><b>Dentro do grupo:</b> passa à Vale Mina do Azul e depois à Vale S.A., por incorporação.</span></li>
+          <li><time>out 2025</time><span><b>A ANM aprova a cessão total</b> ao titular atual. A averbação sai em novembro.</span></li>
+          <li class="now"><time>jun 2026</time><span><b>Visita técnica</b> com fotos georreferenciadas e três amostras lacradas.</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="terms">
+      <article><span class="n">01</span><h3>Acordo de confidencialidade</h3><p>Primeiro passo para receber a identificação do processo, a localização exata e o dossiê.</p></article>
+      <article><span class="n">02</span><h3>Reunião com a corretora</h3><p>Condições comerciais e esclarecimento de dúvidas sobre a documentação.</p></article>
+      <article><span class="n">03</span><h3>Visita técnica</h3><p>Recomendada na estação seca, de maio a setembro, como a de junho de 2026.</p></article>
+      <article><span class="n">04</span><h3>Transferência na ANM</h3><p>A cessão de uma concessão de lavra exige anuência prévia da ANM e averbação, o mesmo caminho da transferência de 2025.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ficha">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Ficha técnica</p>
+      <h2>Dados do projeto</h2>
+    </div>
+    <div class="spec">
+      <dl>
+        <dt>Denominação</dt><dd>Mina das Flores</dd>
+        <dt>Substância</dt><dd>Minério de manganês</dd>
+        <dt>Título</dt><dd>Manifesto de mina, registrado em 1936</dd>
+        <dt>Fase na ANM</dt><dd>Concessão de lavra, ativa</dd>
+        <dt>Município</dt><dd>Ritápolis, MG, perto da divisa com Nazareno</dd>
+        <dt>Região</dt><dd>Campo das Vertentes, microrregião de São João del-Rei</dd>
+        <dt>Área</dt><dd>307,53 ha</dd>
+        <dt>Altitude</dt><dd>1.020 a 1.040 m nos pontos visitados</dd>
+        <dt>Distâncias</dt><dd>≈ 20 km de São João del-Rei e 75 km de Barbacena, em linha reta</dd>
+        <dt>Corretora</dt><dd>CSC</dd>
+      </dl>
+      <dl>
+        <dt>Titulares</dt><dd>5 desde 1935; grupo Vale de 2005 a 2025</dd>
+        <dt>Última transferência</dt><dd>Aprovada em out/2025, averbada em nov/2025</dd>
+        <dt>Relatório anual de lavra</dt><dd>Entregue em março de 2026</dd>
+        <dt>Sinais de lavra</dt><dd>Cavas em bancadas, taludes, pilhas e pátios</dd>
+        <dt>Afloramentos</dt><dd>Blocos maciços de rocha escura na crista sul</dd>
+        <dt>Visita técnica</dt><dd>17/06/2026, cinco pontos, 28 fotos</dd>
+        <dt>Amostras</dt><dd>3, com lacres 0000644 a 0000646</dd>
+        <dt>Faixa geológica</dt><dd>Ibituruna, Nazareno e São João del-Rei</dd>
+        <dt>Mercado próximo</dt><dd>Ferroligas de Barbacena e Ouro Preto</dd>
+        <dt>Reservas</dt><dd>Sem relatório de reservas nesta apresentação</dd>
+      </dl>
+    </div>
+    <div class="sources">
+      <div>
+        <h3>Fontes</h3>
+        <ul>
+          <li>Título, titulares e eventos: extrato "Dados do Processo" do Cadastro Mineiro da ANM, de 08/07/2026.</li>
+          <li>Visita: 28 fotos georreferenciadas de 17/06/2026, com data, hora, altitude e direção.</li>
+          <li>Minas manifestadas: Regulamento do Código de Mineração, Decreto 62.934/1968, art. 6º.</li>
+          <li>Mercado: Sumário Mineral Brasileiro 2026, capítulo do manganês, ANM.</li>
+          <li>Faixas de manganês e cobalto: Pereira e outros, revista Geociências (UNESP), 2025.</li>
+          <li>Ferroligas e Morro da Mina: International Manganese Institute e Mining Data Online.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sobre os números</h3>
+        <p>Esta apresentação não traz reservas nem teores: não há relatório de reservas no material recebido e os laudos das amostras de 2026 ficam com a corretora. A área de 307,53 ha é a do cadastro da ANM.</p>
+        <p>Na planta, os pontos vêm do GPS das fotos, com precisão de cerca de 10 m, em metros a partir do ponto mais a sudoeste. A poligonal oficial não está desenhada. A ordem da visita liga os pontos pelo horário das fotos e não representa estradas. As distâncias partem do centro dos pontos visitados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Fale com a corretora</h2>
+      <p>Para assinar o acordo de confidencialidade, receber o dossiê ou agendar uma visita.</p>
+      <dl class="contact">
+        <dt>Corretor</dt><dd>Sandoval Carvalho, corretor de substâncias minerais</dd>
+        <dt>Telefone</dt><dd id="ct-phone">(31) 99236-5122</dd>
+        <dt>E-mail</dt><dd id="ct-mail">sandovalcarvalho10@gmail.com</dd>
+        <dt>Empresa</dt><dd>CSC · CNPJ 32.750.851/0001-48 · Congonhas, MG</dd>
+      </dl>
+    </div>
+    <div class="ctas" style="margin-top:0">
+      <button class="btn primary" type="button" id="copy-phone">Copiar telefone</button>
+      <button class="btn ghost" type="button" id="copy-mail">Copiar e-mail</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Mina das Flores · Ritápolis, MG</span><span>Material de apresentação. Dados do Cadastro Mineiro da ANM e da visita técnica de junho de 2026.</span></div></footer>
+
+<div class="tip" id="tip" hidden></div>
+<dialog class="lb" id="lb"><button type="button" id="lb-close">Fechar</button><img id="lb-img" alt=""><p id="lb-cap"></p></dialog>
+<script>
+{
+const $=s=>document.querySelector(s);
+const clamp=(v,a,b)=>v<a?a:v>b?b:v;
+const nf=(v,d=0)=>Number(v).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+
+/* copiar contato */
+function copyBtn(btn,text,srcSel,label,done){
+  btn.addEventListener('click',()=>{
+    const ok=()=>{btn.textContent=done;setTimeout(()=>btn.textContent=label,2200)};
+    const fb=()=>{const r=document.createRange();r.selectNodeContents($(srcSel));const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Texto selecionado, use Ctrl+C';setTimeout(()=>btn.textContent=label,3000)};
+    try{navigator.clipboard.writeText(text).then(ok,fb)}catch(e){fb()}
+  });
+}
+copyBtn($('#copy-mail'),'sandovalcarvalho10@gmail.com','#ct-mail','Copiar e-mail','E-mail copiado');
+copyBtn($('#copy-phone'),'(31) 99236-5122','#ct-phone','Copiar telefone','Telefone copiado');
+
+/* dica flutuante */
+const tip=$('#tip');
+function showTip(x,y,strong,subs){tip.textContent='';const s=document.createElement('strong');s.textContent=strong;tip.appendChild(s);(subs||[]).forEach(t=>{const p=document.createElement('span');p.textContent=t;tip.appendChild(p)});tip.style.left=clamp(x,150,innerWidth-150)+'px';tip.style.top=y+'px';tip.hidden=false}
+function hideTip(){tip.hidden=true}
+
+/* pontos da visita, em metros a partir do ponto mais a sudoeste */
+const TYPE={mir:['var(--water)','Mirante'],cava:['var(--pit)','Cava'],pilha:['var(--ore)','Pilha'],aflor:['var(--mark)','Afloramento']};
+const PTS=[
+  {k:'a',n:'Mirante',m:'Mirante',t:'13h35',alt:'1.034 m',x:841,y:1724,ty:'mir',g:'cavas',d:'Vista para nordeste: duas lagoas, eucaliptal e campo.'},
+  {k:'b',n:'Cava norte',m:'Cava norte',t:'13h51 a 14h04',alt:'1.021 m',x:872,y:1590,ty:'cava',g:'cavas',d:'Talude escuro de cava antiga, pilha de material e pátio plano. Amostra 0000646.'},
+  {k:'c',n:'Pátio e pilha',m:'Pilha',t:'14h42',alt:'1.027 m',x:1017,y:1501,ty:'pilha',g:'cavas',d:'Pilha de material desmontado junto ao pátio. Amostra 0000645.'},
+  {k:'d',n:'Cava em bancadas',m:'Cava em bancadas',t:'14h54',alt:'1.035 m',x:861,y:612,ty:'cava',g:'cavas',d:'Cava aberta em bancadas, com paredes de rocha escura e pilha na borda.'},
+  {k:'e',n:'Afloramentos',m:'Afloramentos',t:'15h10 a 15h32',alt:'1.033 a 1.041 m',x:10,y:11,ty:'aflor',g:'aflor',d:'Blocos maciços de rocha escura com vários metros, na crista sul. Amostra 0000644.'}
+];
+const SAMP=[{s:'0000646',x:872,y:1590,t:'13h56',w:'cava norte'},{s:'0000645',x:1017,y:1501,t:'14h42',w:'pilha do pátio'},{s:'0000644',x:83,y:0,t:'15h32',w:'área dos afloramentos'}];
+const H=1660,Y=y=>H-y;
+const NS='vector-effect="non-scaling-stroke"';
+const T=(x,y,t,a='start',sz=92,w=600,fill='var(--ink)')=>`<text x="${x}" y="${Y(y)}" text-anchor="${a}" font-size="${sz}" font-weight="${w}" fill="${fill}" paint-order="stroke" stroke="var(--raise)" stroke-width="20" stroke-linejoin="round">${t}</text>`;
+const sym=(p,r=40)=>{const c=TYPE[p.ty][0],cx=p.x,cy=Y(p.y),a=`data-k="${p.k}" tabindex="0" stroke="var(--raise)" stroke-width="2" ${NS}`;
+  if(p.ty==='pilha')return `<path d="M${cx} ${cy-r*1.15} L${cx+r*1.1} ${cy+r*.75} L${cx-r*1.1} ${cy+r*.75} Z" fill="${c}" ${a}/>`;
+  if(p.ty==='aflor')return `<path d="M${cx} ${cy-r*1.2} L${cx+r*1.2} ${cy} L${cx} ${cy+r*1.2} L${cx-r*1.2} ${cy} Z" fill="${c}" ${a}/>`;
+  if(p.ty==='cava')return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${c}" ${a}/>`;
+  return `<circle cx="${cx}" cy="${cy}" r="${r*.8}" fill="${c}" ${a}/>`};
+const INFO={};
+PTS.forEach(p=>INFO[p.k]=[p.n+' · '+p.t,'Altitude '+p.alt,p.d]);
+SAMP.forEach((s,i)=>INFO['s'+i]=['Amostra '+s.s,'Lacrada às '+s.t+', na '+s.w]);
+INFO.bq=['Barbacena','Ferroligas de silicomanganês e ferromanganês','≈ 75 km em linha reta'];
+INFO.lf=['Conselheiro Lafaiete','Mina de Morro da Mina','≈ 80 km em linha reta'];
+INFO.mn=['Mina das Flores','Ritápolis, MG'];
+
+let s='';
+/* grade de 500 m */
+let g='';for(const x of [0,500,1000])g+=`<line x1="${x}" x2="${x}" y1="${Y(1950)}" y2="${Y(-250)}" stroke="var(--rule-2)" stroke-width="1" ${NS}/>`;
+for(const y of [0,500,1000,1500])g+=`<line x1="-150" x2="1450" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--rule-2)" stroke-width="1" ${NS}/>`;
+s+=`<g pointer-events="none">${g}</g>`;
+/* ordem da visita */
+const route=[...PTS.map(p=>[p.x,p.y]),[83,0]];
+s+=`<g class="lay" data-g="rota" pointer-events="none"><polyline points="${route.map(p=>p[0]+','+Y(p[1])).join(' ')}" fill="none" stroke="var(--ink-3)" stroke-width="2" stroke-dasharray="7 7" stroke-linejoin="round" ${NS}/></g>`;
+/* amostras: anel amarelo */
+s+=`<g class="lay" data-g="amostras">${SAMP.map((m,i)=>`<circle cx="${m.x}" cy="${Y(m.y)}" r="66" fill="none" stroke="var(--seal)" stroke-width="5" ${NS}/><circle cx="${m.x}" cy="${Y(m.y)}" r="78" fill="transparent" data-k="s${i}"/>`).join('')}<circle cx="83" cy="${Y(0)}" r="16" fill="var(--seal)" pointer-events="none"/></g>`;
+/* pontos */
+s+=`<g class="lay" data-g="cavas">${PTS.filter(p=>p.g==='cavas').map(p=>sym(p)).join('')}</g>`;
+s+=`<g class="lay" data-g="aflor">${PTS.filter(p=>p.g==='aflor').map(p=>sym(p)).join('')}</g>`;
+/* rótulos */
+const LAB={a:[930,1745,"start",930,1665],b:[790,1612,"end",790,1532],c:[1100,1430,"start",1100,1350],d:[790,705,'end',790,640],e:[190,70,'start',190,-12]};
+PTS.forEach(p=>{const l=LAB[p.k];s+=`<g class="lay" data-g="${p.g}" pointer-events="none">${T(l[0],l[1],p.m,l[2],92,600,p.ty==='aflor'?'var(--mark)':'var(--ink)')}${T(l[3],l[4],p.t,l[2],64,500,'var(--ink-3)')}</g>`});
+/* legenda */
+let ly=820;const LX=-1480;
+const key=(sw,t)=>{const r=sw(LX,Y(ly))+`<text x="${LX+130}" y="${Y(ly)+24}" font-size="72" fill="var(--ink-2)">${t}</text>`;ly-=125;return r};
+s+=`<g pointer-events="none">`
+ +key((x,y)=>`<circle cx="${x+45}" cy="${y}" r="34" fill="var(--pit)"/>`,'Cava com talude')
+ +key((x,y)=>`<path d="M${x+45} ${y-38} L${x+83} ${y+26} L${x+7} ${y+26} Z" fill="var(--ore)"/>`,'Pilha e pátio')
+ +key((x,y)=>`<path d="M${x+45} ${y-40} L${x+85} ${y} L${x+45} ${y+40} L${x+5} ${y} Z" fill="var(--mark)"/>`,'Afloramento de rocha escura')
+ +key((x,y)=>`<circle cx="${x+45}" cy="${y}" r="27" fill="var(--water)"/>`,'Mirante')
+ +key((x,y)=>`<circle cx="${x+45}" cy="${y}" r="34" fill="none" stroke="var(--seal)" stroke-width="4" ${NS}/>`,'Amostra lacrada')
+ +key((x,y)=>`<line x1="${x}" x2="${x+90}" y1="${y}" y2="${y}" stroke="var(--ink-3)" stroke-width="2" stroke-dasharray="7 7" ${NS}/>`,'Ordem da visita')
+ +`</g>`;
+/* norte e escala */
+s+=`<g pointer-events="none" transform="translate(1410,${Y(1590)})"><path d="M0 -130 L48 35 L0 8 L-48 35 Z" fill="var(--ink)"/><text y="-160" font-size="88" font-weight="600" text-anchor="middle" fill="var(--ink)">N</text></g>`;
+const SX=780,SY=Y(-220);
+s+=`<g pointer-events="none"><rect x="${SX}" y="${SY}" width="250" height="26" fill="var(--ink)"/><rect x="${SX+250}" y="${SY}" width="250" height="26" fill="var(--raise)" stroke="var(--ink)" stroke-width="1" ${NS}/><text x="${SX}" y="${SY+105}" font-size="64" fill="var(--ink-2)" text-anchor="middle">0</text><text x="${SX+250}" y="${SY+105}" font-size="64" fill="var(--ink-2)" text-anchor="middle">250</text><text x="${SX+500}" y="${SY+105}" font-size="64" fill="var(--ink-2)" text-anchor="middle">500 m</text></g>`;
+/* situação regional, 8,5 unidades por km */
+const K=8.5,MX=-926,MY=1363,ix=k=>MX+k*K,iy=k=>MY+k*K;
+const TOWNS=[['Ritápolis',12.9,0.2,-790,1350,'start'],['São João del-Rei',19,-11.7,-765,1195,'middle'],['Nazareno',-17.4,-20.8,-1100,1170,'end'],['Lavras',-57.6,-23.8,-1440,1080,'start']];
+let si=`<rect x="-1500" y="${Y(1980)}" width="1250" height="980" rx="10" fill="var(--panel)" stroke="var(--rule)" stroke-width="1" ${NS}/>`;
+si+=`<text x="-1460" y="${Y(1905)}" font-size="64" font-weight="600" fill="var(--ink-2)">Situação regional</text>`;
+si+=TOWNS.map(t=>`<circle cx="${ix(t[1])}" cy="${Y(iy(t[2]))}" r="15" fill="var(--ink-2)"/><text x="${t[3]}" y="${Y(t[4])}" text-anchor="${t[5]}" font-size="62" fill="var(--ink-2)">${t[0]}</text>`).join('');
+si+=`<rect x="${ix(69.7)-20}" y="${Y(iy(-21.7))-20}" width="40" height="40" fill="var(--mark)" data-k="bq" tabindex="0"/><text x="-300" y="${Y(1110)}" text-anchor="end" font-size="62" font-weight="600" fill="var(--mark)">Barbacena</text>`;
+si+=`<rect x="${ix(68.4)-20}" y="${Y(iy(40.9))-20}" width="40" height="40" fill="var(--mark)" data-k="lf" tabindex="0"/><text x="-372" y="${Y(1700)}" text-anchor="end" font-size="62" font-weight="600" fill="var(--mark)">Conselheiro Lafaiete</text>`;
+si+=`<path d="M${MX} ${Y(MY)-34} L${MX+34} ${Y(MY)} L${MX} ${Y(MY)+34} L${MX-34} ${Y(MY)} Z" fill="var(--seal)" stroke="var(--ink)" stroke-width="1.5" ${NS} data-k="mn" tabindex="0"/><text x="-975" y="${Y(1300)}" text-anchor="end" font-size="62" font-weight="600" fill="var(--ink)">Mina das Flores</text>`;
+si+=`<rect x="-1150" y="${Y(1050)}" width="425" height="14" fill="var(--ink-2)"/><text x="-712" y="${Y(1036)}" font-size="58" fill="var(--ink-3)">50 km</text>`;
+s+=`<g class="lay" data-g="situ">${si}</g>`;
+
+const svg=$('#plan-svg');svg.innerHTML=s;
+svg.addEventListener('pointermove',e=>{const k=e.target.dataset&&e.target.dataset.k;if(k&&INFO[k]){const v=INFO[k];showTip(e.clientX,e.clientY,v[0],v.slice(1))}else hideTip()});
+svg.addEventListener('pointerleave',hideTip);
+svg.addEventListener('focusin',e=>{const k=e.target.dataset.k;if(k&&INFO[k]){const r=e.target.getBoundingClientRect(),v=INFO[k];showTip(r.left+r.width/2,r.top,v[0],v.slice(1))}});
+svg.addEventListener('focusout',hideTip);
+document.querySelectorAll('.layers .chip').forEach(b=>b.addEventListener('click',()=>{
+  const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+  svg.querySelectorAll(`[data-g="${b.dataset.l}"]`).forEach(x=>x.classList.toggle('off',!on));
+}));
+if(matchMedia('(hover:none)').matches)$('#plan-hint').textContent='Toque nos pontos';
+
+/* cartões dos pontos */
+$('#pts').innerHTML=PTS.map(p=>`<article><span class="tag"><i style="background:${TYPE[p.ty][0]}"></i>${p.t} · ${p.alt}</span><h3>${p.n}</h3><p>${p.d}</p></article>`).join('');
+
+/* distâncias */
+const DIST=[['Conceição da Barra de Minas',10],['Ritápolis',15],['São Tiago',15],['São João del-Rei',20],['Nazareno',25],['Resende Costa',25],['Tiradentes',30],['Lavras',60],['Barbacena',75],['Conselheiro Lafaiete',80]];
+$('#dist').innerHTML=DIST.map(d=>`<li><span class="n">${d[0]}</span><span class="b"><i style="width:${d[1]/80*100}%"></i></span><span class="v">≈ ${d[1]} km</span></li>`).join('');
+
+/* titulares */
+const A0=1935,A1=2027,pc=v=>(v-A0)/(A1-A0)*100;
+const TEN=[['Mineradora privada','jul 1935 a dez 2005',1935.55,2005.98,'var(--ink-3)'],['Vale Manganês','antes Rio Doce Manganês · 2005 a 2012',2005.98,2012.47,'var(--mark)'],['Vale Mina do Azul','2012 a 2017',2012.47,2017.32,'var(--mark)'],['Vale S.A.','2017 a nov 2025',2017.32,2025.86,'var(--mark)'],['Titular atual','desde nov 2025',2025.86,2026.9,'var(--seal)']];
+$('#tenure').innerHTML=`<div class="trow taxis"><span class="lab"></span><span class="ttrack">${[1935,1960,1985,2026].map(y=>`<span style="left:${pc(y)}%">${y}</span>`).join('')}</span></div>`+TEN.map(t=>`<div class="trow"><span><b>${t[0]}</b>${t[1]}</span><span class="ttrack"><i style="left:${pc(t[2])}%;width:${pc(t[3])-pc(t[2])}%;background:${t[4]}"></i></span></div>`).join('');
+
+/* barras */
+const bar=(name,sub,segs,max,val)=>`<div class="brow"><span class="n">${name}${sub?`<small>${sub}</small>`:''}</span><span class="t">${segs.map(x=>`<i style="width:${x[0]/max*100}%;background:${x[1]}"></i>`).join('')}</span><span class="v">${val}</span></div>`;
+$('#bars-prod').innerHTML=[[2023,631.5],[2024,537.5],[2025,519.1]].map(r=>bar(r[0],'',[[r[1],'var(--mark)']],631.5,nf(r[1],1)+' mil t')).join('');
+$('#bars-trade').innerHTML=[bar('Importações','',[[649.4,'var(--ink-3)']],649.4,'US$ '+nf(649.4,1)+' mi'),bar('Exportações','',[[204.2,'var(--mark)']],649.4,'US$ '+nf(204.2,1)+' mi')].join('');
+
+/* galeria */
+const GAL=[['cava-ampla','Cava em bancadas vista do alto','Cava em bancadas',1100,544,1],['bancadas','Bancadas com paredes de rocha escura','Cava em bancadas',1100,544],['bancadas-sul','Bancadas no lado sudoeste da cava','Cava em bancadas',1100,544],['talude-cava','Talude escuro e pátio','Cava norte',1100,544],['patio','Pátio plano e pilha de material','Cava norte',1027,1100],['afloramento-macico','Bloco maciço de rocha escura','Afloramentos',1100,832],['blocos-afloramento','Blocos de vários metros na crista','Afloramentos',1100,973],['afloramento-alongado','Afloramento alongado com fragmento solto','Afloramentos',1100,973],['amostra-lacre','Amostra com lacre 0000645','Pátio e pilha',1100,973]];
+$('#gallery').innerHTML=GAL.map(x=>`<figure${x[5]?' class="wide"':''}><button type="button" aria-label="Ampliar: ${x[1]}"><img src="img/${x[0]}.jpg" alt="${x[1]}" loading="lazy" width="${x[3]}" height="${x[4]}"></button><figcaption><b>${x[1]}</b>${x[2]}</figcaption></figure>`).join('');
+
+/* ampliar fotos */
+const lb=$('#lb');
+document.querySelectorAll('.repfig button.pic,.gallery button,.photo-row button,.pano button').forEach(b=>b.addEventListener('click',()=>{
+  const im=b.querySelector('img'),cap=b.closest('figure').querySelector('figcaption');
+  $('#lb-img').src=im.src;$('#lb-img').alt=im.alt;$('#lb-cap').textContent=cap?cap.textContent:im.alt;
+  try{lb.showModal()}catch(err){lb.setAttribute('open','')}
+}));
+$('#lb-close').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body></html>

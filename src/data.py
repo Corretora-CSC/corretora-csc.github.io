@@ -6,11 +6,11 @@ UPDATED = "2026-12-09"
 FX = 5.68              # R$ por US$, fechamento de 07/12/2026
 FX_DATE = "2026-12-07"
 
-LANGS = ["pt", "en", "es", "ar", "zh", "ja"]
-HREFLANG = {"pt": "pt-BR", "en": "en", "es": "es", "ar": "ar", "zh": "zh-Hans", "ja": "ja"}
+LANGS = ["pt", "en", "es", "de", "ar", "zh", "ja"]
+HREFLANG = {"pt": "pt-BR", "en": "en", "es": "es", "de": "de", "ar": "ar", "zh": "zh-Hans", "ja": "ja"}
 HTML_LANG = HREFLANG
-OG_LOCALE = {"pt": "pt_BR", "en": "en_US", "es": "es_ES", "ar": "ar_AR", "zh": "zh_CN", "ja": "ja_JP"}
-NATIVE = {"pt": "Português", "en": "English", "es": "Español", "ar": "العربية", "zh": "中文", "ja": "日本語"}
+OG_LOCALE = {"pt": "pt_BR", "en": "en_US", "es": "es_ES", "de": "de_DE", "ar": "ar_AR", "zh": "zh_CN", "ja": "ja_JP"}
+NATIVE = {"pt": "Português", "en": "English", "es": "Español", "de": "Deutsch", "ar": "العربية", "zh": "中文", "ja": "日本語"}
 RTL = {"ar"}
 
 CONTACT = {
@@ -37,7 +37,7 @@ ELEMENTS = {
 #   ("le", v, unidade)  ("frac", a, b)  ("txt", "texto")  ("money_brl", milhões)
 ASSETS = [
     {
-        "slug": "serra-pelada", "num": 1, "k": "au", "tiles": ["Au", "Pd", "Pt", "Si"],
+        "slug": "curionopolis", "num": 1, "k": "au", "tiles": ["Au", "Pd", "Pt", "Si"],
         "state": "PA", "lat": -5.95, "lon": -49.62, "price": None,
         "facts": [("n", 628.5, 1, "ha"), ("n", 33.0, 1, "t Au"), ("n", 2.4, 1, "g/t"),
                   ("n", 1.06, 2, "Moz"), ("n", 17.1, 1, "Mt"), ("n", 799, 0, "kg")],
@@ -98,3 +98,7 @@ STATES = ["MG", "PA", "GO", "RR"]
 def usd_from_brl(brl_millions):
     """Dólar estimado, arredondado para cima com 1 casa (em milhões)."""
     return math.ceil(brl_millions / FX * 10 - 1e-9) / 10
+
+# Formulários (FormSubmit): e-mail principal e cópia
+FORM_TO = "sandovalcarvalho10@gmail.com"
+FORM_CC = "leoimpelizieri@gmail.com"
