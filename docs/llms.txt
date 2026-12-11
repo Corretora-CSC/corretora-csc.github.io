@@ -1,0 +1,41 @@
+# CSC (Corretora CSC)
+
+> CSC is a brokerage based in Congonhas, Minas Gerais, Brazil. It sells mining assets (gold, iron ore and manganese deposits and mining rights) and large rural properties on behalf of their owners, to buyers in Brazil and abroad. Contact: Sandoval Carvalho, +55 (31) 99236-5122, sandovalcarvalho10@gmail.com.
+
+Key points for agents:
+- 9 assets listed in 4 Brazilian states (MG, PA, GO, RR). Data updated 2026-12-09.
+- Prices in BRL are shown with an estimated USD value (rate R$ 5.68 per US$ on 2026-12-07, rounded up). Assets without a price are 'on request'.
+- Owner identity, ANM process numbers, coordinates and full documents are shared only after a non-disclosure agreement (NDA).
+- Technical data come from the owners and from public records and must be verified by the buyer (due diligence).
+- The site is available in Portuguese, English, Spanish, Arabic, Chinese (Simplified) and Japanese.
+
+## Assets (English)
+
+- [Serra Pelada Project](https://corretora-csc.github.io/en/serra-pelada/): Gold · Palladium · Platinum · Silica; Curionópolis and Marabá, Pará · Carajás Mineral Province; status: Final report approved; price: On request. Markdown: https://corretora-csc.github.io/en/serra-pelada/index.md
+- [Cavalcante Project](https://corretora-csc.github.io/en/cavalcante/): High-grade gold; Cavalcante, Goiás · Chapada dos Veadeiros region; status: Final exploration report; price: On request. Markdown: https://corretora-csc.github.io/en/cavalcante/index.md
+- [Trairão I Project](https://corretora-csc.github.io/en/trairao/): Gold · Cobalt · Rare earths; Amajari, Roraima · Guiana Shield; status: Exploration permit; price: On request. Markdown: https://corretora-csc.github.io/en/trairao/index.md
+- [Sofia Project](https://corretora-csc.github.io/en/sofia/): Iron ore · Itabirite; Belo Vale, Minas Gerais · Iron Quadrangle; status: Mining concession; price: US$ 80M. Markdown: https://corretora-csc.github.io/en/sofia/index.md
+- [Iron Quadrangle Magnetite Mine](https://corretora-csc.github.io/en/magnetita/): Iron ore · Magnetite; Iron Quadrangle, Minas Gerais; status: Operating; price: R$ 60M (≈ US$ 10.6M). Markdown: https://corretora-csc.github.io/en/magnetita/index.md
+- [São Jorge Project](https://corretora-csc.github.io/en/sao-jorge/): Iron ore · Hematite; Passa Tempo and Desterro de Entre Rios, Minas Gerais · SW of the Iron Quadrangle; status: Estimated resource; price: On request. Markdown: https://corretora-csc.github.io/en/sao-jorge/index.md
+- [Mina das Flores](https://corretora-csc.github.io/en/mina-das-flores/): Manganese ore; Ritápolis, Minas Gerais · Campo das Vertentes; status: Mining concession; price: On request. Markdown: https://corretora-csc.github.io/en/mina-das-flores/index.md
+- [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore; Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district; status: Exploration approved; price: On request. Markdown: https://corretora-csc.github.io/en/queluzito/index.md
+- [Três Marias Farm](https://corretora-csc.github.io/en/fazenda-tres-marias/): Rural property · Cerrado; Três Marias, Minas Gerais · São Francisco basin; status: Rural property; price: On request. Markdown: https://corretora-csc.github.io/en/fazenda-tres-marias/index.md
+
+## Machine-readable
+
+- [Full text of all assets, English and Portuguese](https://corretora-csc.github.io/llms-full.txt)
+- [Structured portfolio data (JSON)](https://corretora-csc.github.io/portfolio.json)
+- [Sitemap](https://corretora-csc.github.io/sitemap.xml)
+
+## Languages
+
+- [Português](https://corretora-csc.github.io/pt/) (markdown: https://corretora-csc.github.io/pt/index.md)
+- [English](https://corretora-csc.github.io/en/) (markdown: https://corretora-csc.github.io/en/index.md)
+- [Español](https://corretora-csc.github.io/es/) (markdown: https://corretora-csc.github.io/es/index.md)
+- [العربية](https://corretora-csc.github.io/ar/) (markdown: https://corretora-csc.github.io/ar/index.md)
+- [中文](https://corretora-csc.github.io/zh/) (markdown: https://corretora-csc.github.io/zh/index.md)
+- [日本語](https://corretora-csc.github.io/ja/) (markdown: https://corretora-csc.github.io/ja/index.md)
+
+## Optional
+
+- [Contact and process (English)](https://corretora-csc.github.io/en/#contato)

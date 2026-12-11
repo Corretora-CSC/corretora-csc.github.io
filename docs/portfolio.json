@@ -1,0 +1,760 @@
+{
+ "name": "CSC",
+ "alternate_name": "Corretora CSC",
+ "url": "https://corretora-csc.github.io/",
+ "updated": "2026-12-09",
+ "fx": {
+  "brl_per_usd": 5.68,
+  "date": "2026-12-07",
+  "rounding": "USD estimates rounded up to 0.1 million"
+ },
+ "contact": {
+  "person": "Sandoval Carvalho",
+  "phone": "+55 (31) 99236-5122",
+  "email": "sandovalcarvalho10@gmail.com",
+  "address": "Praça Sete de Setembro, 5, Matriz, Congonhas, MG, Brazil",
+  "cnpj": "32.750.851/0001-48"
+ },
+ "nda": "Owner identity, ANM process numbers, coordinates and documents are shared only after an NDA.",
+ "languages": [
+  "pt-BR",
+  "en",
+  "es",
+  "ar",
+  "zh-Hans",
+  "ja"
+ ],
+ "assets": [
+  {
+   "id": "serra-pelada",
+   "number": 1,
+   "substance": "au",
+   "state": "PA",
+   "elements": [
+    "Au",
+    "Pd",
+    "Pt",
+    "Si"
+   ],
+   "name": {
+    "pt": "Projeto Serra Pelada",
+    "en": "Serra Pelada Project",
+    "es": "Proyecto Serra Pelada",
+    "ar": "مشروع سيرا بيلادا",
+    "zh": "塞拉佩拉达项目",
+    "ja": "セーハ・ペラーダ・プロジェクト"
+   },
+   "category": {
+    "pt": "Ouro · Paládio · Platina · Silício",
+    "en": "Gold · Palladium · Platinum · Silica",
+    "es": "Oro · Paladio · Platino · Sílice",
+    "ar": "ذهب · بلاديوم · بلاتين · سيليكا",
+    "zh": "金 · 钯 · 铂 · 硅石",
+    "ja": "金 · パラジウム · 白金 · シリカ"
+   },
+   "location": {
+    "pt": "Curionópolis e Marabá, PA · Província Mineral de Carajás",
+    "en": "Curionópolis and Marabá, Pará · Carajás Mineral Province",
+    "es": "Curionópolis y Marabá, Pará · Provincia Mineral de Carajás",
+    "ar": "كوريونوبوليس ومارابا، ولاية بارا · إقليم كاراجاس المعدني",
+    "zh": "帕拉州库里奥诺波利斯和马拉巴 · 卡拉加斯矿业省",
+    "ja": "パラー州クリオノポリス、マラバ · カラジャス鉱業地域"
+   },
+   "status": {
+    "pt": "Relatório final aprovado",
+    "en": "Final report approved",
+    "es": "Informe final aprobado",
+    "ar": "التقرير النهائي معتمد",
+    "zh": "最终勘探报告已获批",
+    "ja": "最終報告書承認済み"
+   },
+   "summary": {
+    "en": "Area in the Serra Pelada district with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Old placer tailings also hold gold, palladium and platinum, and there is quartzite with 99% silica.",
+    "pt": "Área no distrito de Serra Pelada com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos dos antigos garimpos e quartzito com 99% de sílica."
+   },
+   "facts_en": [
+    {
+     "label": "ANM process area",
+     "value": "628.5 ha"
+    },
+    {
+     "label": "gold in primary ore",
+     "value": "33.0 t Au"
+    },
+    {
+     "label": "average primary gold grade",
+     "value": "2.4 g/t"
+    },
+    {
+     "label": "primary gold in ounces",
+     "value": "1.06 Moz"
+    },
+    {
+     "label": "quartzite at 99.14% SiO₂",
+     "value": "17.1 Mt"
+    },
+    {
+     "label": "Au, Pd and Pt in tailings",
+     "value": "799 kg"
+    }
+   ],
+   "urls": {
+    "pt": "https://corretora-csc.github.io/pt/serra-pelada/",
+    "en": "https://corretora-csc.github.io/en/serra-pelada/",
+    "es": "https://corretora-csc.github.io/es/serra-pelada/",
+    "ar": "https://corretora-csc.github.io/ar/serra-pelada/",
+    "zh": "https://corretora-csc.github.io/zh/serra-pelada/",
+    "ja": "https://corretora-csc.github.io/ja/serra-pelada/"
+   },
+   "price": null
+  },
+  {
+   "id": "cavalcante",
+   "number": 2,
+   "substance": "au",
+   "state": "GO",
+   "elements": [
+    "Au"
+   ],
+   "name": {
+    "pt": "Projeto Cavalcante",
+    "en": "Cavalcante Project",
+    "es": "Proyecto Cavalcante",
+    "ar": "مشروع كافالكانتي",
+    "zh": "卡瓦尔坎蒂项目",
+    "ja": "カヴァルカンテ・プロジェクト"
+   },
+   "category": {
+    "pt": "Ouro de alto teor",
+    "en": "High-grade gold",
+    "es": "Oro de alta ley",
+    "ar": "ذهب عالي التركيز",
+    "zh": "高品位金矿",
+    "ja": "高品位金"
+   },
+   "location": {
+    "pt": "Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros",
+    "en": "Cavalcante, Goiás · Chapada dos Veadeiros region",
+    "es": "Cavalcante, Goiás · región de la Chapada dos Veadeiros",
+    "ar": "كافالكانتي، ولاية غوياس · منطقة شابادا دوس فيياديروس",
+    "zh": "戈亚斯州卡瓦尔坎蒂 · 维阿代鲁斯高原地区",
+    "ja": "ゴイアス州カヴァルカンテ · シャパーダ・ドス・ヴェアデイロス地域"
+   },
+   "status": {
+    "pt": "Relatório final de pesquisa",
+    "en": "Final exploration report",
+    "es": "Informe final de exploración",
+    "ar": "تقرير الاستكشاف النهائي",
+    "zh": "最终勘探报告",
+    "ja": "最終探鉱報告書"
+   },
+   "summary": {
+    "en": "High-grade gold a few metres below surface in northern Cavalcante. Reserves, restated in 2023 at ANM's request, total 1.2 tonnes of gold in gravel and quartz veins, with a feasibility study for a 25 t/day plant.",
+    "pt": "Ouro de alto teor a poucos metros da superfície, no norte de Cavalcante. As reservas, readequadas em 2023 a pedido da ANM, somam 1,2 tonelada de ouro em cascalho e veios de quartzo, com estudo de viabilidade para uma usina de 25 t/dia."
+   },
+   "facts_en": [
+    {
+     "label": "ANM process area",
+     "value": "1,000 ha"
+    },
+    {
+     "label": "gold in reserves",
+     "value": "1.2 t Au"
+    },
+    {
+     "label": "measured reserve grade",
+     "value": "11.6 g/t"
+    },
+    {
+     "label": "indicated reserve grade",
+     "value": "13.2 g/t"
+    },
+    {
+     "label": "plant in the study",
+     "value": "25 t/day"
+    },
+    {
+     "label": "mine and plant capex",
+     "value": "R$ 7.4M",
+     "note": "≈ US$ 1.3M"
+    }
+   ],
+   "urls": {
+    "pt": "https://corretora-csc.github.io/pt/cavalcante/",
+    "en": "https://corretora-csc.github.io/en/cavalcante/",
+    "es": "https://corretora-csc.github.io/es/cavalcante/",
+    "ar": "https://corretora-csc.github.io/ar/cavalcante/",
+    "zh": "https://corretora-csc.github.io/zh/cavalcante/",
+    "ja": "https://corretora-csc.github.io/ja/cavalcante/"
+   },
+   "price": null
+  },
+  {
+   "id": "trairao",
+   "number": 3,
+   "substance": "au",
+   "state": "RR",
+   "elements": [
+    "Au",
+    "Co",
+    "REE"
+   ],
+   "name": {
+    "pt": "Projeto Trairão I",
+    "en": "Trairão I Project",
+    "es": "Proyecto Trairão I",
+    "ar": "مشروع ترايراو 1",
+    "zh": "特赖朗一号项目",
+    "ja": "トライラオンI・プロジェクト"
+   },
+   "category": {
+    "pt": "Ouro · Cobalto · Terras raras",
+    "en": "Gold · Cobalt · Rare earths",
+    "es": "Oro · Cobalto · Tierras raras",
+    "ar": "ذهب · كوبالت · عناصر أرضية نادرة",
+    "zh": "金 · 钴 · 稀土",
+    "ja": "金 · コバルト · レアアース"
+   },
+   "location": {
+    "pt": "Amajari, RR · Escudo das Guianas",
+    "en": "Amajari, Roraima · Guiana Shield",
+    "es": "Amajari, Roraima · Escudo Guayanés",
+    "ar": "أماجاري، ولاية رورايما · درع غيانا",
+    "zh": "罗赖马州阿马雅里 · 圭亚那地盾",
+    "ja": "ロライマ州アマジャリ · ギアナ楯状地"
+   },
+   "status": {
+    "pt": "Autorização de pesquisa",
+    "en": "Exploration permit",
+    "es": "Autorización de exploración",
+    "ar": "ترخيص استكشاف",
+    "zh": "勘探许可",
+    "ja": "探鉱許可"
+   },
+   "summary": {
+    "en": "Gold exploration area in northern Roraima. In the first campaign, 26 of 58 pan concentrates showed visible gold, in three sub-basins. Analyses also point to cobalt, barium and rare earths.",
+    "pt": "Área de pesquisa de ouro no norte de Roraima. Na primeira campanha, 26 de 58 concentrados de bateia tinham ouro visível, em três sub-bacias. As análises também apontam cobalto, bário e terras raras."
+   },
+   "facts_en": [
+    {
+     "label": "ANM process area",
+     "value": "≈ 9,400 ha"
+    },
+    {
+     "label": "pans with gold",
+     "value": "26/58"
+    },
+    {
+     "label": "highest count in one pan",
+     "value": "48 specks"
+    },
+    {
+     "label": "sub-basins with gold",
+     "value": "3"
+    },
+    {
+     "label": "cobalt in manganese zone",
+     "value": "3,623 ppm"
+    },
+    {
+     "label": "rare earth oxides",
+     "value": "≤ 37 %"
+    }
+   ],
+   "urls": {
+    "pt": "https://corretora-csc.github.io/pt/trairao/",
+    "en": "https://corretora-csc.github.io/en/trairao/",
+    "es": "https://corretora-csc.github.io/es/trairao/",
+    "ar": "https://corretora-csc.github.io/ar/trairao/",
+    "zh": "https://corretora-csc.github.io/zh/trairao/",
+    "ja": "https://corretora-csc.github.io/ja/trairao/"
+   },
+   "price": null
+  },
+  {
+   "id": "sofia",
+   "number": 4,
+   "substance": "fe",
+   "state": "MG",
+   "elements": [
+    "Fe"
+   ],
+   "name": {
+    "pt": "Projeto Sofia",
+    "en": "Sofia Project",
+    "es": "Proyecto Sofia",
+    "ar": "مشروع صوفيا",
+    "zh": "索菲亚项目",
+    "ja": "ソフィア・プロジェクト"
+   },
+   "category": {
+    "pt": "Minério de ferro · Itabirito",
+    "en": "Iron ore · Itabirite",
+    "es": "Mineral de hierro · Itabirita",
+    "ar": "خام الحديد · إيتابيريت",
+    "zh": "铁矿 · 铁英岩",
+    "ja": "鉄鉱石 · イタビライト"
+   },
+   "location": {
+    "pt": "Belo Vale, MG · Quadrilátero Ferrífero",
+    "en": "Belo Vale, Minas Gerais · Iron Quadrangle",
+    "es": "Belo Vale, Minas Gerais · Cuadrilátero Ferrífero",
+    "ar": "بيلو فالي، ولاية ميناس جيرايس · المربع الحديدي",
+    "zh": "米纳斯吉拉斯州贝洛瓦莱 · 铁四角",
+    "ja": "ミナスジェライス州ベロ・ヴァーレ · 鉄の四角地帯"
+   },
+   "status": {
+    "pt": "Concessão de lavra",
+    "en": "Mining concession",
+    "es": "Concesión de explotación",
+    "ar": "امتياز تعدين",
+    "zh": "采矿特许权",
+    "ja": "採掘権"
+   },
+   "summary": {
+    "en": "Iron ore deposit with 263.7 million tonnes of itabirite resources, at the mining concession stage. It borders CSN's concession that hosts the Casa de Pedra mine, 59 km from Belo Horizonte.",
+    "pt": "Jazida de minério de ferro com 263,7 milhões de toneladas de recurso em itabirito, em fase de concessão de lavra. Faz divisa com a concessão da CSN onde fica a mina Casa de Pedra, a 59 km de Belo Horizonte."
+   },
+   "facts_en": [
+    {
+     "label": "total declared resource",
+     "value": "263.7 Mt"
+    },
+    {
+     "label": "measured + indicated",
+     "value": "109.4 Mt"
+    },
+    {
+     "label": "average Fe grade",
+     "value": "46.4 % Fe"
+    },
+    {
+     "label": "pellet feed after concentration",
+     "value": "67 % Fe"
+    },
+    {
+     "label": "ANM process area",
+     "value": "43 ha"
+    },
+    {
+     "label": "from Belo Horizonte",
+     "value": "59 km"
+    }
+   ],
+   "urls": {
+    "pt": "https://corretora-csc.github.io/pt/sofia/",
+    "en": "https://corretora-csc.github.io/en/sofia/",
+    "es": "https://corretora-csc.github.io/es/sofia/",
+    "ar": "https://corretora-csc.github.io/ar/sofia/",
+    "zh": "https://corretora-csc.github.io/zh/sofia/",
+    "ja": "https://corretora-csc.github.io/ja/sofia/"
+   },
+   "price": {
+    "amount": 80000000,
+    "currency": "USD"
+   }
+  },
+  {
+   "id": "magnetita",
+   "number": 5,
+   "substance": "fe",
+   "state": "MG",
+   "elements": [
+    "Fe"
+   ],
+   "name": {
+    "pt": "Mineração de Magnetita no Quadrilátero",
+    "en": "Iron Quadrangle Magnetite Mine",
+    "es": "Minera de Magnetita en el Cuadrilátero",
+    "ar": "منجم الماغنتيت في المربع الحديدي",
+    "zh": "铁四角磁铁矿山",
+    "ja": "鉄の四角地帯の磁鉄鉱山"
+   },
+   "category": {
+    "pt": "Minério de ferro · Magnetita",
+    "en": "Iron ore · Magnetite",
+    "es": "Mineral de hierro · Magnetita",
+    "ar": "خام الحديد · ماغنتيت",
+    "zh": "铁矿 · 磁铁矿",
+    "ja": "鉄鉱石 · 磁鉄鉱"
+   },
+   "location": {
+    "pt": "Quadrilátero Ferrífero, MG",
+    "en": "Iron Quadrangle, Minas Gerais",
+    "es": "Cuadrilátero Ferrífero, Minas Gerais",
+    "ar": "المربع الحديدي، ولاية ميناس جيرايس",
+    "zh": "米纳斯吉拉斯州铁四角",
+    "ja": "ミナスジェライス州 · 鉄の四角地帯"
+   },
+   "status": {
+    "pt": "Em operação",
+    "en": "Operating",
+    "es": "En operación",
+    "ar": "قيد التشغيل",
+    "zh": "在产",
+    "ja": "操業中"
+   },
+   "summary": {
+    "en": "Operating company with two licensed mining rights and a measured reserve of 5 million tonnes of magnetite. Comes with fleet, crushing plant, laboratory, workshop and ore already stockpiled.",
+    "pt": "Empresa em operação, com dois ativos minerários licenciados e reserva aferida de 5 milhões de toneladas de magnetita. Vem com frota, planta de britagem, laboratório, oficina e minério já empilhado."
+   },
+   "facts_en": [
+    {
+     "label": "measured magnetite reserve",
+     "value": "5 Mt"
+    },
+    {
+     "label": "ore in stockpiles, already mined",
+     "value": "5.04 Mt"
+    },
+    {
+     "label": "lump ore in stock",
+     "value": "35,000 t"
+    },
+    {
+     "label": "licensed mining rights",
+     "value": "2"
+    },
+    {
+     "label": "machines in the fleet",
+     "value": "12"
+    },
+    {
+     "label": "company properties",
+     "value": "6"
+    }
+   ],
+   "urls": {
+    "pt": "https://corretora-csc.github.io/pt/magnetita/",
+    "en": "https://corretora-csc.github.io/en/magnetita/",
+    "es": "https://corretora-csc.github.io/es/magnetita/",
+    "ar": "https://corretora-csc.github.io/ar/magnetita/",
+    "zh": "https://corretora-csc.github.io/zh/magnetita/",
+    "ja": "https://corretora-csc.github.io/ja/magnetita/"
+   },
+   "price": {
+    "amount": 60000000,
+    "currency": "BRL",
+    "usd_estimate": 10600000.0
+   }
+  },
+  {
+   "id": "sao-jorge",
+   "number": 6,
+   "substance": "fe",
+   "state": "MG",
+   "elements": [
+    "Fe"
+   ],
+   "name": {
+    "pt": "Projeto São Jorge",
+    "en": "São Jorge Project",
+    "es": "Proyecto São Jorge",
+    "ar": "مشروع ساو جورجي",
+    "zh": "圣若热项目",
+    "ja": "サン・ジョルジ・プロジェクト"
+   },
+   "category": {
+    "pt": "Minério de ferro · Hematita",
+    "en": "Iron ore · Hematite",
+    "es": "Mineral de hierro · Hematita",
+    "ar": "خام الحديد · هيماتيت",
+    "zh": "铁矿 · 赤铁矿",
+    "ja": "鉄鉱石 · 赤鉄鉱"
+   },
+   "location": {
+    "pt": "Passa Tempo e Desterro de Entre Rios, MG · sudoeste do Quadrilátero",
+    "en": "Passa Tempo and Desterro de Entre Rios, Minas Gerais · SW of the Iron Quadrangle",
+    "es": "Passa Tempo y Desterro de Entre Rios, Minas Gerais · suroeste del Cuadrilátero",
+    "ar": "باسا تيمبو وديستيرو دي إنتري ريوس، ولاية ميناس جيرايس · جنوب غرب المربع الحديدي",
+    "zh": "米纳斯吉拉斯州帕萨滕普和德斯特罗-迪恩特里里奥斯 · 铁四角西南",
+    "ja": "ミナスジェライス州パッサ・テンポ、デステーホ・ジ・エントレ・リオス · 鉄の四角地帯南西"
+   },
+   "status": {
+    "pt": "Recurso estimado",
+    "en": "Estimated resource",
+    "es": "Recurso estimado",
+    "ar": "موارد تقديرية",
+    "zh": "估算资源量",
+    "ja": "推定資源量"
+   },
+   "summary": {
+    "en": "Two adjoining areas totalling about 684 hectares, plus the same owner's farm, among operating iron ore mines. Trenches expose hematite layers at 60 to 67% Fe, and the project study estimates 10.4 million tonnes in the main target.",
+    "pt": "Duas áreas contíguas com cerca de 684 hectares e a fazenda do mesmo dono, entre minas de ferro em operação. Trincheiras expõem camadas de hematita com 60 a 67% de Fe, e o estudo do projeto estima 10,4 milhões de toneladas no alvo principal."
+   },
+   "facts_en": [
+    {
+     "label": "combined area",
+     "value": "≈ 684 ha"
+    },
+    {
+     "label": "Fe in trenches",
+     "value": "60 to 67 % Fe"
+    },
+    {
+     "label": "estimated resource, north target",
+     "value": "10.4 Mt"
+    },
+    {
+     "label": "measured + indicated",
+     "value": "1.5 Mt"
+    },
+    {
+     "label": "potential in south area",
+     "value": "3.6 Mt"
+    },
+    {
+     "label": "from Belo Horizonte by road",
+     "value": "150 km"
+    }
+   ],
+   "urls": {
+    "pt": "https://corretora-csc.github.io/pt/sao-jorge/",
+    "en": "https://corretora-csc.github.io/en/sao-jorge/",
+    "es": "https://corretora-csc.github.io/es/sao-jorge/",
+    "ar": "https://corretora-csc.github.io/ar/sao-jorge/",
+    "zh": "https://corretora-csc.github.io/zh/sao-jorge/",
+    "ja": "https://corretora-csc.github.io/ja/sao-jorge/"
+   },
+   "price": null
+  },
+  {
+   "id": "mina-das-flores",
+   "number": 7,
+   "substance": "mn",
+   "state": "MG",
+   "elements": [
+    "Mn"
+   ],
+   "name": {
+    "pt": "Mina das Flores",
+    "en": "Mina das Flores",
+    "es": "Mina das Flores",
+    "ar": "منجم داس فلوريس",
+    "zh": "弗洛雷斯锰矿",
+    "ja": "フローレス鉱山"
+   },
+   "category": {
+    "pt": "Minério de manganês",
+    "en": "Manganese ore",
+    "es": "Mineral de manganeso",
+    "ar": "خام المنغنيز",
+    "zh": "锰矿",
+    "ja": "マンガン鉱"
+   },
+   "location": {
+    "pt": "Ritápolis, MG · Campo das Vertentes",
+    "en": "Ritápolis, Minas Gerais · Campo das Vertentes",
+    "es": "Ritápolis, Minas Gerais · Campo das Vertentes",
+    "ar": "ريتابوليس، ولاية ميناس جيرايس · كامبو داس فيرتينتيس",
+    "zh": "米纳斯吉拉斯州里塔波利斯 · 坎波达斯韦尔滕蒂斯",
+    "ja": "ミナスジェライス州リタポリス · カンポ・ダス・ヴェルテンテス"
+   },
+   "status": {
+    "pt": "Concessão de lavra",
+    "en": "Mining concession",
+    "es": "Concesión de explotación",
+    "ar": "امتياز تعدين",
+    "zh": "采矿特许权",
+    "ja": "採掘権"
+   },
+   "summary": {
+    "en": "Manganese mining concession registered in 1936 as a mine manifest, before Brazil's Mining Code. It was held by the Vale group for twenty years, which transferred it in 2025. On site there are benched pits, stockpiles and dark rock outcrops.",
+    "pt": "Concessão de lavra de manganês registrada em 1936 como manifesto de mina, anterior ao Código de Minas. Ficou vinte anos com o grupo Vale, que a cedeu em 2025. No terreno há cavas em bancadas, pilhas e afloramentos de rocha escura."
+   },
+   "facts_en": [
+    {
+     "label": "ANM concession area",
+     "value": "307.5 ha"
+    },
+    {
+     "label": "mine manifest registered",
+     "value": "1936"
+    },
+    {
+     "label": "held by the Vale group",
+     "value": "2005 to 2025"
+    },
+    {
+     "label": "holders since 1935",
+     "value": "5"
+    },
+    {
+     "label": "site visit, June 2026",
+     "value": "5 points"
+    },
+    {
+     "label": "to the Barbacena ferroalloy plants",
+     "value": "75 km"
+    }
+   ],
+   "urls": {
+    "pt": "https://corretora-csc.github.io/pt/mina-das-flores/",
+    "en": "https://corretora-csc.github.io/en/mina-das-flores/",
+    "es": "https://corretora-csc.github.io/es/mina-das-flores/",
+    "ar": "https://corretora-csc.github.io/ar/mina-das-flores/",
+    "zh": "https://corretora-csc.github.io/zh/mina-das-flores/",
+    "ja": "https://corretora-csc.github.io/ja/mina-das-flores/"
+   },
+   "price": null
+  },
+  {
+   "id": "queluzito",
+   "number": 8,
+   "substance": "mn",
+   "state": "MG",
+   "elements": [
+    "Mn"
+   ],
+   "name": {
+    "pt": "Projeto Manganês Queluzito",
+    "en": "Queluzito Manganese Project",
+    "es": "Proyecto Manganeso Queluzito",
+    "ar": "مشروع منغنيز كيلوزيتو",
+    "zh": "克卢济托锰矿项目",
+    "ja": "ケルジート・マンガン・プロジェクト"
+   },
+   "category": {
+    "pt": "Minério de manganês",
+    "en": "Manganese ore",
+    "es": "Mineral de manganeso",
+    "ar": "خام المنغنيز",
+    "zh": "锰矿",
+    "ja": "マンガン鉱"
+   },
+   "location": {
+    "pt": "Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete",
+    "en": "Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district",
+    "es": "Queluzito, Minas Gerais · distrito manganesífero de Conselheiro Lafaiete",
+    "ar": "كيلوزيتو، ولاية ميناس جيرايس · منطقة المنغنيز في كونسيليرو لافاييتي",
+    "zh": "米纳斯吉拉斯州克卢济托 · 孔塞列鲁拉斐特锰矿区",
+    "ja": "ミナスジェライス州ケルジート · コンセリェイロ・ラファイエッテのマンガン地区"
+   },
+   "status": {
+    "pt": "Pesquisa aprovada",
+    "en": "Exploration approved",
+    "es": "Exploración aprobada",
+    "ar": "الاستكشاف معتمد",
+    "zh": "勘探已获批",
+    "ja": "探鉱承認済み"
+   },
+   "summary": {
+    "en": "Exploration approved by ANM in 2024, with 1.56 million tonnes of measured manganese ore resource, and a mining concession application filed. A trial mining permit (guia de utilização), extended in 2025, and the environmental licence allow mining 50,000 tonnes per year before the concession.",
+    "pt": "Pesquisa aprovada pela ANM em 2024, com 1,56 milhão de toneladas de recurso medido de minério de manganês, e processo em requerimento de lavra. Uma guia de utilização, prorrogada em 2025, e a licença ambiental permitem lavrar 50 mil toneladas por ano antes da concessão."
+   },
+   "facts_en": [
+    {
+     "label": "approved measured resource",
+     "value": "1.56 Mt"
+    },
+    {
+     "label": "measured, indicated and inferred",
+     "value": "7.2 Mt"
+    },
+    {
+     "label": "declared average grade",
+     "value": "≈ 20 % Mn"
+    },
+    {
+     "label": "trial mining permit and licence",
+     "value": "50,000 t/yr"
+    },
+    {
+     "label": "highest assay",
+     "value": "46.74 % Mn"
+    },
+    {
+     "label": "ANM process area",
+     "value": "1,757.7 ha"
+    }
+   ],
+   "urls": {
+    "pt": "https://corretora-csc.github.io/pt/queluzito/",
+    "en": "https://corretora-csc.github.io/en/queluzito/",
+    "es": "https://corretora-csc.github.io/es/queluzito/",
+    "ar": "https://corretora-csc.github.io/ar/queluzito/",
+    "zh": "https://corretora-csc.github.io/zh/queluzito/",
+    "ja": "https://corretora-csc.github.io/ja/queluzito/"
+   },
+   "price": null
+  },
+  {
+   "id": "fazenda-tres-marias",
+   "number": 9,
+   "substance": "ru",
+   "state": "MG",
+   "elements": [],
+   "name": {
+    "pt": "Fazenda Três Marias",
+    "en": "Três Marias Farm",
+    "es": "Hacienda Três Marias",
+    "ar": "مزرعة تريس ماريّاس",
+    "zh": "特雷斯马里亚斯农场",
+    "ja": "トレスマリアス農場"
+   },
+   "category": {
+    "pt": "Imóvel rural · Cerrado",
+    "en": "Rural property · Cerrado",
+    "es": "Propiedad rural · Cerrado",
+    "ar": "عقار ريفي · السيرادو",
+    "zh": "农村地产 · 塞拉多",
+    "ja": "農地 · セラード"
+   },
+   "location": {
+    "pt": "Três Marias, MG · Bacia do São Francisco",
+    "en": "Três Marias, Minas Gerais · São Francisco basin",
+    "es": "Três Marias, Minas Gerais · cuenca del São Francisco",
+    "ar": "تريس ماريّاس، ولاية ميناس جيرايس · حوض نهر ساو فرانسيسكو",
+    "zh": "米纳斯吉拉斯州特雷斯马里亚斯 · 圣弗朗西斯科河流域",
+    "ja": "ミナスジェライス州トレスマリアス · サンフランシスコ川流域"
+   },
+   "status": {
+    "pt": "Imóvel rural",
+    "en": "Rural property",
+    "es": "Propiedad rural",
+    "ar": "عقار ريفي",
+    "zh": "农村地产",
+    "ja": "農地"
+   },
+   "summary": {
+    "en": "A 702.69-hectare farm in the Cerrado, entirely within the municipality of Três Marias, about 8 km from the São Francisco River. Elevation ranges from 564 to 767 m, with a flat-topped ridge and a central valley.",
+    "pt": "Fazenda de 702,69 hectares no Cerrado, inteira dentro do município de Três Marias, a cerca de 8 km do Rio São Francisco. O relevo varia de 564 a 767 m de altitude, com topo aplainado e vale central."
+   },
+   "facts_en": [
+    {
+     "label": "registered area",
+     "value": "702.69 ha"
+    },
+    {
+     "label": "in alqueires mineiros",
+     "value": "145.2"
+    },
+    {
+     "label": "elevation",
+     "value": "564 to 767 m"
+    },
+    {
+     "label": "perimeter",
+     "value": "15.2 km"
+    },
+    {
+     "label": "to Três Marias town",
+     "value": "26.7 km"
+    },
+    {
+     "label": "to the São Francisco River",
+     "value": "≈ 8 km"
+    }
+   ],
+   "urls": {
+    "pt": "https://corretora-csc.github.io/pt/fazenda-tres-marias/",
+    "en": "https://corretora-csc.github.io/en/fazenda-tres-marias/",
+    "es": "https://corretora-csc.github.io/es/fazenda-tres-marias/",
+    "ar": "https://corretora-csc.github.io/ar/fazenda-tres-marias/",
+    "zh": "https://corretora-csc.github.io/zh/fazenda-tres-marias/",
+    "ja": "https://corretora-csc.github.io/ja/fazenda-tres-marias/"
+   },
+   "price": null
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+# Nunca versionar arquivos internos da corretora
+privado/
+*.kml
+*.kmz
+*.docx
+*.xlsx
+*.pdf
+*.zip
+
+# Ambiente
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+preview/

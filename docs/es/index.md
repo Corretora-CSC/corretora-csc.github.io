@@ -1,0 +1,38 @@
+# CSC · Yacimientos minerales y tierras rurales en venta en Brasil
+
+Yacimientos de oro, hierro y manganeso y una hacienda en el Cerrado de Minas Gerais, con datos técnicos organizados y negociación confidencial. Atendemos a compradores de Brasil y del exterior.
+
+## Los activos
+
+1. [Proyecto Serra Pelada](https://corretora-csc.github.io/es/serra-pelada/): Oro · Paladio · Platino · Sílice · Curionópolis y Marabá, Pará · Provincia Mineral de Carajás · Informe final aprobado · Precio: A consultar
+2. [Proyecto Cavalcante](https://corretora-csc.github.io/es/cavalcante/): Oro de alta ley · Cavalcante, Goiás · región de la Chapada dos Veadeiros · Informe final de exploración · Precio: A consultar
+3. [Proyecto Trairão I](https://corretora-csc.github.io/es/trairao/): Oro · Cobalto · Tierras raras · Amajari, Roraima · Escudo Guayanés · Autorización de exploración · Precio: A consultar
+4. [Proyecto Sofia](https://corretora-csc.github.io/es/sofia/): Mineral de hierro · Itabirita · Belo Vale, Minas Gerais · Cuadrilátero Ferrífero · Concesión de explotación · Precio: US$ 80 M
+5. [Minera de Magnetita en el Cuadrilátero](https://corretora-csc.github.io/es/magnetita/): Mineral de hierro · Magnetita · Cuadrilátero Ferrífero, Minas Gerais · En operación · Precio: R$ 60 M (≈ US$ 10,6 M)
+6. [Proyecto São Jorge](https://corretora-csc.github.io/es/sao-jorge/): Mineral de hierro · Hematita · Passa Tempo y Desterro de Entre Rios, Minas Gerais · suroeste del Cuadrilátero · Recurso estimado · Precio: A consultar
+7. [Mina das Flores](https://corretora-csc.github.io/es/mina-das-flores/): Mineral de manganeso · Ritápolis, Minas Gerais · Campo das Vertentes · Concesión de explotación · Precio: A consultar
+8. [Proyecto Manganeso Queluzito](https://corretora-csc.github.io/es/queluzito/): Mineral de manganeso · Queluzito, Minas Gerais · distrito manganesífero de Conselheiro Lafaiete · Exploración aprobada · Precio: A consultar
+9. [Hacienda Três Marias](https://corretora-csc.github.io/es/fazenda-tres-marias/): Propiedad rural · Cerrado · Três Marias, Minas Gerais · cuenca del São Francisco · Propiedad rural · Precio: A consultar
+
+## Cómo funciona
+
+1. Elija el activo: Hable con CSC sobre el activo que le interesa y el perfil del comprador.
+2. Firme el NDA: El acuerdo de confidencialidad protege al titular y al comprador.
+3. Reciba el dossier: Titular, expedientes en la ANM, poligonal, análisis y documentos.
+4. Visite y haga su oferta: Visita técnica al área y oferta formal, con el apoyo de CSC.
+
+## Quiénes somos
+
+CSC es una corredora con sede en Congonhas, Minas Gerais, en el Cuadrilátero Ferrífero de Brasil. Intermedia la venta de yacimientos, derechos mineros y grandes propiedades rurales, conectando a titulares con compradores de Brasil y del exterior.
+
+## Contacte a CSC
+
+- Responsable: Sandoval Carvalho (CSC)
+- Teléfono: +55 (31) 99236-5122
+- Correo: sandovalcarvalho10@gmail.com
+- Dirección: Praça Sete de Setembro, 5, Matriz, Congonhas, MG, Brasil
+- CNPJ: 32.750.851/0001-48
+
+Titular, números de expediente, coordenadas y documentos completos se envían tras el acuerdo de confidencialidad.
+
+_Material informativo, sin carácter de oferta vinculante. Los datos técnicos provienen de los titulares y de registros públicos y deben ser verificados por el comprador._
