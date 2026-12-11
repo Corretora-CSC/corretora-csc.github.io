@@ -35,3 +35,8 @@ Settings → Pages → Source: "Deploy from a branch" → Branch `main`, pasta `
 - Marca "CSC" ou "Corretora CSC". Sandoval Carvalho aparece só como contato responsável.
 - Sem travessão nos textos.
 - Este repositório é público: nada interno entra aqui, nem em commit que depois seja apagado.
+
+## Formulários (pedido de dossiê e negociação)
+Os formulários enviam para um script do Google (Apps Script) publicado como app da Web na conta sandovalcarvalho10@gmail.com, projeto "CSC Formulários do site". O script avisa o Sandoval com cópia para o Leo, manda o e-mail de boas-vindas (português e inglês) para quem pede o dossiê e registra tudo na planilha "CSC · Contatos do site".
+- O código do script é gerado em `apps-script/Code.gs` pelo `src/build.py`. Ao mudar nomes de ativos ou textos, cole o novo código no projeto e publique uma nova versão em Implantar > Gerenciar implantações (a URL continua a mesma).
+- A URL do app da Web fica em `FORM_ENDPOINT` (`src/data.py`).

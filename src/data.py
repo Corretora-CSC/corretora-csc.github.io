@@ -99,6 +99,8 @@ def usd_from_brl(brl_millions):
     """Dólar estimado, arredondado para cima com 1 casa (em milhões)."""
     return math.ceil(brl_millions / FX * 10 - 1e-9) / 10
 
-# Formulários (FormSubmit): e-mail principal e cópia
+# Formulários: script do Google (Apps Script) publicado na conta do Sandoval.
+# FORM_ENDPOINT é a URL /exec do app da Web; o código do script sai em apps-script/Code.gs.
 FORM_TO = "sandovalcarvalho10@gmail.com"
 FORM_CC = "leoimpelizieri@gmail.com"
+FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbyhC8woJn_dhgdVONSdJQI5GfD-Tk-L9-mIa_cj1PfOiiFPogEDmlAoWNAMKF2hL1G-/exec"

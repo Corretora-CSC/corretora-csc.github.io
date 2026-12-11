@@ -609,49 +609,21 @@ def dossie_path(slug):
 def form_attrs(lg, a):
     return f'data-asset="{esc(L["pt"].A[a["slug"]]["name"])}" data-lang="{lg}"'
 
-FORM_ACTION = f"https://formsubmit.co/{D.FORM_TO}"
+HONEY = '<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
 
-def welcome_text(a):
-    """E-mail automático de boas-vindas (português e inglês) para quem pede o dossiê."""
-    pt, en = L["pt"].A[a["slug"]]["name"], L["en"].A[a["slug"]]["name"]
-    url = absu(dossie_path(a["slug"]))
-    c = D.CONTACT
-    art = "na" if pt.split()[0] in ("Fazenda", "Mina", "Mineração") else "no"
-    return (f"Olá! Obrigado pelo interesse {art} {pt}. O dossiê completo está liberado para você: {url}\n"
-            f"Para avançar na negociação, escreva para {c['email']} ou fale com {c['person']} pelo {c['phone_display']} (WhatsApp). "
-            f"Podemos conversar em português ou em inglês.\n\n"
-            f"Hello! Thank you for your interest in the {en}. The full dossier is available to you here: {url}\n"
-            f"To move forward, write to {c['email']} or contact {c['person']} at {c['phone_display']} (WhatsApp). "
-            f"We can talk in English or Portuguese.\n\n"
-            f"Corretora CSC · {BASE}/")
-
-def hidden(**kw):
-    return "".join(f'<input type="hidden" name="{esc(k)}" value="{esc(v)}">' for k, v in kw.items())
-
-def lead_hidden(lg, a):
-    """Pedido de dossiê: formulário comum (não AJAX), com verificação do FormSubmit e resposta automática."""
-    name = L["pt"].A[a["slug"]]["name"]
-    nxt = absu(dossie_path(a["slug"])) + f"?l={lg}&ok=1"
-    return (hidden(_subject=f"CSC site: dossiê aberto, {name}", _cc=D.FORM_CC, _template="table", _next=nxt,
-                   _autoresponse=welcome_text(a), Ativo=name, Tipo="Abriu o dossiê", Idioma=D.NATIVE[lg])
-            + '<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">')
-
-def neg_hidden(lg, a, back):
-    name = L["pt"].A[a["slug"]]["name"]
-    return (hidden(_subject=f"CSC site: negociação, {name}", _cc=D.FORM_CC, _template="table", _captcha="false",
-                   _next=back + ("&" if "?" in back else "?") + "enviado=1#" + ("csc-negociar" if "/dossie/" in back else "negociar"),
-                   Ativo=name, Tipo="Quer avançar na negociação", Idioma=D.NATIVE[lg])
-            + '<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">')
+def form_tag(cls, lg, a, extra=""):
+    act = f' method="post" action="{esc(D.FORM_ENDPOINT)}"' if D.FORM_ENDPOINT else ""
+    return f'<form class="{cls}" {form_attrs(lg, a)} data-slug="{a["slug"]}"{act}{extra} novalidate>'
 
 def lead_html(lg, a):
     ui = L[lg].UI
     note = f'<p class="dl">{esc(ui["dossier_lang_note"])}</p>' if ui["dossier_lang_note"] else ""
-    return f"""<dialog class="lead" id="lead" aria-labelledby="lead-h"><form class="lf" {form_attrs(lg, a)} method="post" action="{FORM_ACTION}" novalidate>
+    return f"""<dialog class="lead" id="lead" aria-labelledby="lead-h">{form_tag("lf", lg, a)}
 <button type="button" class="x" data-close aria-label="{esc(ui['close'])}">&times;</button>
 <h2 id="lead-h">{esc(ui['lead_title'])}</h2><p>{esc(ui['lead_text'])}</p>
 <label class="f">{esc(ui['email_label'])}<input type="email" name="email" required autocomplete="email" inputmode="email" dir="ltr"></label>
 <label class="ck"><input type="checkbox" name="Consentimento" value="sim" required><span>{esc(ui['consent'])}</span></label>
-{lead_hidden(lg, a)}
+{HONEY}
 <p class="err" hidden>{esc(ui['email_invalid'])}</p>
 <button type="submit" class="btn dark" data-busy="{esc(ui['sending'])}">{ICON['doc']}{esc(ui['lead_submit'])}</button>{note}
 </form></dialog>"""
@@ -862,34 +834,46 @@ document.addEventListener('click',e=>{document.querySelectorAll('details.lang[op
 
 # ---------------------------------------------------------------- formulários (FormSubmit) e dossiês
 FORMS_JS = r"""(()=>{
-const KEY="csc_lead";
+const EP="%EP%",KEY="csc_lead",H=document.documentElement;
 const okMail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
 const getL=()=>{try{return localStorage.getItem(KEY)}catch(e){return null}},setL=v=>{try{localStorage.setItem(KEY,v)}catch(e){}};
-function busy(b){if(!b)return;b.disabled=true;b.textContent=b.dataset.busy||"…";}
+function send(d){
+  if(!EP)return false;d.pagina=location.href.split("?")[0].split("#")[0];
+  const body=new URLSearchParams(d);
+  try{if(navigator.sendBeacon&&navigator.sendBeacon(EP,body))return true;}catch(e){}
+  try{fetch(EP,{method:"POST",mode:"no-cors",keepalive:true,body});return true;}catch(e){return false;}
+}
+const val=(f,n)=>{const x=f.elements[n];return x?x.value.trim():"";};
 const dlg=document.getElementById("lead");
 document.querySelectorAll("[data-dossier]").forEach(a=>a.addEventListener("click",e=>{
   if(getL()||!dlg||typeof dlg.showModal!=="function")return;
-  e.preventDefault();dlg.showModal();
+  e.preventDefault();dlg.dataset.go=a.getAttribute("href");dlg.showModal();
   const i=dlg.querySelector("input[type=email]");if(i)i.focus();
 }));
 if(dlg){dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest("[data-close]"))dlg.close();});}
 document.querySelectorAll("form.lf").forEach(f=>f.addEventListener("submit",e=>{
-  const em=f.email.value.trim(),err=f.querySelector(".err"),ck=f.elements["Consentimento"];
+  e.preventDefault();
+  const em=val(f,"email"),err=f.querySelector(".err"),ck=f.elements["Consentimento"];
   const be=!okMail(em),bc=ck&&!ck.checked;f.email.classList.toggle("bad",be);if(err)err.hidden=!be;
-  if(ck)ck.closest("label").classList.toggle("bad",bc);
-  if(be||bc){e.preventDefault();return;}
-  f.email.value=em;busy(f.querySelector("[type=submit]"));
+  if(ck)ck.closest("label").classList.toggle("bad",bc);if(be||bc)return;
+  if(!val(f,"_honey"))send({tipo:"dossie",slug:f.dataset.slug,email:em,idioma:f.dataset.lang});
+  setL(em);
+  const go=dlg&&dlg.contains(f)?dlg.dataset.go:"";
+  if(go){setTimeout(()=>{location.href=go;},150);}else{H.classList.remove("csc-locked");window.scrollTo(0,0);}
 }));
 const q=new URLSearchParams(location.search);
 document.querySelectorAll("form.nf").forEach(f=>{
   const sv=getL();if(sv&&sv.indexOf("@")>0&&!f.email.value)f.email.value=sv;
-  if(q.get("enviado")==="1"){const st=f.querySelector(".st");if(st){st.textContent=f.dataset.ok;st.className="st ok";}}
   f.addEventListener("submit",e=>{
-    const err=f.querySelector(".err"),em=f.email.value.trim();let bad=false;
+    e.preventDefault();
+    const st=f.querySelector(".st"),err=f.querySelector(".err"),em=val(f,"email");let bad=false;
     ["Nome","Mensagem"].forEach(n=>{const x=f.elements[n],v=!x.value.trim();x.classList.toggle("bad",v);bad=bad||v;});
-    const be=!okMail(em);f.email.classList.toggle("bad",be);if(err)err.hidden=!be;
-    if(bad||be){e.preventDefault();return;}
-    f.email.value=em;setL(em);busy(f.querySelector("[type=submit]"));
+    const be=!okMail(em);f.email.classList.toggle("bad",be);if(err)err.hidden=!be;if(bad||be)return;
+    let ok=true;
+    if(!val(f,"_honey"))ok=send({tipo:"negociacao",slug:f.dataset.slug,email:em,nome:val(f,"Nome"),telefone:val(f,"Telefone"),
+      empresa:val(f,"Empresa"),mensagem:val(f,"Mensagem"),idioma:f.dataset.lang});
+    st.textContent=ok?f.dataset.ok:f.dataset.err;st.className="st "+(ok?"ok":"no");
+    if(ok){f.reset();f.email.value=em;setL(em);}
   });
 });
 const back=document.querySelector(".csc-back");
@@ -898,7 +882,7 @@ if(back){const l=q.get("l");if(l&&/^(%LANGS%)$/.test(l))back.href=back.dataset.b
 """
 
 def forms_js():
-    return FORMS_JS.replace("%LANGS%", "|".join(D.LANGS))
+    return FORMS_JS.replace("%LANGS%", "|".join(D.LANGS)).replace("%EP%", D.FORM_ENDPOINT)
 
 DOSSIE_CSS = """/* elementos da CSC dentro dos dossiês (português) */
 html.csc-locked{overflow:hidden}
@@ -944,13 +928,13 @@ html.csc-locked #csc-gate{display:grid;visibility:visible;position:fixed;inset:0
 def neg_form(lg, a, cls="nf", back=None):
     ui = L[lg].UI
     back = back or absu(asset_path(lg, a["slug"]))
-    return f"""<form class="{cls}" {form_attrs(lg, a)} method="post" action="{FORM_ACTION}" data-ok="{esc(ui['neg_ok'])}" novalidate>
+    return f"""{form_tag(cls, lg, a, f' data-ok="{esc(ui['neg_ok'])}" data-err="{esc(ui['neg_err'])}"')}
 <div class="row2"><label class="f">{esc(ui['f_name'])}<input name="Nome" required autocomplete="name"></label>
 <label class="f">{esc(ui['f_email'])}<input type="email" name="email" required autocomplete="email" inputmode="email" dir="ltr"></label></div>
 <div class="row2"><label class="f">{esc(ui['f_phone'])}<input type="tel" name="Telefone" autocomplete="tel" dir="ltr"></label>
 <label class="f">{esc(ui['f_company'])}<input name="Empresa" autocomplete="organization"></label></div>
 <label class="f">{esc(ui['f_msg'])}<textarea name="Mensagem" rows="5" required placeholder="{esc(ui['f_msg_ph'])}"></textarea></label>
-{neg_hidden(lg, a, back)}
+{HONEY}
 <p class="err" hidden>{esc(ui['email_invalid'])}</p>
 <button type="submit" class="btn dark" data-busy="{esc(ui['sending'])}">{ICON['mail']}{esc(ui['neg_submit'])}</button>
 <p class="st" role="status" aria-live="polite"></p>
@@ -972,12 +956,12 @@ def dossie_page(a):
     neg = (f'<section class="csc-neg" id="csc-negociar" aria-labelledby="csc-neg-h"><div class="in">'
            f'<div><h2 id="csc-neg-h">{esc(pt["neg_h2"])}</h2><p>{esc(pt["neg_p"])}</p><p>{esc(pt["nda_note"])}</p></div>'
            f'{neg_form("pt", a, "nf csc-f", absu(dossie_path(slug)))}</div></section>\n')
-    gate = (f'<div id="csc-gate" role="dialog" aria-modal="true" aria-labelledby="csc-gate-h"><form class="lf csc-f csc-card" {form_attrs("pt", a)} method="post" action="{FORM_ACTION}" novalidate>'
+    gate = (f'<div id="csc-gate" role="dialog" aria-modal="true" aria-labelledby="csc-gate-h">{form_tag("lf csc-f csc-card", "pt", a)}'
             f'{LOGO_SVG}<h2 id="csc-gate-h">{esc(pt["lead_title"])}</h2><p>{esc(pt["lead_text"])}</p>'
             f'<p class="csc-en" lang="en">Enter your email to open the full dossier (in Portuguese).</p>'
             f'<label class="f">{esc(pt["email_label"])} · Email<input type="email" name="email" required autocomplete="email" inputmode="email"></label>'
             f'<label class="ck"><input type="checkbox" name="Consentimento" value="sim" required><span>{esc(pt["consent"])}</span></label>'
-            f'{lead_hidden("pt", a)}'
+            f'{HONEY}'
             f'<p class="err" hidden>{esc(pt["email_invalid"])}</p>'
             f'<button type="submit" data-busy="{esc(pt["sending"])}">{ICON["doc"]}{esc(pt["lead_submit"])} · Open</button>'
             f'<a class="back csc-back" href="../../pt/{slug}/{sfx}" data-base="../../" data-slug="{slug}" data-sfx="{sfx}">Voltar ao site</a></form></div>\n'
@@ -999,6 +983,137 @@ def dossies(out):
         (dst / "index.html").write_text(dossie_page(a), encoding="utf-8")
         if (d / "img").is_dir():
             shutil.copytree(d / "img", dst / "img", dirs_exist_ok=True)
+
+APPS_SCRIPT = r"""// Site da Corretora CSC: recebe pedidos de dossiê e mensagens de negociação.
+// Arquivo gerado por src/build.py (não editar à mão). Publicar como app da Web:
+// executar como "Eu" (conta do Sandoval) e acesso "Qualquer pessoa".
+const TO = '%TO%';
+const CC = '%CC%';
+const SITE = '%SITE%';
+const PERSON = '%PERSON%';
+const PHONE = '%PHONE%';
+const FUSO = 'America/Sao_Paulo';
+const MAX_BOAS_VINDAS_DIA = 40;   // limite diário de e-mails de boas-vindas
+const ASSETS = %ASSETS%;
+
+function doGet() {
+  return json_({ ok: true, servico: 'Formulários do site da CSC' });
+}
+
+function doPost(e) {
+  const p = (e && e.parameter) || {};
+  if (p._honey) return json_({ ok: true });
+  const a = ASSETS[p.slug];
+  const email = String(p.email || '').trim().toLowerCase().slice(0, 200);
+  if (!a || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json_({ ok: false, erro: 'dados' });
+  const tipo = p.tipo === 'negociacao' ? 'negociacao' : 'dossie';
+  const f = k => String(p[k] || '').trim().slice(0, k === 'mensagem' ? 4000 : 200);
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const ss = planilha_();
+    const hoje = Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd');
+    let boasVindas = 'não';
+    if (tipo === 'dossie' && podeBoasVindas_(ss, email, hoje)) {
+      enviarBoasVindas_(email, a);
+      ss.getSheetByName('Boas-vindas').appendRow([hoje, email]);
+      boasVindas = 'sim';
+    }
+    ss.getSheetByName('Contatos').appendRow([new Date(), tipo === 'dossie' ? 'Abriu o dossiê' : 'Quer negociar', a.pt, email,
+      f('nome'), f('telefone'), f('empresa'), f('mensagem'), f('idioma'), f('pagina'), boasVindas]);
+    avisar_(tipo, a, email, f, boasVindas);
+  } finally {
+    lock.releaseLock();
+  }
+  return json_({ ok: true });
+}
+
+function avisar_(tipo, a, email, f, boasVindas) {
+  const assunto = (tipo === 'dossie' ? 'CSC site: dossiê aberto, ' : 'CSC site: negociação, ') + a.pt;
+  const linhas = [
+    tipo === 'dossie' ? 'Uma pessoa deixou o e-mail e abriu o dossiê.' : 'Uma pessoa quer avançar na negociação.',
+    '',
+    'Ativo: ' + a.pt,
+    'E-mail: ' + email,
+  ];
+  if (f('nome')) linhas.push('Nome: ' + f('nome'));
+  if (f('telefone')) linhas.push('Telefone: ' + f('telefone'));
+  if (f('empresa')) linhas.push('Empresa: ' + f('empresa'));
+  if (f('mensagem')) linhas.push('', 'Mensagem:', f('mensagem'), '');
+  linhas.push('Idioma do site: ' + (f('idioma') || '?'));
+  linhas.push('Página: ' + (f('pagina') || SITE));
+  if (tipo === 'dossie') linhas.push('E-mail de boas-vindas enviado: ' + boasVindas);
+  linhas.push('', 'Responda este e-mail para falar direto com a pessoa.');
+  MailApp.sendEmail({ to: TO, cc: CC, replyTo: email, name: 'Site CSC', subject: assunto, body: linhas.join('\n') });
+}
+
+function enviarBoasVindas_(email, a) {
+  const assunto = 'CSC · Dossiê ' + a.de + ' ' + a.pt + ' / ' + a.en + ' dossier';
+  const corpo = [
+    'Olá!',
+    'Obrigado pelo interesse ' + a.em + ' ' + a.pt + '. O dossiê completo está liberado para você: ' + a.url,
+    'Para avançar na negociação, responda este e-mail ou fale com ' + PERSON + ' pelo ' + PHONE + ' (WhatsApp). Podemos conversar em português ou em inglês.',
+    '',
+    'Hello!',
+    'Thank you for your interest in the ' + a.en + '. The full dossier is available to you here: ' + a.url,
+    'To move forward, just reply to this email or contact ' + PERSON + ' at ' + PHONE + ' (WhatsApp). We can talk in English or Portuguese.',
+    '',
+    'Corretora CSC · ' + SITE,
+  ].join('\n');
+  MailApp.sendEmail({ to: email, replyTo: TO, name: 'Corretora CSC', subject: assunto, body: corpo });
+}
+
+function podeBoasVindas_(ss, email, hoje) {
+  if (MailApp.getRemainingDailyQuota() < 5) return false;
+  const rows = ss.getSheetByName('Boas-vindas').getDataRange().getValues();
+  let hojeTotal = 0;
+  for (const r of rows) {
+    const d = r[0] instanceof Date ? Utilities.formatDate(r[0], FUSO, 'yyyy-MM-dd') : String(r[0]);
+    if (d !== hoje) continue;
+    hojeTotal++;
+    if (String(r[1]).toLowerCase() === email) return false;
+  }
+  return hojeTotal < MAX_BOAS_VINDAS_DIA;
+}
+
+function planilha_() {
+  const props = PropertiesService.getScriptProperties();
+  const id = props.getProperty('PLANILHA');
+  if (id) return SpreadsheetApp.openById(id);
+  const ss = SpreadsheetApp.create('CSC · Contatos do site');
+  const c = ss.getSheets()[0];
+  c.setName('Contatos');
+  c.appendRow(['Data', 'Tipo', 'Ativo', 'E-mail', 'Nome', 'Telefone', 'Empresa', 'Mensagem', 'Idioma', 'Página', 'Boas-vindas']);
+  c.setFrozenRows(1);
+  const b = ss.insertSheet('Boas-vindas');
+  b.appendRow(['Dia', 'E-mail']);
+  props.setProperty('PLANILHA', ss.getId());
+  return ss;
+}
+
+function json_(o) {
+  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}
+
+// Rode esta função uma vez no editor para autorizar e criar a planilha.
+function configurar() {
+  const ss = planilha_();
+  Logger.log('Planilha: ' + ss.getUrl());
+  Logger.log('Cota de e-mails restante hoje: ' + MailApp.getRemainingDailyQuota());
+}
+"""
+
+def apps_script():
+    assets = {}
+    for a in D.ASSETS:
+        pt = L["pt"].A[a["slug"]]["name"]
+        fem = pt.split()[0] in ("Fazenda", "Mina", "Mineração")
+        assets[a["slug"]] = {"pt": pt, "en": L["en"].A[a["slug"]]["name"], "em": "na" if fem else "no",
+                             "de": "da" if fem else "do", "url": absu(dossie_path(a["slug"]))}
+    c = D.CONTACT
+    return (APPS_SCRIPT.replace("%TO%", D.FORM_TO).replace("%CC%", D.FORM_CC).replace("%SITE%", BASE + "/")
+            .replace("%PERSON%", c["person"]).replace("%PHONE%", c["phone_display"])
+            .replace("%ASSETS%", json.dumps(assets, ensure_ascii=False, indent=2)))
 
 def ver(kind):
     """Versão curta pelo conteúdo, para o navegador não usar CSS/JS antigos do cache."""
@@ -1040,6 +1155,9 @@ def main():
     write("assets/site.js", SITE_JS)
     write("assets/forms.js", forms_js())
     write("assets/dossie.css", DOSSIE_CSS)
+    gs = SRC.parent / "apps-script" / "Code.gs"
+    gs.parent.mkdir(exist_ok=True)
+    gs.write_text(apps_script(), encoding="utf-8")
     dossies(OUT)
     write("favicon.svg", FAVICON)
     write("robots.txt", robots())
