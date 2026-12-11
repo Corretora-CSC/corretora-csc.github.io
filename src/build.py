@@ -311,7 +311,7 @@ def head(lg, title, desc, path, alts, depth, ld, md=True, og_type="website"):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{fonts}">
-<link rel="stylesheet" href="{pre}assets/style.css">
+<link rel="stylesheet" href="{pre}assets/style.css?v={ver('css')}">
 <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False)}</script>
 </head>"""
 
@@ -358,8 +358,8 @@ def footer(lg, depth):
 <div class="row"><span>CSC · CNPJ <span class="ltr">{c['cnpj']}</span> · {esc(c['city'])}, {esc(c['region'])}</span><span>{esc(ui['updated'])}</span></div>
 <p style="margin:0">{esc(ui['disclaimer'])}</p>
 </div></footer>
-<script src="{'../' * depth}assets/site.js" defer></script>
-<script src="{'../' * depth}assets/forms.js" defer></script>
+<script src="{'../' * depth}assets/site.js?v={ver('site')}" defer></script>
+<script src="{'../' * depth}assets/forms.js?v={ver('forms')}" defer></script>
 </body></html>
 """
 
@@ -682,7 +682,7 @@ def page_root():
 def page_404():
     li = "".join(f'<li><a href="/{home_path(x)}" lang="{D.HREFLANG[x]}"><b>{D.NATIVE[x]}</b><span>{esc(L[x].UI["not_found"])} · {esc(L[x].UI["back_home"])}</span></a></li>' for x in D.LANGS)
     return f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>404 · CSC</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/style.css"></head>
+<title>404 · CSC</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/style.css?v={ver('css')}"></head>
 <body><main class="chooser"><div class="box"><a class="brand big" href="/">{LOGO_SVG}</a><h1>404</h1><ul>{li}</ul></div></main></body></html>
 """
 
@@ -947,7 +947,7 @@ def dossie_page(a):
     name = L["pt"].A[slug]["name"]
     sfx = "index.html" if PREVIEW else ""
     head_add = ('<meta name="robots" content="noindex,nofollow">\n'
-                '<link rel="stylesheet" href="../../assets/dossie.css">\n'
+                '<link rel="stylesheet" href="../../assets/dossie.css?v=' + ver("dossie") + '">\n'
                 '<script>(function(){var h=document.documentElement,q=new URLSearchParams(location.search);try{if(q.get("ok")==="1")localStorage.setItem("csc_lead",localStorage.getItem("csc_lead")||"1");}catch(e){}if(q.get("ok")==="1")return;try{if(!localStorage.getItem("csc_lead"))h.classList.add("csc-locked")}catch(e){h.classList.add("csc-locked")}})();</script>\n')
     strip = (f'<div class="csc-strip"><div class="in">{LOGO_SVG}<span class="t">Dossiê do ativo · {esc(name)}</span><span class="sp"></span>'
              f'<a class="csc-back" href="../../pt/{slug}/{sfx}" data-base="../../" data-slug="{slug}" data-sfx="{sfx}">Voltar ao site</a>'
@@ -964,7 +964,7 @@ def dossie_page(a):
             f'<p class="err" hidden>{esc(pt["email_invalid"])}</p>'
             f'<button type="submit" data-busy="{esc(pt["sending"])}">{ICON["doc"]}{esc(pt["lead_submit"])} · Open</button>'
             f'<a class="back csc-back" href="../../pt/{slug}/{sfx}" data-base="../../" data-slug="{slug}" data-sfx="{sfx}">Voltar ao site</a></form></div>\n'
-            f'<script src="../../assets/forms.js" defer></script>\n')
+            f'<script src="../../assets/forms.js?v={ver("forms")}" defer></script>\n')
     assert src.count("</head>") == 1 and src.count("</body>") == 1, slug
     src = src.replace("</head>", head_add + "</head>", 1)
     src = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + strip, src, count=1)
@@ -982,6 +982,13 @@ def dossies(out):
         (dst / "index.html").write_text(dossie_page(a), encoding="utf-8")
         if (d / "img").is_dir():
             shutil.copytree(d / "img", dst / "img", dirs_exist_ok=True)
+
+def ver(kind):
+    """Versão curta pelo conteúdo, para o navegador não usar CSS/JS antigos do cache."""
+    import hashlib
+    src = {"css": lambda: (SRC / "style.css").read_text(encoding="utf-8"), "site": lambda: SITE_JS,
+           "forms": forms_js, "dossie": lambda: DOSSIE_CSS}[kind]()
+    return hashlib.sha1(src.encode("utf-8")).hexdigest()[:8]
 
 # ---------------------------------------------------------------- imagens
 def images(out):
