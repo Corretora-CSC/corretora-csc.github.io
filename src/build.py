@@ -1015,7 +1015,7 @@ function doPost(e) {
     const hoje = Utilities.formatDate(new Date(), FUSO, 'yyyy-MM-dd');
     let boasVindas = 'não';
     if (tipo === 'dossie' && podeBoasVindas_(ss, email, hoje)) {
-      enviarBoasVindas_(email, a);
+      enviarBoasVindas_(email);
       ss.getSheetByName('Boas-vindas').appendRow([hoje, email]);
       boasVindas = 'sim';
     }
@@ -1047,31 +1047,33 @@ function avisar_(tipo, a, email, f, boasVindas) {
   MailApp.sendEmail({ to: TO, cc: CC, replyTo: email, name: 'Site CSC', subject: assunto, body: linhas.join('\n') });
 }
 
-function enviarBoasVindas_(email, a) {
-  const assunto = 'CSC · Dossiê ' + a.de + ' ' + a.pt + ' / ' + a.en + ' dossier';
+function enviarBoasVindas_(email) {
+  const assunto = 'Bem-vindo à Corretora CSC / Welcome to CSC';
   const corpo = [
     'Olá!',
-    'Obrigado pelo interesse ' + a.em + ' ' + a.pt + '. O dossiê completo está liberado para você: ' + a.url,
-    'Para avançar na negociação, responda este e-mail ou fale com ' + PERSON + ' pelo ' + PHONE + ' (WhatsApp). Podemos conversar em português ou em inglês.',
+    'Obrigado pelo seu interesse no portfólio da Corretora CSC. Intermediamos a venda de jazidas de ouro, minério de ferro e manganês e de imóveis rurais no Brasil, para compradores do Brasil e do exterior.',
+    'Os dossiês completos de todos os ativos estão liberados para você no site: ' + SITE + 'pt/',
+    'Quando quiser conversar sobre qualquer projeto, responda este e-mail ou fale com ' + PERSON + ' pelo ' + PHONE + ' (WhatsApp). Podemos conversar em português ou em inglês.',
     '',
     'Hello!',
-    'Thank you for your interest in the ' + a.en + '. The full dossier is available to you here: ' + a.url,
-    'To move forward, just reply to this email or contact ' + PERSON + ' at ' + PHONE + ' (WhatsApp). We can talk in English or Portuguese.',
+    'Thank you for your interest in the Corretora CSC portfolio. We broker the sale of gold, iron ore and manganese deposits and rural properties in Brazil, for buyers in Brazil and abroad.',
+    'The full dossiers of all assets are available to you on our website: ' + SITE + 'en/',
+    'Whenever you would like to talk about any project, just reply to this email or contact ' + PERSON + ' at ' + PHONE + ' (WhatsApp). We can talk in English or Portuguese.',
     '',
-    'Corretora CSC · ' + SITE,
+    'Corretora CSC · Congonhas, MG · ' + SITE,
   ].join('\n');
   MailApp.sendEmail({ to: email, replyTo: TO, name: 'Corretora CSC', subject: assunto, body: corpo });
 }
 
+// Boas-vindas uma vez só por endereço, com limite diário contra abuso.
 function podeBoasVindas_(ss, email, hoje) {
   if (MailApp.getRemainingDailyQuota() < 5) return false;
   const rows = ss.getSheetByName('Boas-vindas').getDataRange().getValues();
   let hojeTotal = 0;
   for (const r of rows) {
-    const d = r[0] instanceof Date ? Utilities.formatDate(r[0], FUSO, 'yyyy-MM-dd') : String(r[0]);
-    if (d !== hoje) continue;
-    hojeTotal++;
     if (String(r[1]).toLowerCase() === email) return false;
+    const d = r[0] instanceof Date ? Utilities.formatDate(r[0], FUSO, 'yyyy-MM-dd') : String(r[0]);
+    if (d === hoje) hojeTotal++;
   }
   return hojeTotal < MAX_BOAS_VINDAS_DIA;
 }
@@ -1107,9 +1109,7 @@ def apps_script():
     assets = {}
     for a in D.ASSETS:
         pt = L["pt"].A[a["slug"]]["name"]
-        fem = pt.split()[0] in ("Fazenda", "Mina", "Mineração")
-        assets[a["slug"]] = {"pt": pt, "en": L["en"].A[a["slug"]]["name"], "em": "na" if fem else "no",
-                             "de": "da" if fem else "do", "url": absu(dossie_path(a["slug"]))}
+        assets[a["slug"]] = {"pt": pt, "url": absu(dossie_path(a["slug"]))}
     c = D.CONTACT
     return (APPS_SCRIPT.replace("%TO%", D.FORM_TO).replace("%CC%", D.FORM_CC).replace("%SITE%", BASE + "/")
             .replace("%PERSON%", c["person"]).replace("%PHONE%", c["phone_display"])
