@@ -80,7 +80,7 @@ ASSETS = [
     },
     {
         "slug": "queluzito", "num": 8, "k": "mn", "tiles": ["Mn"],
-        "state": "MG", "lat": -20.74, "lon": -43.88, "price": {"brl": 3.5},
+        "state": "MG", "lat": -20.74, "lon": -43.88, "price": {"brl": 6},
         "facts": [("n", 1.56, 2, "Mt"), ("n", 7.2, 1, "Mt"), ("approx", 20, 0, "% Mn"),
                   ("n", 50000, 0, "t/yr"), ("n", 46.74, 2, "% Mn"), ("n", 1757.7, 1, "ha")],
     },

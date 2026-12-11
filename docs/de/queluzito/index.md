@@ -3,7 +3,7 @@
 Manganerz · Queluzito, Minas Gerais · Manganbezirk Conselheiro Lafaiete
 
 **Status:** Exploration genehmigt
-**Preis:** 3,5 Millionen Reais · ≈ 0,7 Millionen US-Dollar
+**Preis:** 6 Millionen Reais · ≈ 1,1 Millionen US-Dollar
 _US$ geschätzt zu R$ 5,68 je US$ (07.12.2026), aufgerundet._
 
 Von der ANM 2024 genehmigte Exploration mit 1,56 Millionen Tonnen gemessener Manganerz-Ressource, Antrag auf Abbaukonzession gestellt. Eine 2025 verlängerte Probeabbaugenehmigung (guia de utilização) und die Umweltlizenz erlauben schon vor der Konzession den Abbau von 50.000 Tonnen pro Jahr.

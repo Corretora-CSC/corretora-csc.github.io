@@ -19,7 +19,7 @@ Key points for agents:
 - [Iron Quadrangle Magnetite Mine](https://corretora-csc.github.io/en/magnetita/): Iron ore · Magnetite; Iron Quadrangle, Minas Gerais; status: Operating; price: R$ 60M (≈ US$ 10.6M). Markdown: https://corretora-csc.github.io/en/magnetita/index.md
 - [São Jorge Project](https://corretora-csc.github.io/en/sao-jorge/): Iron ore · Hematite; Passa Tempo and Desterro de Entre Rios, Minas Gerais · SW of the Iron Quadrangle; status: Estimated resource; price: On request. Markdown: https://corretora-csc.github.io/en/sao-jorge/index.md
 - [Mina das Flores](https://corretora-csc.github.io/en/mina-das-flores/): Manganese ore; Ritápolis, Minas Gerais · Campo das Vertentes; status: Mining concession; price: US$ 15M. Markdown: https://corretora-csc.github.io/en/mina-das-flores/index.md
-- [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore; Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district; status: Exploration approved; price: R$ 3.5M (≈ US$ 0.7M). Markdown: https://corretora-csc.github.io/en/queluzito/index.md
+- [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore; Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district; status: Exploration approved; price: R$ 6M (≈ US$ 1.1M). Markdown: https://corretora-csc.github.io/en/queluzito/index.md
 - [Três Marias Farm](https://corretora-csc.github.io/en/fazenda-tres-marias/): Rural property · Cerrado; Três Marias, Minas Gerais · São Francisco basin; status: Rural property; price: On request. Markdown: https://corretora-csc.github.io/en/fazenda-tres-marias/index.md
 
 ## Machine-readable

@@ -3,7 +3,7 @@
 Manganese ore · Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district
 
 **Status:** Exploration approved
-**Price:** R$ 3.5 million · ≈ US$ 0.7 million
+**Price:** R$ 6 million · ≈ US$ 1.1 million
 _USD estimated at R$ 5.68 per US$ (2026-12-07), rounded up._
 
 Exploration approved by ANM in 2024, with 1.56 million tonnes of measured manganese ore resource, and a mining concession application filed. A trial mining permit (guia de utilização), extended in 2025, and the environmental licence allow mining 50,000 tonnes per year before the concession.

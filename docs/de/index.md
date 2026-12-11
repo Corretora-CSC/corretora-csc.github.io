@@ -11,7 +11,7 @@ Gold-, Eisenerz- und Manganlagerstätten sowie eine Farm im Cerrado von Minas Ge
 5. [Magnetitmine im Eisernen Viereck](https://corretora-csc.github.io/de/magnetita/): Eisenerz · Magnetit · Eisernes Viereck, Minas Gerais · In Betrieb · Preis: 60 Mio. R$ (≈ 10,6 Mio. US$)
 6. [Projekt São Jorge](https://corretora-csc.github.io/de/sao-jorge/): Eisenerz · Hämatit · Passa Tempo und Desterro de Entre Rios, Minas Gerais · südwestlich des Eisernen Vierecks · Geschätzte Ressource · Preis: Auf Anfrage
 7. [Mina das Flores](https://corretora-csc.github.io/de/mina-das-flores/): Manganerz · Ritápolis, Minas Gerais · Campo das Vertentes · Abbaukonzession · Preis: 15 Mio. US$
-8. [Manganprojekt Queluzito](https://corretora-csc.github.io/de/queluzito/): Manganerz · Queluzito, Minas Gerais · Manganbezirk Conselheiro Lafaiete · Exploration genehmigt · Preis: 3,5 Mio. R$ (≈ 0,7 Mio. US$)
+8. [Manganprojekt Queluzito](https://corretora-csc.github.io/de/queluzito/): Manganerz · Queluzito, Minas Gerais · Manganbezirk Conselheiro Lafaiete · Exploration genehmigt · Preis: 6 Mio. R$ (≈ 1,1 Mio. US$)
 9. [Farm Três Marias](https://corretora-csc.github.io/de/fazenda-tres-marias/): Agrarfläche · Cerrado · Três Marias, Minas Gerais · Einzugsgebiet des São Francisco · Agrarfläche · Preis: Auf Anfrage
 
 ## Ablauf

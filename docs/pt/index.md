@@ -11,7 +11,7 @@ Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados t
 5. [Mineração de Magnetita no Quadrilátero](https://corretora-csc.github.io/pt/magnetita/): Minério de ferro · Magnetita · Quadrilátero Ferrífero, MG · Em operação · Preço: R$ 60 mi (≈ US$ 10,6 mi)
 6. [Projeto São Jorge](https://corretora-csc.github.io/pt/sao-jorge/): Minério de ferro · Hematita · Passa Tempo e Desterro de Entre Rios, MG · sudoeste do Quadrilátero · Recurso estimado · Preço: Sob consulta
 7. [Mina das Flores](https://corretora-csc.github.io/pt/mina-das-flores/): Minério de manganês · Ritápolis, MG · Campo das Vertentes · Concessão de lavra · Preço: US$ 15 mi
-8. [Projeto Manganês Queluzito](https://corretora-csc.github.io/pt/queluzito/): Minério de manganês · Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete · Pesquisa aprovada · Preço: R$ 3,5 mi (≈ US$ 0,7 mi)
+8. [Projeto Manganês Queluzito](https://corretora-csc.github.io/pt/queluzito/): Minério de manganês · Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete · Pesquisa aprovada · Preço: R$ 6 mi (≈ US$ 1,1 mi)
 9. [Fazenda Três Marias](https://corretora-csc.github.io/pt/fazenda-tres-marias/): Imóvel rural · Cerrado · Três Marias, MG · Bacia do São Francisco · Imóvel rural · Preço: Sob consulta
 
 ## Como funciona

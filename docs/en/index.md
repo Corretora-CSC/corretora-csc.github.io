@@ -11,7 +11,7 @@ Gold, iron ore and manganese deposits and a farm in the Minas Gerais Cerrado, wi
 5. [Iron Quadrangle Magnetite Mine](https://corretora-csc.github.io/en/magnetita/): Iron ore · Magnetite · Iron Quadrangle, Minas Gerais · Operating · Price: R$ 60M (≈ US$ 10.6M)
 6. [São Jorge Project](https://corretora-csc.github.io/en/sao-jorge/): Iron ore · Hematite · Passa Tempo and Desterro de Entre Rios, Minas Gerais · SW of the Iron Quadrangle · Estimated resource · Price: On request
 7. [Mina das Flores](https://corretora-csc.github.io/en/mina-das-flores/): Manganese ore · Ritápolis, Minas Gerais · Campo das Vertentes · Mining concession · Price: US$ 15M
-8. [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore · Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district · Exploration approved · Price: R$ 3.5M (≈ US$ 0.7M)
+8. [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore · Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district · Exploration approved · Price: R$ 6M (≈ US$ 1.1M)
 9. [Três Marias Farm](https://corretora-csc.github.io/en/fazenda-tres-marias/): Rural property · Cerrado · Três Marias, Minas Gerais · São Francisco basin · Rural property · Price: On request
 
 ## How it works
