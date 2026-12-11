@@ -53,23 +53,44 @@ def main():
         x, y = P(a["lon"], a["lat"])
         dr.ellipse([x - 9, y - 9, x + 9, y + 9], fill=col[a["k"]], outline="#fbfaf7", width=3)
     dr.rectangle([0, 0, 620, H], fill="#f1f0ea")
-    dr.polygon([(80, 120), (96, 104), (112, 120), (96, 136)], fill="#8c5c06")
-    dr.text((128, 88), "CSC", font=font("DejaVuSerif.ttf", 72), fill="#1c1c1a")
-    dr.text((80, 200), "Jazidas minerais e imóveis", font=font("DejaVuSerif.ttf", 40), fill="#1c1c1a")
-    dr.text((80, 250), "rurais à venda no Brasil", font=font("DejaVuSerif.ttf", 40), fill="#1c1c1a")
-    dr.text((80, 330), "Mining assets and rural land for sale in Brazil", font=font("DejaVuSans.ttf", 24), fill="#4b4b47")
-    dr.text((80, 366), "Ouro · Ferro · Manganês · Fazenda", font=font("DejaVuSans.ttf", 24), fill="#4b4b47")
+    logo = Image.open(st / "brand" / "csc-logo-compacta.png").convert("RGBA")
+    lw = 330
+    logo = logo.resize((lw, round(logo.height * lw / logo.width)), Image.LANCZOS)
+    im.paste(logo, (80, 70), logo)
+    dr.text((80, 210), "Jazidas minerais e imóveis", font=font("DejaVuSerif.ttf", 40), fill="#143A6E")
+    dr.text((80, 260), "rurais à venda no Brasil", font=font("DejaVuSerif.ttf", 40), fill="#143A6E")
+    dr.text((80, 340), "Mining assets and rural land for sale in Brazil", font=font("DejaVuSans.ttf", 24), fill="#4b4b47")
+    dr.text((80, 376), "Ouro · Ferro · Manganês · Fazenda", font=font("DejaVuSans.ttf", 24), fill="#4b4b47")
     dr.line([(80, 450), (560, 450)], fill="#d5d4cb", width=2)
-    dr.text((80, 470), "PT · EN · ES · AR · ZH · JA", font=font("DejaVuSans-Bold.ttf", 22), fill="#8c5c06")
+    dr.text((80, 470), "PT · EN · ES · AR · ZH · JA", font=font("DejaVuSans-Bold.ttf", 22), fill="#93561f")
     dr.text((80, 510), D.BASE_URL.replace("https://", "").rstrip("/"), font=font("DejaVuSans.ttf", 22), fill="#6f6f68")
     im.save(st / "og.png")
-    for size, name in ((512, "logo.png"), (64, "favicon.png")):
-        lg = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-        d2 = ImageDraw.Draw(lg)
-        d2.rounded_rectangle([0, 0, size - 1, size - 1], radius=int(size * .22), fill="#1c1c1a")
-        c, r = size / 2, size * .24
-        d2.polygon([(c, c - r), (c + r, c), (c, c + r), (c - r, c)], fill="#e3b04b")
-        lg.save(st / name)
+
+    # logo quadrada em fundo branco (dados estruturados do Google)
+    sq = Image.new("RGB", (600, 600), "white")
+    lg = Image.open(st / "brand" / "csc-logo-compacta.png").convert("RGBA")
+    lw = 520
+    lg = lg.resize((lw, round(lg.height * lw / lg.width)), Image.LANCZOS)
+    sq.paste(lg, ((600 - lw) // 2, (600 - lg.height) // 2), lg)
+    sq.save(st / "logo.png")
+
+    # ícones: montanhas da marca sobre o azul-marinho (desenhados em 8x e reduzidos)
+    def icon(size, radius):
+        k = 8
+        S = size * k
+        ic = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+        d = ImageDraw.Draw(ic)
+        d.rounded_rectangle([0, 0, S - 1, S - 1], radius=int(S * radius), fill="#143A6E")
+        sc = S * 0.75 / 587
+        ox = (S - 587 * sc) / 2 - 537 * sc
+        oy = (S - 345 * sc) / 2 - 17 * sc
+        T = lambda pts: [(ox + x * sc, oy + y * sc) for x, y in pts]
+        d.polygon(T([(537, 350), (697, 91), (771, 143), (803, 106), (900, 250), (900, 350)]), fill="#8C8E93")
+        d.polygon(T([(724, 350), (924, 17), (1124, 350)]), fill="#A9682B")
+        d.rectangle(T([(724, 353), (1124, 362)]), fill="#E1B93F")
+        return ic.resize((size, size), Image.LANCZOS)
+    icon(64, .22).save(st / "favicon.png")
+    icon(180, 0).convert("RGB").save(st / "apple-touch-icon.png")
     print("ok:", st)
 
 

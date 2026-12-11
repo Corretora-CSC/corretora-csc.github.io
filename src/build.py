@@ -146,6 +146,12 @@ SUBST_ICON = {
  "ru": '<svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><circle cx="48" cy="15" r="5.5" fill="currentColor" fill-opacity=".2"/><path d="M2 44 Q16 30 30 38 Q42 30 62 36 V58 H2 Z" fill="currentColor" fill-opacity=".1" stroke-opacity=".6"/><path d="M2 58 V49 Q24 41 44 48 Q54 51 62 48 V58 Z" fill="currentColor" fill-opacity=".24"/><path d="M20 41 V32"/><circle cx="20" cy="26" r="6.5" fill="currentColor" fill-opacity=".28"/><path d="M40 44 V38.5 M46 44.5 V39 M52 45 V39.5 M38 40.5 H54" stroke-width="1.6" stroke-opacity=".75"/><path d="M2 58 H62"/></g></svg>',
 }
 
+LOGO_SVG = ('<svg class="logo" viewBox="42 0 1102 370" role="img" aria-label="CSC">'
+            '<path class="l" d="M62 160H198V350H62V312H160V198H62Z M214 160H350V198H252V236H350V350H214V312H312V274H214Z M366 160H502V198H404V312H502V350H366Z"/>'
+            '<polygon fill="#8C8E93" points="537,350 697,91 771,143 803,106 900,250 900,350"/>'
+            '<polygon fill="#A9682B" points="724,350 924,17 1124,350"/>'
+            '<rect x="724" y="353" width="400" height="4" fill="#E1B93F"/></svg>')
+
 def tiles(a, lg="en"):
     out = []
     for s in a["tiles"]:
@@ -245,8 +251,8 @@ def head(lg, title, desc, path, alts, depth, ld, md=True, og_type="website"):
 <link rel="alternate" type="application/json" href="{absu('portfolio.json')}" title="CSC portfolio (JSON)">
 <link rel="icon" href="{pre}favicon.svg" type="image/svg+xml">
 <link rel="icon" href="{pre}favicon.png" type="image/png" sizes="64x64">
-<link rel="apple-touch-icon" href="{pre}assets/logo.png">
-<meta name="theme-color" content="#f1f0ea">
+<link rel="apple-touch-icon" href="{pre}assets/apple-touch-icon.png">
+<meta name="theme-color" content="#143A6E">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="CSC">
 <meta property="og:title" content="{esc(title)}">
@@ -272,7 +278,7 @@ def header(lg, depth, alts_rel, anchors_home):
     return f"""<body>
 <a class="skip" href="#main">{esc(ui['skip'])}</a>
 <header class="bar"><div class="wrap">
-<a class="brand" href="{hp}"><i aria-hidden="true"></i><b>CSC</b><small>{esc(ui['brand_desc'])}</small></a>
+<a class="brand" href="{hp}">{LOGO_SVG}<small>{esc(ui['brand_desc'])}</small></a>
 <nav class="main" aria-label="{esc(ui['nav_assets'])}"><a href="{a('ativos')}">{esc(ui['nav_assets'])}</a><a href="{a('como-funciona')}">{esc(ui['nav_how'])}</a><a href="{a('sobre')}">{esc(ui['nav_about'])}</a><a href="{a('contato')}">{esc(ui['nav_contact'])}</a></nav>
 <details class="lang"><summary aria-label="{esc(ui['lang_label'])}">{ICON['globe']}{D.NATIVE[lg]}</summary><ul>{items}</ul></details>
 </div></header>
@@ -493,7 +499,7 @@ def page_root():
     h = head("en", "CSC · " + CHOOSER_TXT["en"] + " · " + CHOOSER_TXT["pt"], "CSC: " + CHOOSER_TXT["pt"] + ". " + CHOOSER_TXT["en"] + ". Português, English, Español, العربية, 中文, 日本語.", "", alts, 0, ld, md=False)
     h = h.replace('<html lang="en" dir="ltr">', '<html lang="en" dir="ltr">')
     return h + f"""<body><main class="chooser"><div class="box">
-<a class="brand" href="./"><i aria-hidden="true"></i><b>CSC</b><small>Corretora · Brokerage</small></a>
+<a class="brand big" href="./">{LOGO_SVG}</a>
 <h1 style="font-size:clamp(2rem,5vw,3rem)">{esc(CHOOSER_TXT['pt'])}</h1>
 <p style="color:var(--ink2);margin:10px 0 0" lang="en">{esc(CHOOSER_TXT['en'])}</p>
 <ul>{li}</ul>
@@ -507,7 +513,7 @@ def page_404():
     li = "".join(f'<li><a href="/{home_path(x)}" lang="{D.HREFLANG[x]}"><b>{D.NATIVE[x]}</b><span>{esc(L[x].UI["not_found"])} · {esc(L[x].UI["back_home"])}</span></a></li>' for x in D.LANGS)
     return f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>404 · CSC</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/style.css"></head>
-<body><main class="chooser"><div class="box"><a class="brand" href="/"><i aria-hidden="true"></i><b>CSC</b></a><h1>404</h1><ul>{li}</ul></div></main></body></html>
+<body><main class="chooser"><div class="box"><a class="brand big" href="/">{LOGO_SVG}</a><h1>404</h1><ul>{li}</ul></div></main></body></html>
 """
 
 # ---------------------------------------------------------------- markdown e arquivos para agentes
@@ -647,7 +653,9 @@ HEADERS = """/*
   Content-Type: text/plain; charset=utf-8
 """
 
-FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1c1c1a"/><rect x="21" y="21" width="22" height="22" transform="rotate(45 32 32)" fill="#e3b04b"/></svg>'
+FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#143A6E"/>'
+           '<g transform="translate(-35.91 16.71) scale(0.08177)"><polygon fill="#8C8E93" points="537,350 697,91 771,143 803,106 900,250 900,350"/>'
+           '<polygon fill="#A9682B" points="724,350 924,17 1124,350"/><rect x="724" y="353" width="400" height="8" fill="#E1B93F"/></g></svg>')
 
 SITE_JS = """(()=>{
 const chips=[...document.querySelectorAll('.chips button')],cards=[...document.querySelectorAll('.card')],count=document.getElementById('count');
@@ -668,6 +676,8 @@ def images(out):
     shutil.copy(st / "og.png", out / "assets" / "og.png")
     shutil.copy(st / "logo.png", out / "assets" / "logo.png")
     shutil.copy(st / "favicon.png", out / "favicon.png")
+    shutil.copy(st / "apple-touch-icon.png", out / "assets" / "apple-touch-icon.png")
+    shutil.copy(st / "brand" / "csc-logo-compacta.svg", out / "assets" / "csc-logo.svg")
 
 # ---------------------------------------------------------------- escrita
 def write(p, s):
