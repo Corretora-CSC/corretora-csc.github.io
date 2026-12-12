@@ -3,7 +3,7 @@
 Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province
 
 **Status:** Final report approved
-**Price:** US$ 1 to 3 billion · estimated range, price not yet set
+**Price:** On request
 
 Area in Curionópolis, in the Carajás Mineral Province, with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Tailings from old placer workings also hold gold, palladium and platinum, and there is quartzite with 99% silica.
 

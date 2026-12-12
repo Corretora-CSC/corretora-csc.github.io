@@ -245,7 +245,7 @@ A = {
 # Gráfico de faixa de preço
 UI.update({
     "pr_h3": "Einordnung nach Preisspanne",
-    "pr_p": "Preis jedes Objekts in US-Dollar. Die Skala wächst in Zehnerschritten, damit 1 Million und 3 Milliarden US-Dollar in dasselbe Diagramm passen.",
+    "pr_p": "Preis jedes Objekts in US-Dollar. Die Skala wächst in Zehnerschritten, damit sehr unterschiedliche Preise in dasselbe Diagramm passen.",
     "pr_up": "Bis {}",
     "pr_over": "Über {}",
     "pr_req": "Auf Anfrage",

@@ -14,7 +14,7 @@ Gold, iron ore and manganese deposits and a farm in the Minas Gerais Cerrado, wi
 
 ## The assets
 
-1. [Curionópolis Project](https://corretora-csc.github.io/en/curionopolis/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: US$ 1 to 3B
+1. [Curionópolis Project](https://corretora-csc.github.io/en/curionopolis/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: On request
 2. [Cavalcante Project](https://corretora-csc.github.io/en/cavalcante/): High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region · Final exploration report · Price: US$ 3M
 3. [Trairão I Project](https://corretora-csc.github.io/en/trairao/): Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield · Exploration permit · Price: R$ 8M (≈ US$ 1.5M)
 4. [Sofia Project](https://corretora-csc.github.io/en/sofia/): Iron ore · Itabirite · Belo Vale, Minas Gerais · Iron Quadrangle · Mining concession · Price: US$ 80M
@@ -55,7 +55,7 @@ _Informational material, not a binding offer. Technical data come from the owner
 Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province
 
 **Status:** Final report approved
-**Price:** US$ 1 to 3 billion · estimated range, price not yet set
+**Price:** On request
 
 Area in Curionópolis, in the Carajás Mineral Province, with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Tailings from old placer workings also hold gold, palladium and platinum, and there is quartzite with 99% silica.
 
@@ -611,7 +611,7 @@ Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados t
 
 ## Os ativos
 
-1. [Projeto Curionópolis](https://corretora-csc.github.io/pt/curionopolis/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: US$ 1 a 3 bi
+1. [Projeto Curionópolis](https://corretora-csc.github.io/pt/curionopolis/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: Sob consulta
 2. [Projeto Cavalcante](https://corretora-csc.github.io/pt/cavalcante/): Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros · Relatório final de pesquisa · Preço: US$ 3 mi
 3. [Projeto Trairão I](https://corretora-csc.github.io/pt/trairao/): Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas · Autorização de pesquisa · Preço: R$ 8 mi (≈ US$ 1,5 mi)
 4. [Projeto Sofia](https://corretora-csc.github.io/pt/sofia/): Minério de ferro · Itabirito · Belo Vale, MG · Quadrilátero Ferrífero · Concessão de lavra · Preço: US$ 80 mi
@@ -652,7 +652,7 @@ _Material informativo, sem caráter de oferta vinculante. Os dados técnicos vê
 Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás
 
 **Situação:** Relatório final aprovado
-**Preço:** US$ 1 a 3 bilhões · faixa estimada, valor ainda não definido
+**Preço:** Sob consulta
 
 Área em Curionópolis, na Província Mineral de Carajás, com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos de antigos garimpos e quartzito com 99% de sílica.
 

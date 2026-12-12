@@ -38,7 +38,7 @@ ELEMENTS = {
 ASSETS = [
     {
         "slug": "curionopolis", "num": 1, "k": "au", "tiles": ["Au", "Pd", "Pt", "Si"],
-        "state": "PA", "lat": -5.95, "lon": -49.62, "price": {"usd_range": [1000, 3000]},
+        "state": "PA", "lat": -5.95, "lon": -49.62, "price": None,
         "facts": [("n", 628.5, 1, "ha"), ("n", 33.0, 1, "t Au"), ("n", 2.4, 1, "g/t"),
                   ("n", 1.06, 2, "Moz"), ("n", 17.1, 1, "Mt"), ("n", 799, 0, "kg")],
     },

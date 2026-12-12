@@ -4,7 +4,7 @@ Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados t
 
 ## Os ativos
 
-1. [Projeto Curionópolis](https://corretora-csc.github.io/pt/curionopolis/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: US$ 1 a 3 bi
+1. [Projeto Curionópolis](https://corretora-csc.github.io/pt/curionopolis/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: Sob consulta
 2. [Projeto Cavalcante](https://corretora-csc.github.io/pt/cavalcante/): Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros · Relatório final de pesquisa · Preço: US$ 3 mi
 3. [Projeto Trairão I](https://corretora-csc.github.io/pt/trairao/): Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas · Autorização de pesquisa · Preço: R$ 8 mi (≈ US$ 1,5 mi)
 4. [Projeto Sofia](https://corretora-csc.github.io/pt/sofia/): Minério de ferro · Itabirito · Belo Vale, MG · Quadrilátero Ferrífero · Concessão de lavra · Preço: US$ 80 mi

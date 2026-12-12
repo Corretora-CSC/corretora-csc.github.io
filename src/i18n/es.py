@@ -256,7 +256,7 @@ UI.update({
 # Gráfico de faixa de preço
 UI.update({
     "pr_h3": "Clasificación por rango de precio",
-    "pr_p": "Precio de cada activo en dólares. La escala crece de diez en diez veces, para que quepan desde US$ 1 millón hasta US$ 3.000 millones en el mismo gráfico.",
+    "pr_p": "Precio de cada activo en dólares. La escala crece de diez en diez veces, para que quepan valores muy distintos en el mismo gráfico.",
     "pr_up": "Hasta {}",
     "pr_over": "Más de {}",
     "pr_req": "A consultar",

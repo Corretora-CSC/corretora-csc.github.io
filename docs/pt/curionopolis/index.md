@@ -3,7 +3,7 @@
 Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás
 
 **Situação:** Relatório final aprovado
-**Preço:** US$ 1 a 3 bilhões · faixa estimada, valor ainda não definido
+**Preço:** Sob consulta
 
 Área em Curionópolis, na Província Mineral de Carajás, com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos de antigos garimpos e quartzito com 99% de sílica.
 

@@ -3,7 +3,7 @@
 Gold · Palladium · Platin · Quarz · Curionópolis und Marabá, Pará · Mineralprovinz Carajás
 
 **Status:** Abschlussbericht genehmigt
-**Preis:** 1 bis 3 Milliarden US-Dollar · geschätzte Spanne, Preis noch nicht festgelegt
+**Preis:** Auf Anfrage
 
 Fläche in Curionópolis, in der Mineralprovinz Carajás, mit einem von der brasilianischen Bergbaubehörde (ANM) genehmigten Explorationsabschlussbericht für Gold: 13,7 Millionen Tonnen Primärerz mit 2,4 g/t. Die Rückstände alter Goldwäschereien enthalten zudem Gold, Palladium und Platin, außerdem gibt es Quarzit mit 99 % Siliziumdioxid.
 

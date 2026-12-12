@@ -4,7 +4,7 @@ Gold-, Eisenerz- und Manganlagerstätten sowie eine Farm im Cerrado von Minas Ge
 
 ## Die Objekte
 
-1. [Projekt Curionópolis](https://corretora-csc.github.io/de/curionopolis/): Gold · Palladium · Platin · Quarz · Curionópolis und Marabá, Pará · Mineralprovinz Carajás · Abschlussbericht genehmigt · Preis: 1 bis 3 Mrd. US$
+1. [Projekt Curionópolis](https://corretora-csc.github.io/de/curionopolis/): Gold · Palladium · Platin · Quarz · Curionópolis und Marabá, Pará · Mineralprovinz Carajás · Abschlussbericht genehmigt · Preis: Auf Anfrage
 2. [Projekt Cavalcante](https://corretora-csc.github.io/de/cavalcante/): Hochgradiges Gold · Cavalcante, Goiás · Region Chapada dos Veadeiros · Explorationsabschlussbericht · Preis: 3 Mio. US$
 3. [Projekt Trairão I](https://corretora-csc.github.io/de/trairao/): Gold · Kobalt · Seltene Erden · Amajari, Roraima · Guayana-Schild · Explorationserlaubnis · Preis: 8 Mio. R$ (≈ 1,5 Mio. US$)
 4. [Projekt Sofia](https://corretora-csc.github.io/de/sofia/): Eisenerz · Itabirit · Belo Vale, Minas Gerais · Eisernes Viereck · Abbaukonzession · Preis: 80 Mio. US$

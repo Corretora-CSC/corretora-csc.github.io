@@ -256,7 +256,7 @@ UI.update({
 # Gráfico de faixa de preço
 UI.update({
     "pr_h3": "Ranking by price range",
-    "pr_p": "Asking price of each asset in US dollars. The scale grows tenfold at each step, so US$ 1 million and US$ 3 billion fit on the same chart.",
+    "pr_p": "Asking price of each asset in US dollars. The scale grows tenfold at each step, so very different prices fit on the same chart.",
     "pr_up": "Up to {}",
     "pr_over": "Over {}",
     "pr_req": "On request",

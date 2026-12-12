@@ -4,7 +4,7 @@
 
 ## 资产一览
 
-1. [库里奥诺波利斯项目](https://corretora-csc.github.io/zh/curionopolis/): 金 · 钯 · 铂 · 硅石 · 帕拉州库里奥诺波利斯和马拉巴 · 卡拉加斯矿业省 · 最终勘探报告已获批 · 价格: 10亿至30亿美元
+1. [库里奥诺波利斯项目](https://corretora-csc.github.io/zh/curionopolis/): 金 · 钯 · 铂 · 硅石 · 帕拉州库里奥诺波利斯和马拉巴 · 卡拉加斯矿业省 · 最终勘探报告已获批 · 价格: 面议
 2. [卡瓦尔坎蒂项目](https://corretora-csc.github.io/zh/cavalcante/): 高品位金矿 · 戈亚斯州卡瓦尔坎蒂 · 维阿代鲁斯高原地区 · 最终勘探报告 · 价格: 300万美元
 3. [特赖朗一号项目](https://corretora-csc.github.io/zh/trairao/): 金 · 钴 · 稀土 · 罗赖马州阿马雅里 · 圭亚那地盾 · 勘探许可 · 价格: 800万雷亚尔 (约150万美元)
 4. [索菲亚项目](https://corretora-csc.github.io/zh/sofia/): 铁矿 · 铁英岩 · 米纳斯吉拉斯州贝洛瓦莱 · 铁四角 · 采矿特许权 · 价格: 8,000万美元

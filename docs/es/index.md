@@ -4,7 +4,7 @@ Yacimientos de oro, hierro y manganeso y una hacienda en el Cerrado de Minas Ger
 
 ## Los activos
 
-1. [Proyecto Curionópolis](https://corretora-csc.github.io/es/curionopolis/): Oro · Paladio · Platino · Sílice · Curionópolis y Marabá, Pará · Provincia Mineral de Carajás · Informe final aprobado · Precio: US$ 1.000 a 3.000 M
+1. [Proyecto Curionópolis](https://corretora-csc.github.io/es/curionopolis/): Oro · Paladio · Platino · Sílice · Curionópolis y Marabá, Pará · Provincia Mineral de Carajás · Informe final aprobado · Precio: A consultar
 2. [Proyecto Cavalcante](https://corretora-csc.github.io/es/cavalcante/): Oro de alta ley · Cavalcante, Goiás · región de la Chapada dos Veadeiros · Informe final de exploración · Precio: US$ 3 M
 3. [Proyecto Trairão I](https://corretora-csc.github.io/es/trairao/): Oro · Cobalto · Tierras raras · Amajari, Roraima · Escudo Guayanés · Autorización de exploración · Precio: R$ 8 M (≈ US$ 1,5 M)
 4. [Proyecto Sofia](https://corretora-csc.github.io/es/sofia/): Mineral de hierro · Itabirita · Belo Vale, Minas Gerais · Cuadrilátero Ferrífero · Concesión de explotación · Precio: US$ 80 M

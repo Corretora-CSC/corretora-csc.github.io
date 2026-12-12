@@ -3,7 +3,7 @@
 Oro · Paladio · Platino · Sílice · Curionópolis y Marabá, Pará · Provincia Mineral de Carajás
 
 **Situación:** Informe final aprobado
-**Precio:** US$ 1.000 a 3.000 millones · rango estimado, valor aún no definido
+**Precio:** A consultar
 
 Área en Curionópolis, en la Provincia Mineral de Carajás, con informe final de exploración aprobado por la Agencia Nacional de Minería (ANM) para oro: 13,7 millones de toneladas de mineral primario a 2,4 g/t. Los relaves de antiguos garimpos contienen además oro, paladio y platino, y hay cuarcita con 99% de sílice.
 
