@@ -12,7 +12,7 @@ UI = {
     "home_desc": "CSC brokers the sale of gold, iron ore and manganese deposits and large rural properties in Brazil. See the 9 assets with technical data, prices and contact.",
     "kicker": "Mineral deposits and rural land · Brazil",
     "h1_small": "CSC Brokerage",
-    "h1_big": "Mining and rural assets for sale",
+    "h1_big": "Iron Ore, Manganese, Gold and rural assets for sale",
     "hero_lead": "Gold, iron ore and manganese deposits and a farm in the Minas Gerais Cerrado, with organized technical data and confidential negotiation. We work with buyers from Brazil and abroad.",
     "stat_assets": "assets for sale",
     "stat_states": "states: MG, PA, GO and RR",

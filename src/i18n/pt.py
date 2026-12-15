@@ -12,7 +12,7 @@ UI = {
     "home_desc": "A CSC intermedeia a venda de jazidas de ouro, ferro e manganês e de grandes imóveis rurais no Brasil. Veja os 9 ativos, com dados técnicos, preços e contato.",
     "kicker": "Jazidas minerais e imóveis rurais · Brasil",
     "h1_small": "Corretora CSC",
-    "h1_big": "Ativos minerais e rurais à venda",
+    "h1_big": "Minério de Ferro, Manganês, Ouro e ativos rurais à venda",
     "hero_lead": "Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados técnicos organizados e negociação sob sigilo. Atendemos compradores do Brasil e do exterior.",
     "stat_assets": "ativos à venda",
     "stat_states": "estados: MG, PA, GO e RR",

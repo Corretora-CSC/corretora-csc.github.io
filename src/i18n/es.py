@@ -12,7 +12,7 @@ UI = {
     "home_desc": "CSC intermedia la venta de yacimientos de oro, hierro y manganeso y de grandes propiedades rurales en Brasil. Vea los 9 activos con datos técnicos, precios y contacto.",
     "kicker": "Yacimientos minerales y tierras rurales · Brasil",
     "h1_small": "Corretora CSC",
-    "h1_big": "Activos mineros y rurales en venta",
+    "h1_big": "Mineral de Hierro, Manganeso, Oro y activos rurales en venta",
     "hero_lead": "Yacimientos de oro, hierro y manganeso y una hacienda en el Cerrado de Minas Gerais, con datos técnicos organizados y negociación confidencial. Atendemos a compradores de Brasil y del exterior.",
     "stat_assets": "activos en venta",
     "stat_states": "estados: MG, PA, GO y RR",

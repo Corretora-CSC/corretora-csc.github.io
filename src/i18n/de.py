@@ -12,7 +12,7 @@ UI = {
     "home_desc": "CSC vermittelt den Verkauf von Gold-, Eisenerz- und Manganlagerstätten sowie großen Agrarflächen in Brasilien. 9 Objekte mit technischen Daten, Preisen und Kontakt.",
     "kicker": "Lagerstätten und Agrarflächen · Brasilien",
     "h1_small": "CSC Vermittlung",
-    "h1_big": "Bergbau- und Agrarobjekte zu verkaufen",
+    "h1_big": "Eisenerz, Mangan, Gold und Agrarflächen zu verkaufen",
     "hero_lead": "Gold-, Eisenerz- und Manganlagerstätten sowie eine Farm im Cerrado von Minas Gerais, mit aufbereiteten technischen Daten und vertraulicher Verhandlung. Wir arbeiten mit Käufern aus Brasilien und dem Ausland.",
     "stat_assets": "Objekte zu verkaufen",
     "stat_states": "Bundesstaaten: MG, PA, GO und RR",
