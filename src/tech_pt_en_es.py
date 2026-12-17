@@ -10,18 +10,6 @@ UI = {
 
 TECH = {
 "pt": {
-    "curionopolis": [
-        ("Fase na ANM", "Direito de requerer a lavra; relatório final de 2018, aprovado para ouro em 2020"),
-        ("Substâncias", "Ouro (aprovada); paládio, platina e silício (quartzito)"),
-        ("Ouro primário", "13,75 Mt a 2,4 g/t, em 5 corpos (C1 a C5)"),
-        ("Ouro contido", "33,0 t (medido 31,1 t; indicado 1,9 t)"),
-        ("Sondagem", "85 furos de 50 m no minério primário e 39 furos nos rejeitos"),
-        ("Rejeitos de garimpo", "1,25 Mt a 0,4 g/t, com 502 kg de ouro, 186 kg de paládio e 112 kg de platina"),
-        ("Quartzito", "17,1 Mt (medida 10,0 Mt; indicada 7,1 Mt) com 99,14% de SiO₂"),
-        ("Geoquímica", "Malha de solo em toda a área (Au, As, Cu, Ni)"),
-        ("Distâncias", "≈ 20 km de Curionópolis e 30 km de Parauapebas, em linha reta; estrada atravessa a área"),
-        ("Licenciamento", "Licença ambiental de lavra a obter"),
-    ],
     "cavalcante": [
         ("Fase na ANM", "Relatório final de pesquisa, exigência respondida em 2023"),
         ("Reserva medida (Bloco B, cascalho)", "32.551 t a 11,58 g/t, com 376,8 kg de ouro"),
@@ -120,18 +108,6 @@ TECH = {
     ],
 },
 "en": {
-    "curionopolis": [
-        ("ANM stage", "Right to apply for a mining concession; final report from 2018, approved for gold in 2020"),
-        ("Substances", "Gold (approved); palladium, platinum and silicon (quartzite)"),
-        ("Primary gold", "13.75 Mt at 2.4 g/t, in 5 orebodies (C1 to C5)"),
-        ("Contained gold", "33.0 t (measured 31.1 t; indicated 1.9 t)"),
-        ("Drilling", "85 holes of 50 m in primary ore and 39 holes in the tailings"),
-        ("Old-workings tailings", "1.25 Mt at 0.4 g/t, with 502 kg of gold, 186 kg of palladium and 112 kg of platinum"),
-        ("Quartzite", "17.1 Mt (measured 10.0 Mt; indicated 7.1 Mt) at 99.14% SiO₂"),
-        ("Geochemistry", "Soil grid over the whole area (Au, As, Cu, Ni)"),
-        ("Distances", "≈ 20 km from Curionópolis and 30 km from Parauapebas, in a straight line; a road crosses the area"),
-        ("Permitting", "Mining environmental licence still to be obtained"),
-    ],
     "cavalcante": [
         ("ANM stage", "Final exploration report, ANM request answered in 2023"),
         ("Measured reserve (Block B, gravel)", "32,551 t at 11.58 g/t, with 376.8 kg of gold"),
@@ -230,18 +206,6 @@ TECH = {
     ],
 },
 "es": {
-    "curionopolis": [
-        ("Fase en la ANM", "Derecho a solicitar la concesión de explotación; informe final de 2018, aprobado para oro en 2020"),
-        ("Sustancias", "Oro (aprobada); paladio, platino y silicio (cuarcita)"),
-        ("Oro primario", "13,75 Mt a 2,4 g/t, en 5 cuerpos (C1 a C5)"),
-        ("Oro contenido", "33,0 t (medido 31,1 t; indicado 1,9 t)"),
-        ("Sondeos", "85 perforaciones de 50 m en el mineral primario y 39 en los relaves"),
-        ("Relaves de garimpo", "1,25 Mt a 0,4 g/t, con 502 kg de oro, 186 kg de paladio y 112 kg de platino"),
-        ("Cuarcita", "17,1 Mt (medida 10,0 Mt; indicada 7,1 Mt) con 99,14% de SiO₂"),
-        ("Geoquímica", "Malla de suelo en toda el área (Au, As, Cu, Ni)"),
-        ("Distancias", "≈ 20 km de Curionópolis y 30 km de Parauapebas, en línea recta; un camino atraviesa el área"),
-        ("Licencias", "Licencia ambiental de explotación por obtener"),
-    ],
     "cavalcante": [
         ("Fase en la ANM", "Informe final de exploración, requerimiento respondido en 2023"),
         ("Reserva medida (Bloque B, grava)", "32.551 t a 11,58 g/t, con 376,8 kg de oro"),

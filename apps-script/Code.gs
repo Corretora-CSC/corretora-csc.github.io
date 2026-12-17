@@ -9,10 +9,6 @@ const PHONE = '+55 (31) 99236-5122';
 const FUSO = 'America/Sao_Paulo';
 const MAX_BOAS_VINDAS_DIA = 40;   // limite diário de e-mails de boas-vindas
 const ASSETS = {
-  "curionopolis": {
-    "pt": "Projeto Curionópolis",
-    "url": "https://corretora-csc.github.io/dossie/curionopolis/"
-  },
   "cavalcante": {
     "pt": "Projeto Cavalcante",
     "url": "https://corretora-csc.github.io/dossie/cavalcante/"

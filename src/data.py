@@ -2,7 +2,7 @@
 import math
 
 BASE_URL = "https://corretora-csc.github.io"   # trocar aqui se o endereço final for outro
-UPDATED = "2026-12-09"
+UPDATED = "2026-12-17"
 FX = 5.68              # R$ por US$, fechamento de 07/12/2026
 FX_DATE = "2026-12-07"
 
@@ -37,62 +37,56 @@ ELEMENTS = {
 #   ("le", v, unidade)  ("frac", a, b)  ("txt", "texto")  ("money_brl", milhões)
 ASSETS = [
     {
-        "slug": "curionopolis", "num": 1, "k": "au", "tiles": ["Au", "Pd", "Pt", "Si"],
-        "state": "PA", "lat": -5.95, "lon": -49.62, "price": None,
-        "facts": [("n", 628.5, 1, "ha"), ("n", 33.0, 1, "t Au"), ("n", 2.4, 1, "g/t"),
-                  ("n", 1.06, 2, "Moz"), ("n", 17.1, 1, "Mt"), ("n", 799, 0, "kg")],
-    },
-    {
-        "slug": "cavalcante", "num": 2, "k": "au", "tiles": ["Au"],
+        "slug": "cavalcante", "num": 1, "k": "au", "tiles": ["Au"],
         "state": "GO", "lat": -13.6, "lon": -47.45, "price": {"usd": 3},
         "facts": [("n", 1000, 0, "ha"), ("n", 1.2, 1, "t Au"), ("n", 11.6, 1, "g/t"),
                   ("n", 13.2, 1, "g/t"), ("n", 25, 0, "t/day"), ("money_brl", 7.372)],
     },
     {
-        "slug": "trairao", "num": 3, "k": "au", "tiles": ["Au", "Co", "REE"],
+        "slug": "trairao", "num": 2, "k": "au", "tiles": ["Au", "Co", "REE"],
         "state": "RR", "lat": 3.6, "lon": -61.45, "price": {"brl": 8},
         "facts": [("approx", 9400, 0, "ha"), ("frac", 26, 58), ("n", 48, 0, "specks"),
                   ("n", 3, 0, ""), ("n", 3623, 0, "ppm"), ("le", 37, "%")],
     },
     {
-        "slug": "sofia", "num": 4, "k": "fe", "tiles": ["Fe"],
+        "slug": "sofia", "num": 3, "k": "fe", "tiles": ["Fe"],
         "state": "MG", "lat": -20.41, "lon": -44.02, "price": {"usd": 80},
         "facts": [("n", 263.7, 1, "Mt"), ("n", 109.4, 1, "Mt"), ("n", 46.4, 1, "% Fe"),
                   ("n", 67, 0, "% Fe"), ("n", 43, 0, "ha"), ("n", 59, 0, "km")],
     },
     {
-        "slug": "magnetita", "num": 5, "k": "fe", "tiles": ["Fe"],
+        "slug": "magnetita", "num": 4, "k": "fe", "tiles": ["Fe"],
         "state": "MG", "lat": -20.15, "lon": -43.8, "price": {"brl": 60},
         "facts": [("n", 5, 0, "Mt"), ("n", 5.04, 2, "Mt"), ("n", 35000, 0, "t"),
                   ("n", 2, 0, ""), ("n", 12, 0, ""), ("n", 6, 0, "")],
     },
     {
-        "slug": "sao-jorge", "num": 6, "k": "fe", "tiles": ["Fe"],
+        "slug": "sao-jorge", "num": 5, "k": "fe", "tiles": ["Fe"],
         "state": "MG", "lat": -20.66, "lon": -44.33, "price": None,
         "facts": [("approx", 684, 0, "ha"), ("r", 60, 67, "% Fe"), ("n", 10.4, 1, "Mt"),
                   ("n", 1.5, 1, "Mt"), ("n", 3.6, 1, "Mt"), ("n", 150, 0, "km")],
     },
     {
-        "slug": "mina-das-flores", "num": 7, "k": "mn", "tiles": ["Mn"],
+        "slug": "mina-das-flores", "num": 6, "k": "mn", "tiles": ["Mn"],
         "state": "MG", "lat": -21.03, "lon": -44.32, "price": {"usd": 15},
         "facts": [("n", 307.5, 1, "ha"), ("txt", "1936"), ("yrs", 2005, 2025),
                   ("n", 5, 0, ""), ("n", 5, 0, "points"), ("n", 75, 0, "km")],
     },
     {
-        "slug": "queluzito", "num": 8, "k": "mn", "tiles": ["Mn"],
+        "slug": "queluzito", "num": 7, "k": "mn", "tiles": ["Mn"],
         "state": "MG", "lat": -20.74, "lon": -43.88, "price": {"brl": 6},
         "facts": [("n", 1.56, 2, "Mt"), ("n", 7.2, 1, "Mt"), ("approx", 20, 0, "% Mn"),
                   ("n", 50000, 0, "t/yr"), ("n", 46.74, 2, "% Mn"), ("n", 1757.7, 1, "ha")],
     },
     {
-        "slug": "fazenda-tres-marias", "num": 9, "k": "ru", "tiles": [],
+        "slug": "fazenda-tres-marias", "num": 8, "k": "ru", "tiles": [],
         "state": "MG", "lat": -18.2, "lon": -45.24, "price": None,
         "facts": [("n", 702.69, 2, "ha"), ("n", 145.2, 1, ""), ("r", 564, 767, "m"),
                   ("n", 15.2, 1, "km"), ("n", 26.7, 1, "km"), ("approx", 8, 0, "km")],
     },
 ]
 
-STATES = ["MG", "PA", "GO", "RR"]
+STATES = ["MG", "GO", "RR"]
 
 
 def usd_from_brl(brl_millions):

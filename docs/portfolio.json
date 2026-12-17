@@ -2,7 +2,7 @@
  "name": "CSC",
  "alternate_name": "Corretora CSC",
  "url": "https://corretora-csc.github.io/",
- "updated": "2026-12-09",
+ "updated": "2026-12-17",
  "fx": {
   "brl_per_usd": 5.68,
   "date": "2026-12-07",
@@ -27,182 +27,8 @@
  ],
  "assets": [
   {
-   "id": "curionopolis",
-   "number": 1,
-   "substance": "au",
-   "state": "PA",
-   "elements": [
-    "Au",
-    "Pd",
-    "Pt",
-    "Si"
-   ],
-   "name": {
-    "pt": "Projeto Curionópolis",
-    "en": "Curionópolis Project",
-    "es": "Proyecto Curionópolis",
-    "de": "Projekt Curionópolis",
-    "ar": "مشروع كوريونوبوليس",
-    "zh": "库里奥诺波利斯项目",
-    "ja": "クリオノポリス・プロジェクト"
-   },
-   "category": {
-    "pt": "Ouro · Paládio · Platina · Silício",
-    "en": "Gold · Palladium · Platinum · Silica",
-    "es": "Oro · Paladio · Platino · Sílice",
-    "de": "Gold · Palladium · Platin · Quarz",
-    "ar": "ذهب · بلاديوم · بلاتين · سيليكا",
-    "zh": "金 · 钯 · 铂 · 硅石",
-    "ja": "金 · パラジウム · 白金 · シリカ"
-   },
-   "location": {
-    "pt": "Curionópolis e Marabá, PA · Província Mineral de Carajás",
-    "en": "Curionópolis and Marabá, Pará · Carajás Mineral Province",
-    "es": "Curionópolis y Marabá, Pará · Provincia Mineral de Carajás",
-    "de": "Curionópolis und Marabá, Pará · Mineralprovinz Carajás",
-    "ar": "كوريونوبوليس ومارابا، ولاية بارا · إقليم كاراجاس المعدني",
-    "zh": "帕拉州库里奥诺波利斯和马拉巴 · 卡拉加斯矿业省",
-    "ja": "パラー州クリオノポリス、マラバ · カラジャス鉱業地域"
-   },
-   "status": {
-    "pt": "Relatório final aprovado",
-    "en": "Final report approved",
-    "es": "Informe final aprobado",
-    "de": "Abschlussbericht genehmigt",
-    "ar": "التقرير النهائي معتمد",
-    "zh": "最终勘探报告已获批",
-    "ja": "最終報告書承認済み"
-   },
-   "summary": {
-    "en": "Area in Curionópolis, in the Carajás Mineral Province, with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Tailings from old placer workings also hold gold, palladium and platinum, and there is quartzite with 99% silica.",
-    "pt": "Área em Curionópolis, na Província Mineral de Carajás, com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos de antigos garimpos e quartzito com 99% de sílica."
-   },
-   "facts_en": [
-    {
-     "label": "ANM process area",
-     "value": "628.5 ha"
-    },
-    {
-     "label": "gold in primary ore",
-     "value": "33.0 t Au"
-    },
-    {
-     "label": "average primary gold grade",
-     "value": "2.4 g/t"
-    },
-    {
-     "label": "primary gold in ounces",
-     "value": "1.06 Moz"
-    },
-    {
-     "label": "quartzite at 99.14% SiO₂",
-     "value": "17.1 Mt"
-    },
-    {
-     "label": "Au, Pd and Pt in tailings",
-     "value": "799 kg"
-    }
-   ],
-   "urls": {
-    "pt": "https://corretora-csc.github.io/pt/curionopolis/",
-    "en": "https://corretora-csc.github.io/en/curionopolis/",
-    "es": "https://corretora-csc.github.io/es/curionopolis/",
-    "de": "https://corretora-csc.github.io/de/curionopolis/",
-    "ar": "https://corretora-csc.github.io/ar/curionopolis/",
-    "zh": "https://corretora-csc.github.io/zh/curionopolis/",
-    "ja": "https://corretora-csc.github.io/ja/curionopolis/"
-   },
-   "technical": {
-    "en": [
-     {
-      "label": "ANM stage",
-      "value": "Right to apply for a mining concession; final report from 2018, approved for gold in 2020"
-     },
-     {
-      "label": "Substances",
-      "value": "Gold (approved); palladium, platinum and silicon (quartzite)"
-     },
-     {
-      "label": "Primary gold",
-      "value": "13.75 Mt at 2.4 g/t, in 5 orebodies (C1 to C5)"
-     },
-     {
-      "label": "Contained gold",
-      "value": "33.0 t (measured 31.1 t; indicated 1.9 t)"
-     },
-     {
-      "label": "Drilling",
-      "value": "85 holes of 50 m in primary ore and 39 holes in the tailings"
-     },
-     {
-      "label": "Old-workings tailings",
-      "value": "1.25 Mt at 0.4 g/t, with 502 kg of gold, 186 kg of palladium and 112 kg of platinum"
-     },
-     {
-      "label": "Quartzite",
-      "value": "17.1 Mt (measured 10.0 Mt; indicated 7.1 Mt) at 99.14% SiO₂"
-     },
-     {
-      "label": "Geochemistry",
-      "value": "Soil grid over the whole area (Au, As, Cu, Ni)"
-     },
-     {
-      "label": "Distances",
-      "value": "≈ 20 km from Curionópolis and 30 km from Parauapebas, in a straight line; a road crosses the area"
-     },
-     {
-      "label": "Permitting",
-      "value": "Mining environmental licence still to be obtained"
-     }
-    ],
-    "pt": [
-     {
-      "label": "Fase na ANM",
-      "value": "Direito de requerer a lavra; relatório final de 2018, aprovado para ouro em 2020"
-     },
-     {
-      "label": "Substâncias",
-      "value": "Ouro (aprovada); paládio, platina e silício (quartzito)"
-     },
-     {
-      "label": "Ouro primário",
-      "value": "13,75 Mt a 2,4 g/t, em 5 corpos (C1 a C5)"
-     },
-     {
-      "label": "Ouro contido",
-      "value": "33,0 t (medido 31,1 t; indicado 1,9 t)"
-     },
-     {
-      "label": "Sondagem",
-      "value": "85 furos de 50 m no minério primário e 39 furos nos rejeitos"
-     },
-     {
-      "label": "Rejeitos de garimpo",
-      "value": "1,25 Mt a 0,4 g/t, com 502 kg de ouro, 186 kg de paládio e 112 kg de platina"
-     },
-     {
-      "label": "Quartzito",
-      "value": "17,1 Mt (medida 10,0 Mt; indicada 7,1 Mt) com 99,14% de SiO₂"
-     },
-     {
-      "label": "Geoquímica",
-      "value": "Malha de solo em toda a área (Au, As, Cu, Ni)"
-     },
-     {
-      "label": "Distâncias",
-      "value": "≈ 20 km de Curionópolis e 30 km de Parauapebas, em linha reta; estrada atravessa a área"
-     },
-     {
-      "label": "Licenciamento",
-      "value": "Licença ambiental de lavra a obter"
-     }
-    ]
-   },
-   "price": null
-  },
-  {
    "id": "cavalcante",
-   "number": 2,
+   "number": 1,
    "substance": "au",
    "state": "GO",
    "elements": [
@@ -377,7 +203,7 @@
   },
   {
    "id": "trairao",
-   "number": 3,
+   "number": 2,
    "substance": "au",
    "state": "RR",
    "elements": [
@@ -554,7 +380,7 @@
   },
   {
    "id": "sofia",
-   "number": 4,
+   "number": 3,
    "substance": "fe",
    "state": "MG",
    "elements": [
@@ -728,7 +554,7 @@
   },
   {
    "id": "magnetita",
-   "number": 5,
+   "number": 4,
    "substance": "fe",
    "state": "MG",
    "elements": [
@@ -903,7 +729,7 @@
   },
   {
    "id": "sao-jorge",
-   "number": 6,
+   "number": 5,
    "substance": "fe",
    "state": "MG",
    "elements": [
@@ -1074,7 +900,7 @@
   },
   {
    "id": "mina-das-flores",
-   "number": 7,
+   "number": 6,
    "substance": "mn",
    "state": "MG",
    "elements": [
@@ -1256,7 +1082,7 @@
   },
   {
    "id": "queluzito",
-   "number": 8,
+   "number": 7,
    "substance": "mn",
    "state": "MG",
    "elements": [
@@ -1431,7 +1257,7 @@
   },
   {
    "id": "fazenda-tres-marias",
-   "number": 9,
+   "number": 8,
    "substance": "ru",
    "state": "MG",
    "elements": [],

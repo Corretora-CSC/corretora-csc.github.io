@@ -4,15 +4,14 @@ Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados t
 
 ## Os ativos
 
-1. [Projeto Curionópolis](https://corretora-csc.github.io/pt/curionopolis/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: Sob consulta
-2. [Projeto Cavalcante](https://corretora-csc.github.io/pt/cavalcante/): Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros · Relatório final de pesquisa · Preço: US$ 3 mi
-3. [Projeto Trairão I](https://corretora-csc.github.io/pt/trairao/): Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas · Autorização de pesquisa · Preço: R$ 8 mi (≈ US$ 1,5 mi)
-4. [Projeto Sofia](https://corretora-csc.github.io/pt/sofia/): Minério de ferro · Itabirito · Belo Vale, MG · Quadrilátero Ferrífero · Concessão de lavra · Preço: US$ 80 mi
-5. [Mineração de Magnetita no Quadrilátero](https://corretora-csc.github.io/pt/magnetita/): Minério de ferro · Magnetita · Quadrilátero Ferrífero, MG · Em operação · Preço: R$ 60 mi (≈ US$ 10,6 mi)
-6. [Projeto São Jorge](https://corretora-csc.github.io/pt/sao-jorge/): Minério de ferro · Hematita · Passa Tempo e Desterro de Entre Rios, MG · sudoeste do Quadrilátero · Recurso estimado · Preço: Sob consulta
-7. [Mina das Flores](https://corretora-csc.github.io/pt/mina-das-flores/): Minério de manganês · Ritápolis, MG · Campo das Vertentes · Concessão de lavra · Preço: US$ 15 mi
-8. [Projeto Manganês Queluzito](https://corretora-csc.github.io/pt/queluzito/): Minério de manganês · Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete · Pesquisa aprovada · Preço: R$ 6 mi (≈ US$ 1,1 mi)
-9. [Fazenda Três Marias](https://corretora-csc.github.io/pt/fazenda-tres-marias/): Imóvel rural · Cerrado · Três Marias, MG · Bacia do São Francisco · Imóvel rural · Preço: Sob consulta
+1. [Projeto Cavalcante](https://corretora-csc.github.io/pt/cavalcante/): Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros · Relatório final de pesquisa · Preço: US$ 3 mi
+2. [Projeto Trairão I](https://corretora-csc.github.io/pt/trairao/): Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas · Autorização de pesquisa · Preço: R$ 8 mi (≈ US$ 1,5 mi)
+3. [Projeto Sofia](https://corretora-csc.github.io/pt/sofia/): Minério de ferro · Itabirito · Belo Vale, MG · Quadrilátero Ferrífero · Concessão de lavra · Preço: US$ 80 mi
+4. [Mineração de Magnetita no Quadrilátero](https://corretora-csc.github.io/pt/magnetita/): Minério de ferro · Magnetita · Quadrilátero Ferrífero, MG · Em operação · Preço: R$ 60 mi (≈ US$ 10,6 mi)
+5. [Projeto São Jorge](https://corretora-csc.github.io/pt/sao-jorge/): Minério de ferro · Hematita · Passa Tempo e Desterro de Entre Rios, MG · sudoeste do Quadrilátero · Recurso estimado · Preço: Sob consulta
+6. [Mina das Flores](https://corretora-csc.github.io/pt/mina-das-flores/): Minério de manganês · Ritápolis, MG · Campo das Vertentes · Concessão de lavra · Preço: US$ 15 mi
+7. [Projeto Manganês Queluzito](https://corretora-csc.github.io/pt/queluzito/): Minério de manganês · Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete · Pesquisa aprovada · Preço: R$ 6 mi (≈ US$ 1,1 mi)
+8. [Fazenda Três Marias](https://corretora-csc.github.io/pt/fazenda-tres-marias/): Imóvel rural · Cerrado · Três Marias, MG · Bacia do São Francisco · Imóvel rural · Preço: Sob consulta
 
 ## Como funciona
 

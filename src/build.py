@@ -235,7 +235,7 @@ def map_svg(lg, depth, current=None):
     mg = [a for a in D.ASSETS if a["state"] == "MG"]
     mg.sort(key=lambda a: -a["lat"])
     badge = {a["slug"]: (376, 214 + i * 27) for i, a in enumerate(mg)}
-    side = {"trairao": "start", "curionopolis": "start", "cavalcante": "end"}
+    side = {"trairao": "start", "cavalcante": "end"}
     parts = []
     for a in D.ASSETS:
         x, y = proj(a["lon"], a["lat"])
@@ -487,7 +487,7 @@ def page_home(lg):
 <dl class="stats">
 <div><dt>{esc(ui['stat_assets'])}</dt><dd>{len(D.ASSETS)}</dd></div>
 <div><dt>{esc(ui['stat_states'])}</dt><dd>{len(D.STATES)}</dd></div>
-<div><dt>{esc(ui['stat_gold'])}</dt><dd>3</dd></div>
+<div><dt>{esc(ui['stat_gold'])}</dt><dd>{sum(1 for x in D.ASSETS if x['k'] == 'au')}</dd></div>
 <div><dt>{esc(ui['stat_farm'])}</dt><dd class="sm">{esc(farm)}</dd></div>
 </dl>
 </div>

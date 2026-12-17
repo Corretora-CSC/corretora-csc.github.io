@@ -1,6 +1,6 @@
 # CSC · full portfolio text
 
-Updated 2026-12-09. Source site: https://corretora-csc.github.io/
+Updated 2026-12-17. Source site: https://corretora-csc.github.io/
 
 
 
@@ -14,15 +14,14 @@ Gold, iron ore and manganese deposits and a farm in the Minas Gerais Cerrado, wi
 
 ## The assets
 
-1. [Curionópolis Project](https://corretora-csc.github.io/en/curionopolis/): Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province · Final report approved · Price: On request
-2. [Cavalcante Project](https://corretora-csc.github.io/en/cavalcante/): High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region · Final exploration report · Price: US$ 3M
-3. [Trairão I Project](https://corretora-csc.github.io/en/trairao/): Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield · Exploration permit · Price: R$ 8M (≈ US$ 1.5M)
-4. [Sofia Project](https://corretora-csc.github.io/en/sofia/): Iron ore · Itabirite · Belo Vale, Minas Gerais · Iron Quadrangle · Mining concession · Price: US$ 80M
-5. [Iron Quadrangle Magnetite Mine](https://corretora-csc.github.io/en/magnetita/): Iron ore · Magnetite · Iron Quadrangle, Minas Gerais · Operating · Price: R$ 60M (≈ US$ 10.6M)
-6. [São Jorge Project](https://corretora-csc.github.io/en/sao-jorge/): Iron ore · Hematite · Passa Tempo and Desterro de Entre Rios, Minas Gerais · SW of the Iron Quadrangle · Estimated resource · Price: On request
-7. [Mina das Flores](https://corretora-csc.github.io/en/mina-das-flores/): Manganese ore · Ritápolis, Minas Gerais · Campo das Vertentes · Mining concession · Price: US$ 15M
-8. [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore · Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district · Exploration approved · Price: R$ 6M (≈ US$ 1.1M)
-9. [Três Marias Farm](https://corretora-csc.github.io/en/fazenda-tres-marias/): Rural property · Cerrado · Três Marias, Minas Gerais · São Francisco basin · Rural property · Price: On request
+1. [Cavalcante Project](https://corretora-csc.github.io/en/cavalcante/): High-grade gold · Cavalcante, Goiás · Chapada dos Veadeiros region · Final exploration report · Price: US$ 3M
+2. [Trairão I Project](https://corretora-csc.github.io/en/trairao/): Gold · Cobalt · Rare earths · Amajari, Roraima · Guiana Shield · Exploration permit · Price: R$ 8M (≈ US$ 1.5M)
+3. [Sofia Project](https://corretora-csc.github.io/en/sofia/): Iron ore · Itabirite · Belo Vale, Minas Gerais · Iron Quadrangle · Mining concession · Price: US$ 80M
+4. [Iron Quadrangle Magnetite Mine](https://corretora-csc.github.io/en/magnetita/): Iron ore · Magnetite · Iron Quadrangle, Minas Gerais · Operating · Price: R$ 60M (≈ US$ 10.6M)
+5. [São Jorge Project](https://corretora-csc.github.io/en/sao-jorge/): Iron ore · Hematite · Passa Tempo and Desterro de Entre Rios, Minas Gerais · SW of the Iron Quadrangle · Estimated resource · Price: On request
+6. [Mina das Flores](https://corretora-csc.github.io/en/mina-das-flores/): Manganese ore · Ritápolis, Minas Gerais · Campo das Vertentes · Mining concession · Price: US$ 15M
+7. [Queluzito Manganese Project](https://corretora-csc.github.io/en/queluzito/): Manganese ore · Queluzito, Minas Gerais · Conselheiro Lafaiete manganese district · Exploration approved · Price: R$ 6M (≈ US$ 1.1M)
+8. [Três Marias Farm](https://corretora-csc.github.io/en/fazenda-tres-marias/): Rural property · Cerrado · Três Marias, Minas Gerais · São Francisco basin · Rural property · Price: On request
 
 ## How it works
 
@@ -44,67 +43,6 @@ CSC is a brokerage based in Congonhas, Minas Gerais, in Brazil's Iron Quadrangle
 - CNPJ: 32.750.851/0001-48
 
 Owner identity, process numbers, coordinates and full documents are shared after the non-disclosure agreement.
-
-_Informational material, not a binding offer. Technical data come from the owners and from public records and must be verified by the buyer._
-
-
----
-
-# Curionópolis Project
-
-Gold · Palladium · Platinum · Silica · Curionópolis and Marabá, Pará · Carajás Mineral Province
-
-**Status:** Final report approved
-**Price:** On request
-
-Area in Curionópolis, in the Carajás Mineral Province, with a final exploration report approved by Brazil's National Mining Agency (ANM) for gold: 13.7 million tonnes of primary ore at 2.4 g/t. Tailings from old placer workings also hold gold, palladium and platinum, and there is quartzite with 99% silica.
-
-## Key data
-
-- ANM process area: 628.5 ha
-- gold in primary ore: 33.0 t Au
-- average primary gold grade: 2.4 g/t
-- primary gold in ounces: 1.06 Moz
-- quartzite at 99.14% SiO₂: 17.1 Mt
-- Au, Pd and Pt in tailings: 799 kg
-
-## Highlights
-
-- Primary gold in five orebodies defined by 85 drill holes: 33 tonnes of contained gold.
-- Tailings and alluvium from the old workings: 1.25 million tonnes at 0.4 g/t, with 502 kg of gold, 186 kg of palladium and 112 kg of platinum.
-- 17.1 million tonnes of quartzite with 99.14% silica, a feedstock for silicon metal.
-- In the Carajás Mineral Province, a region of historic gold mining.
-
-## Technical sheet
-
-- ANM stage: Right to apply for a mining concession; final report from 2018, approved for gold in 2020
-- Substances: Gold (approved); palladium, platinum and silicon (quartzite)
-- Primary gold: 13.75 Mt at 2.4 g/t, in 5 orebodies (C1 to C5)
-- Contained gold: 33.0 t (measured 31.1 t; indicated 1.9 t)
-- Drilling: 85 holes of 50 m in primary ore and 39 holes in the tailings
-- Old-workings tailings: 1.25 Mt at 0.4 g/t, with 502 kg of gold, 186 kg of palladium and 112 kg of platinum
-- Quartzite: 17.1 Mt (measured 10.0 Mt; indicated 7.1 Mt) at 99.14% SiO₂
-- Geochemistry: Soil grid over the whole area (Au, As, Cu, Ni)
-- Distances: ≈ 20 km from Curionópolis and 30 km from Parauapebas, in a straight line; a road crosses the area
-- Permitting: Mining environmental licence still to be obtained
-
-_Summary of the full dossier. Photos, maps, lab reports and studies are in the dossier, which opens with your email._
-
-## Location
-
-Curionópolis and Marabá, Pará · Carajás Mineral Province. Approximate location. Boundaries and coordinates are shared after the non-disclosure agreement.
-
-## Contact CSC
-
-- Contact person: Sandoval Carvalho (CSC)
-- Phone: +55 (31) 99236-5122
-- Email: sandovalcarvalho10@gmail.com
-- Address: Praça Sete de Setembro, 5, Matriz, Congonhas, MG, Brasil
-- CNPJ: 32.750.851/0001-48
-
-Owner identity, process numbers, coordinates and full documents are shared after the non-disclosure agreement.
-
-URL: https://corretora-csc.github.io/en/curionopolis/
 
 _Informational material, not a binding offer. Technical data come from the owners and from public records and must be verified by the buyer._
 
@@ -611,15 +549,14 @@ Jazidas de ouro, ferro e manganês e uma fazenda no Cerrado mineiro, com dados t
 
 ## Os ativos
 
-1. [Projeto Curionópolis](https://corretora-csc.github.io/pt/curionopolis/): Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás · Relatório final aprovado · Preço: Sob consulta
-2. [Projeto Cavalcante](https://corretora-csc.github.io/pt/cavalcante/): Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros · Relatório final de pesquisa · Preço: US$ 3 mi
-3. [Projeto Trairão I](https://corretora-csc.github.io/pt/trairao/): Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas · Autorização de pesquisa · Preço: R$ 8 mi (≈ US$ 1,5 mi)
-4. [Projeto Sofia](https://corretora-csc.github.io/pt/sofia/): Minério de ferro · Itabirito · Belo Vale, MG · Quadrilátero Ferrífero · Concessão de lavra · Preço: US$ 80 mi
-5. [Mineração de Magnetita no Quadrilátero](https://corretora-csc.github.io/pt/magnetita/): Minério de ferro · Magnetita · Quadrilátero Ferrífero, MG · Em operação · Preço: R$ 60 mi (≈ US$ 10,6 mi)
-6. [Projeto São Jorge](https://corretora-csc.github.io/pt/sao-jorge/): Minério de ferro · Hematita · Passa Tempo e Desterro de Entre Rios, MG · sudoeste do Quadrilátero · Recurso estimado · Preço: Sob consulta
-7. [Mina das Flores](https://corretora-csc.github.io/pt/mina-das-flores/): Minério de manganês · Ritápolis, MG · Campo das Vertentes · Concessão de lavra · Preço: US$ 15 mi
-8. [Projeto Manganês Queluzito](https://corretora-csc.github.io/pt/queluzito/): Minério de manganês · Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete · Pesquisa aprovada · Preço: R$ 6 mi (≈ US$ 1,1 mi)
-9. [Fazenda Três Marias](https://corretora-csc.github.io/pt/fazenda-tres-marias/): Imóvel rural · Cerrado · Três Marias, MG · Bacia do São Francisco · Imóvel rural · Preço: Sob consulta
+1. [Projeto Cavalcante](https://corretora-csc.github.io/pt/cavalcante/): Ouro de alto teor · Cavalcante, GO · Nordeste goiano, Chapada dos Veadeiros · Relatório final de pesquisa · Preço: US$ 3 mi
+2. [Projeto Trairão I](https://corretora-csc.github.io/pt/trairao/): Ouro · Cobalto · Terras raras · Amajari, RR · Escudo das Guianas · Autorização de pesquisa · Preço: R$ 8 mi (≈ US$ 1,5 mi)
+3. [Projeto Sofia](https://corretora-csc.github.io/pt/sofia/): Minério de ferro · Itabirito · Belo Vale, MG · Quadrilátero Ferrífero · Concessão de lavra · Preço: US$ 80 mi
+4. [Mineração de Magnetita no Quadrilátero](https://corretora-csc.github.io/pt/magnetita/): Minério de ferro · Magnetita · Quadrilátero Ferrífero, MG · Em operação · Preço: R$ 60 mi (≈ US$ 10,6 mi)
+5. [Projeto São Jorge](https://corretora-csc.github.io/pt/sao-jorge/): Minério de ferro · Hematita · Passa Tempo e Desterro de Entre Rios, MG · sudoeste do Quadrilátero · Recurso estimado · Preço: Sob consulta
+6. [Mina das Flores](https://corretora-csc.github.io/pt/mina-das-flores/): Minério de manganês · Ritápolis, MG · Campo das Vertentes · Concessão de lavra · Preço: US$ 15 mi
+7. [Projeto Manganês Queluzito](https://corretora-csc.github.io/pt/queluzito/): Minério de manganês · Queluzito, MG · distrito manganesífero de Conselheiro Lafaiete · Pesquisa aprovada · Preço: R$ 6 mi (≈ US$ 1,1 mi)
+8. [Fazenda Três Marias](https://corretora-csc.github.io/pt/fazenda-tres-marias/): Imóvel rural · Cerrado · Três Marias, MG · Bacia do São Francisco · Imóvel rural · Preço: Sob consulta
 
 ## Como funciona
 
@@ -641,67 +578,6 @@ A CSC é uma corretora sediada em Congonhas, Minas Gerais, no Quadrilátero Ferr
 - CNPJ: 32.750.851/0001-48
 
 Titular, números de processo, coordenadas e documentos completos são enviados após o acordo de confidencialidade.
-
-_Material informativo, sem caráter de oferta vinculante. Os dados técnicos vêm dos titulares e de registros públicos e devem ser verificados pelo comprador._
-
-
----
-
-# Projeto Curionópolis
-
-Ouro · Paládio · Platina · Silício · Curionópolis e Marabá, PA · Província Mineral de Carajás
-
-**Situação:** Relatório final aprovado
-**Preço:** Sob consulta
-
-Área em Curionópolis, na Província Mineral de Carajás, com relatório final de pesquisa aprovado pela ANM para ouro: 13,7 milhões de toneladas de minério primário a 2,4 g/t. Há ainda ouro, paládio e platina nos rejeitos de antigos garimpos e quartzito com 99% de sílica.
-
-## Dados principais
-
-- área do processo na ANM: 628,5 ha
-- ouro no minério primário: 33,0 t Au
-- teor médio do ouro primário: 2,4 g/t
-- ouro primário em onças: 1,06 Moz
-- quartzito com 99,14% de SiO₂: 17,1 Mt
-- Au, Pd e Pt nos rejeitos: 799 kg
-
-## Destaques
-
-- Ouro primário em cinco corpos mineralizados, definidos por 85 furos de sondagem: 33 toneladas de ouro contido.
-- Rejeitos e aluviões dos antigos garimpos com 1,25 milhão de toneladas a 0,4 g/t: 502 kg de ouro, 186 kg de paládio e 112 kg de platina.
-- 17,1 milhões de toneladas de quartzito com 99,14% de sílica, matéria-prima para silício metálico.
-- Na Província Mineral de Carajás, região de garimpo histórico de ouro.
-
-## Ficha técnica
-
-- Fase na ANM: Direito de requerer a lavra; relatório final de 2018, aprovado para ouro em 2020
-- Substâncias: Ouro (aprovada); paládio, platina e silício (quartzito)
-- Ouro primário: 13,75 Mt a 2,4 g/t, em 5 corpos (C1 a C5)
-- Ouro contido: 33,0 t (medido 31,1 t; indicado 1,9 t)
-- Sondagem: 85 furos de 50 m no minério primário e 39 furos nos rejeitos
-- Rejeitos de garimpo: 1,25 Mt a 0,4 g/t, com 502 kg de ouro, 186 kg de paládio e 112 kg de platina
-- Quartzito: 17,1 Mt (medida 10,0 Mt; indicada 7,1 Mt) com 99,14% de SiO₂
-- Geoquímica: Malha de solo em toda a área (Au, As, Cu, Ni)
-- Distâncias: ≈ 20 km de Curionópolis e 30 km de Parauapebas, em linha reta; estrada atravessa a área
-- Licenciamento: Licença ambiental de lavra a obter
-
-_Resumo do dossiê completo. Fotos, mapas, laudos e estudos estão no dossiê, liberado com o seu e-mail._
-
-## Localização
-
-Curionópolis e Marabá, PA · Província Mineral de Carajás. Localização aproximada. Poligonal e coordenadas são enviadas após o acordo de confidencialidade.
-
-## Fale com a CSC
-
-- Responsável: Sandoval Carvalho (CSC)
-- Telefone: +55 (31) 99236-5122
-- E-mail: sandovalcarvalho10@gmail.com
-- Endereço: Praça Sete de Setembro, 5, Matriz, Congonhas, MG, Brasil
-- CNPJ: 32.750.851/0001-48
-
-Titular, números de processo, coordenadas e documentos completos são enviados após o acordo de confidencialidade.
-
-URL: https://corretora-csc.github.io/pt/curionopolis/
 
 _Material informativo, sem caráter de oferta vinculante. Os dados técnicos vêm dos titulares e de registros públicos e devem ser verificados pelo comprador._
 
